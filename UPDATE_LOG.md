@@ -1,3 +1,408 @@
+# UPDATE LOG — ver 160
+**Serial:** SHJ-160-290726
+**Date:** 2026-07-29
+**Base:** ver 158 (SHJ-158-270726)
+
+---
+
+## PATCH_v160 — Editable Terms & Conditions, Document Type Toggle & Square Red Stamp Only
+
+### Changes
+
+| # | Change | Detail |
+|---|--------|--------|
+| 1 | Document Type Switcher | Added a `<select id="nmq-doc-type">` within the "Trading Quotation" header card to toggle between Quotation and PI. This updates printed headers, labels, and WhatsApp messages dynamically. |
+| 2 | Side-by-Side Shipping Details | Added a collapsible shipping details section with checkbox. When unchecked, name, GSTIN, and address fields become editable. When checked, they dynamically mirror billing customer details. The printed layout removes "BILL FROM" and shows "BILL TO" and "SHIP TO" side-by-side. |
+| 3 | Square Stamp Only | Removed the circular red stamp from the signatory section, leaving only the rotated square red stamp (`SHREEJI INDUSTRIES DELHI`). |
+| 4 | Custom Editable Terms & Conditions | Implemented a CRUD point list editor on the trading quote tab. Custom points are loaded and saved dynamically inside `localStorage`. Output printed document dynamically loops and renders only the active points. |
+| 5 | Syntax and Empty Load Fixes | Ensured `nmqRenderTerms()` runs before the empty item list early return in `nmqRender()`, guaranteeing terms editor loads even on zero items. Ran node syntax validations across client HTML/JS files successfully. |
+
+---
+
+# UPDATE LOG — ver 158
+**Serial:** SHJ-158-270726
+**Date:** 2026-07-27
+**Base:** ver 157 (SHJ-157-270726)
+
+---
+
+## PATCH_v158 — Product DB Tags / Categories & Filtered Market Rates Printing
+
+### Changes
+
+| # | Change | Detail |
+|---|--------|--------|
+| 1 | Tags Option in Product DB | Added a "Tags / Categories" selection interface to the Product DB Add/Edit form, supporting toggleable pills of default tags (`Special Purpose HS`, `Common Market`, `DJ`, `T22O Package`, `Pin Based`) and custom tags (saved in `localStorage` under `shj_product_db_tags`). Tags are shown as colored badges in the database list. |
+| 2 | Product GS Schema Sync | Added `tags` to `PROD_HDR` headers inside `product.gs` App Script. The synchronization logic automatic schema migration pulls/pushes this column safely without data loss. |
+| 3 | Market Rates Mapping to Product DB | Reworked the Market Rates tab list to load profile items dynamically from the Product DB. Individual cost parameters (weight, size, GST, labour, anodizing, margin) are mapped by product code and stored in `localStorage` under `shj_market_prod_details`. |
+| 4 | Category Filter Bar | Implemented a horizontal scrolling category filter bar with selection pills in the Market Rates tab (supporting `All`, `Uncategorized`, and specific tag filtering). Clicking a category filters the live list view. |
+| 5 | Filtered PDF & Print Lists | Updated the Print Price List and PDF exports to restrict printing strictly to the currently selected category profiles. |
+
+---
+
+# UPDATE LOG — ver 157
+**Serial:** SHJ-157-270726
+**Date:** 2026-07-27
+**Base:** ver 156 (SHJ-156-270726)
+
+---
+
+## PATCH_v157 — Size Input & PPL Formula and Clean Client Print Layout
+
+### Changes
+
+| # | Change | Detail |
+|---|--------|--------|
+| 1 | Size (mm) Input | Added a "Size (mm)" input to the Market Rates editor. Default is 0 (denoting standard 12ft length). |
+| 2 | Cut-size Weight & Rate | Calculated weight as `base_weight / ppl` and base rate as `(base_weight * rawPrice) / ppl` where `ppl = pcsCalc(size)` whenever `size > 0`. |
+| 3 | Print Layout Cleaned | Excluded Raw Al Price from header, and completely hid Weight (Kg) and Base Rate (₹) columns from printed/PDF tables to show only S.No, Item Name (with size details if applicable), and Final Rate. |
+
+---
+
+# UPDATE LOG — ver 156
+**Serial:** SHJ-156-270726
+**Date:** 2026-07-27
+**Base:** ver 155 (SHJ-155-270726)
+
+---
+
+## PATCH_v156 — Dynamic Ingot Cost Linked Re-calculations and Weight Index
+
+### Changes
+
+| # | Change | Detail |
+|---|--------|--------|
+| 1 | Raw Price Auto-Calc | Made Raw Aluminium price input automatically calculate Base and Final rates in real-time across all items, including the active editor row. |
+| 2 | Weight Indexing | Displayed a dynamic Weight Index column (`Final Rate * Wt/Len`) on the printed/PDF price list. |
+| 3 | Formula Synchronization | Ensured all price index and calculation formulas align exactly with estimate items and PI templates. |
+
+---
+
+# UPDATE LOG — ver 155
+**Serial:** SHJ-155-270726
+**Date:** 2026-07-27
+**Base:** ver 154 (SHJ-154-270726)
+
+---
+
+## PATCH_v155 — Aligned Market Rate Cost Formula with PI/Estimate Costing
+
+### Changes
+
+| # | Change | Detail |
+|---|--------|--------|
+| 1 | Formula Sync | Aligned the costing formula exactly with the PI (Proforma Invoice) generation formula: `gstAmount = Base * GST/100`, `subtotal = Base + gstAmount + Labour + Anodizing`, and `Final Rate = subtotal * (1 + Margin/100)`. |
+| 2 | Print Interceptor Fix | Excluded the Market Rates tab from the global estimate printer click listener. The "Print Price List (PDF)" button now correctly pops up and opens the print dialog instead of failing or throwing errors. |
+| 3 | Version Sync | Sync build stamps, SW cache `shreeji-v155`, and login footers to v155. |
+
+---
+
+# UPDATE LOG — ver 154
+**Serial:** SHJ-154-270726
+**Date:** 2026-07-27
+**Base:** ver 153 (SHJ-153-260726)
+
+---
+
+## PATCH_v154 — Interactive Market Rate Calculator and Clean Client Price List Print
+
+### Changes
+
+| # | Change | Detail |
+|---|--------|--------|
+| 1 | Interactive CRUD | Changed the Market Rate page to a dynamic calculator list where users can Add, Edit, and Delete items. |
+| 2 | Cost Details Row | Included item fields: Item Name, Base Rate, GST (%), Labour, Anodizing, and Margin (%). |
+| 3 | Formula Calculation | Calculated Final Rate as `(Base + Labour + Anodizing) * (1 + GST/100) * (1 + Margin/100)`. |
+| 4 | Client-Safe Printing | Added a "Print Price List (PDF)" button generating a clean, professional A4 list containing ONLY "Item Name" and "Final Rate (₹)" columns (中間 columns remain hidden). |
+| 5 | Estimate Integration | Built an "Import Est" feature to copy description and base rate entries from the active estimate directly into the Market list. |
+| 6 | Version Sync | Sync build stamps, SW cache `shreeji-v154`, and login footers to v154. |
+
+---
+
+# UPDATE LOG — ver 153
+**Serial:** SHJ-153-260726
+**Date:** 2026-07-26
+**Base:** ver 152 (SHJ-152-260726)
+
+---
+
+## PATCH_v153 — 48 Tags per Sheet and Enlarged Readable Tag Fonts
+
+### Changes
+
+| # | Change | Detail |
+|---|--------|--------|
+| 1 | 48 Tags Per Page | Adjusted the grid layout to support exactly 48 tags per A4 sheet (6 columns x 8 rows) for optimized sheet utilization. |
+| 2 | Big, Visible Tag Fonts | Enlarged and bolded tag content fonts (Customer name to 12px 900 bold, Code to 9.5px, Description to 10.5px bold) to fill the 30x30mm space completely for maximum visibility. |
+| 3 | Overlap Protection | Capped the description line width at 68% to prevent overlap with the absolute positioned quantity circle in the bottom-right corner. |
+| 4 | Auto-Replication Update | Updated the fill-page checkbox label and JavaScript replicator loop to clone 48 copies. |
+| 5 | Version Sync | Sync build stamps, SW cache `shreeji-v153`, and login headers to v153. |
+
+---
+
+# UPDATE LOG — ver 152
+**Serial:** SHJ-152-260726
+**Date:** 2026-07-26
+**Base:** ver 151 (SHJ-151-260726)
+
+---
+
+## PATCH_v152 — 42 Tags per Sheet and First Tag Page-Replication
+
+### Changes
+
+| # | Change | Detail |
+|---|--------|--------|
+| 1 | 42 Tags Per Page | Adjusted the grid layout to support exactly 42 tags per A4 sheet (6 columns x 7 rows) instead of the previous 54. |
+| 2 | Auto-Replication Checkbox | Added a "Fill page with 1st tag (42 copies)" checkbox next to print options. When checked, the first tag in the list is automatically cloned 42 times to populate the entire page grid for easy bulk printing. |
+| 3 | Version Sync | Sync build stamps, SW cache `shreeji-v152`, and login headers to v152. |
+
+---
+
+# UPDATE LOG — ver 151
+**Serial:** SHJ-151-260726
+**Date:** 2026-07-26
+**Base:** ver 150 (SHJ-150-260726)
+
+---
+
+## PATCH_v151 — Small Tags Customer Name Formatting and Box Column Removal
+
+### Changes
+
+| # | Change | Detail |
+|---|--------|--------|
+| 1 | Box Column Removed | Removed the "Box" input column and output details from the 30x30mm tag layout, tables, and generators. |
+| 2 | Big, Bold Customer Name | Formatted the Customer No. line to show only the customer name at the top in large, bold, uppercase font without prefixes. |
+| 3 | Quantity Unit Parser | Split quantity inputs to parse numbers and units (defaulting to 'pcs'), rendering them as double lines within the print/preview circles. |
+| 4 | Version Sync | Sync build stamps, SW cache `shreeji-v151`, and login headers to v151. |
+
+---
+
+# UPDATE LOG — ver 150
+**Serial:** SHJ-150-260726
+**Date:** 2026-07-26
+**Base:** ver 149 (SHJ-149-260726)
+
+---
+
+## PATCH_v150 — Pill Navigation Buttons and 30x30mm Tag Grid System
+
+### Changes
+
+| # | Change | Detail |
+|---|--------|--------|
+| 1 | Pill Tab Buttons | Replaced the old low-contrast white-on-light tabs with clear, dark-blue rounded pill buttons for the sub-tabs. |
+| 2 | A4 Tag Grid (30x30mm) | Added the "🏷️ Item Tag (30x30)" sub-tab option, rendering a grid of up to 54 tags (6x9) on an A4 sheet. It features page-breaks for multi-page printing if the count exceeds 54. |
+| 3 | Estimate Import | Added a one-click "Import Est" button to pull row details from the current active estimate (customer name, box numbering, parsed product codes, names, quantities) directly into the tags list. |
+| 4 | Grid Preview and Print | Implemented a dedicated live A4 grid preview box and print generation engine for the 30x30mm box layout. |
+
+---
+
+# UPDATE LOG — ver 149
+**Serial:** SHJ-149-260726
+**Date:** 2026-07-26
+**Base:** ver 148 (SHJ-148-260726)
+
+---
+
+## PATCH_v149 — Exclude Switcher & Address Print from Estimate Print Interceptor
+
+### Changes
+
+| # | Change | Detail |
+|---|--------|--------|
+| 1 | Tab Switcher Excluded | Modified `patchPrintButtons()` to check for and skip buttons carrying the `.app-sw-btn` class, preventing tab button clicks from triggering estimate print validation warnings. |
+| 2 | Address Print Buttons Excluded | Modified `patchPrintButtons()` to skip any buttons contained inside `#section-address`, allowing the page's printer button to operate with its own layout logic instead of routing to the estimate engine. |
+| 3 | Version Sync | Sync build stamps, SW cache `shreeji-v149`, and headers to v149.
+
+---
+
+# UPDATE LOG — ver 148
+**Serial:** SHJ-148-260726
+**Date:** 2026-07-26
+**Base:** ver 147 (SHJ-147-240726)
+
+---
+
+## PATCH_v148 — Dynamic Label Sizes and Packing Label Sub-tab
+
+### Changes
+
+| # | Change | Detail |
+|---|--------|--------|
+| 1 | Label Size Options | Added a dropdown selector for choosing between custom label sizes (A5, A4, 4"x6" Thermal, 3"x5" Thermal), dynamically re-adjusting inline styles, font sizes, padding and metadata fields. |
+| 2 | Packing Label Sub-tab | Added sub-tabs "Address Label" and "Packing Label" to the Address Print section, allowing users to build a custom box items checklist that renders inside the printed label. |
+| 3 | scaleAddrPreview Bug Fix | Added safeguards to ensure scale calculations don't go negative or error out when resizing the window while the tab is hidden. |
+
+---
+
+# UPDATE LOG — ver 147
+**Serial:** SHJ-147-240726
+**Date:** 2026-07-24
+**Base:** ver 146 (SHJ-146-110726)
+
+---
+
+## PATCH_v147 — A5 Address Label Printer and Market Rate Chart Tabs
+
+### Changes
+
+| # | Change | Detail |
+|---|--------|--------|
+| 1 | Address Print Tab | Added a new A5 shipping label generator with a live scaling preview, editable sender/receiver/meta fields, and a print window pop-up handler. |
+| 2 | Market Rate Chart Tab | Added a dynamic rate calculator displaying standard profile pricing with manufacturing and anodizing process fees computed from a single editable raw aluminium ingot price. |
+| 3 | Horizontal Tab Scroll | Optimized the top app-switcher navigation menu to allow smooth horizontal scrolling on mobile screens while preserving styling on desktop. |
+
+---
+
+# UPDATE LOG — ver 146
+**Serial:** SHJ-146-110726
+**Date:** 2026-07-11
+**Base:** ver 145 (SHJ-145-260626)
+
+---
+
+## PATCH_v146 — Add Product Button, Dropdown Optimization & Real-Time Focus Retaining Autocomplete
+
+### Changes
+
+| # | Change | Detail |
+|---|--------|--------|
+| 1 | Extra Add Product Button | Added a new, prominent "+ Add Product" button right next to the "From Product DB" and "Blank Row" buttons below the Line Items table in the Estimate tab. |
+| 2 | Dropdown Shows Only Item Name | Cleaned autocomplete datalist to only display item/product names, completely removing the product code prefix, suffix, and labels. |
+| 3 | Real-Time Input Autocomplete | Hooked description field's `oninput` handler to instantly check against the Product DB and fill the rate and set quantity to 1 when selected from dropdown or fully typed, eliminating the need to blur/move focus. |
+| 4 | Re-Render Focus & Cursor Preservation | Implemented active element focus and selection text cursor restoration across all dynamic table re-renders, preventing input jumping and stuttering. |
+
+---
+
+# UPDATE LOG — ver 145
+**Serial:** SHJ-145-260626
+**Date:** 2026-06-26
+**Base:** ver 144 (SHJ-144-260626)
+
+---
+
+## PATCH_v145 — Strict Product DB Autocomplete & Auto Default Qty to 1
+
+### Changes
+
+| # | Change | Detail |
+|---|--------|--------|
+| 1 | Strict Product DB Rule | Restored version 142's strict product/item rules, enforcing that autocomplete suggestions and selections are sourced entirely and strictly from the Product DB. |
+| 2 | Auto-Default Qty to 1 | When a product is autocompleted or selected, the row quantity is automatically set to 1 if it is currently blank or 0. This ensures totals show immediately without losing the blank-row default functionality for new items. |
+| 3 | Navigation Restore Safeguard | Added automatic restoration of `page-custdb` and `page-proddb` back to the Invoice tab when switching section views, preventing blank page errors. |
+
+---
+
+# UPDATE LOG — ver 144
+**Serial:** SHJ-144-260626
+**Date:** 2026-06-26
+**Base:** ver 143 (SHJ-143-260626)
+
+---
+
+## PATCH_v144 — Add Customer & Product Modals and Price Suggestions
+
+### Changes
+
+| # | Change | Detail |
+|---|--------|--------|
+| 1 | Add Customer modal dialog | Added a glassmorphic popup modal triggered via `+` next to Customer Name in the Estimate tab to create/save customers directly into the DB and autoselect them. |
+| 2 | Add Product modal dialog | Added a popup modal triggered via `+` next to Description in the Estimate tab to register products. Includes auto-formatting of `SHJ-XX-YY` product codes based on Section/MOSFET inputs and reverse-parsing, auto-inserting the item upon saving. |
+| 3 | Price History Suggestions | Implemented a transaction price history engine that tracks the last 5 unique transaction rates per product code/description and suggests them on row rate inputs. |
+
+---
+
+# UPDATE LOG — ver 143
+
+## PATCH_v143 — Estimate Blank Quantity & Cust/Prod Database Tabs & Auto Product Code
+
+### Changes
+
+| # | Change | Detail |
+|---|--------|--------|
+| 1 | Quantity field defaults to blank | Modified `estRenderItems` in `index.html` to default the `Qty` field to blank (empty string) instead of 1 when adding new estimate rows. |
+| 2 | Customer and Product Database sub-tabs | Added `Cust DB` and `Product DB` sub-tabs to the `Estimate` section, sharing the existing views from the Invoice & Quotes section dynamically. |
+| 3 | Auto Product Code and Parse | Implemented standard product code auto-generation (`SHJ-XX-YY`) and parsing of code elements when entering/clicking the Product DB Code input field. |
+
+---
+
+# UPDATE LOG — ver 142
+**Serial:** SHJ-142-250626
+**Date:** 2026-06-25
+**Base:** ver 141 (SHJ-141-250626)
+
+---
+
+## PATCH_v142 — Print Layout Column Visibility & Colspan Alignment
+
+### Changes
+
+| # | Change | Detail |
+|---|--------|--------|
+| 1 | Agent Copy Rate Removal | Modified `structureDoc` to physically remove the `Rate` column cells from the table DOM (instead of setting `display: none`) to guarantee it is hidden under all rendering engines, and dynamically adjusted subtotal/total label colspans to keep numerical columns aligned. |
+| 2 | Gate Pass Copy Column Removal | Modified `structureDoc` to physically remove both the `Rate` and `Total` column cells from the table DOM (leaving only S.No, Qty, and Item Description), ensuring the columns scale and align perfectly. |
+
+---
+
+# UPDATE LOG — ver 141
+**Serial:** SHJ-141-250626
+**Date:** 2026-06-25
+**Base:** ver 140 (SHJ-140-250626)
+
+---
+
+## PATCH_v141 — Autocomplete and Sync Fixes
+
+### Changes
+
+| # | Change | Detail |
+|---|--------|--------|
+| 1 | Autocomplete Enter Key Fix | Allowed selecting active trading items by pressing the Enter key on autocomplete suggestions without triggering submission or losing focus. |
+| 2 | Sync Input Protection | Prevented background pull sync re-renders from wiping out currently active text input fields (protects active user typing). |
+| 3 | Optimize Datalist Performance | Shared the product autocomplete datalist across all estimate rows, eliminating performance lag when rendering many rows. |
+
+---
+
+# UPDATE LOG — ver 140
+**Serial:** SHJ-140-250626
+**Date:** 2026-06-25
+**Base:** ver 139 (SHJ-139-250626)
+
+---
+
+## PATCH_v140 — Agent Records list Privacy & 20-Day Rule Verification
+
+### Changes
+
+| # | Change | Detail |
+|---|--------|--------|
+| 1 | Hide columns in Agent mode | Added CSS rules to `applyRoleStyles()` to completely hide the `PARTY NAME` and `AMOUNT` columns in the Records tab list when in Agent mode, keeping their details private. |
+| 2 | Fix `getAllRecords()` mapping | Updated field extraction in `getAllRecords()` to support both `custName` and `grand` key names from `localStorage` estimates, allowing full customer and amount rendering in Admin mode. |
+| 3 | Verified 20-day rule | Inspected and confirmed that the 20-day local storage purge rule is fully active and working in `buildPullData()` on sync operations. |
+
+---
+
+# UPDATE LOG — ver 139
+**Serial:** SHJ-139-250626
+**Date:** 2026-06-25
+**Base:** ver 138 (SHJ-138-250626)
+
+---
+
+## PATCH_v139 — Blank Row Removal & Robust Column Hiding
+
+### Changes
+
+| # | Change | Detail |
+|---|--------|--------|
+| 1 | Remove Blank Rows completely | Modified `clearBlankRows()` to completely delete any item rows that have no description from the DOM of all A5 print/preview layout copies (Customer, Agent, Gate Pass) and automatically re-index the S.No column sequentially (1, 2, 3...) for the remaining visible rows. |
+| 2 | Robust Column Hiding selectors | Simplified `hideCol()` in `structureDoc`, `printOneCopy`, and `pdfAllCopies` to target cell elements across all table rows directly (instead of using `.ea5-tbl thead tr, .ea5-tbl tbody tr`), preventing selector mismatches. |
+| 3 | Align COPIES configuration | Updated the `COPIES` array configuration for the Agent copy (`showTotal: true`) to align with the restored total column and adjusted colspan calculations for footer elements. |
+
+---
+
 # UPDATE LOG — ver 138
 **Serial:** SHJ-138-250626
 **Date:** 2026-06-25

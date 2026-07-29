@@ -9,6 +9,170 @@
     Live : https://rickey1620022-coder.github.io/Shreeji/
 
   ------------------------------------------------------------------
+  v160  —  2026-07-29   |   S/N: SHJ-160-290726
+  ------------------------------------------------------------------
+    1. ADD      Document Type Selector in Trading Quotation header (toggle between Quotation and PI).
+    2. ADD      Collapsible Shipping details with editable Ship To Name, GSTIN, Address inputs.
+    3. MODIFY   Side-by-side BILL TO and SHIP TO panels inside printed documents (removed BILL FROM).
+    4. MODIFY   Red Stamp signatory updates, keeping only the rotated square double-line stamp.
+    5. ADD      Dynamic point-by-point editable Terms and Conditions points.
+    6. UNIFY    Version stamps bumped to v160 (SHJ-160-290726).
+
+  ------------------------------------------------------------------
+  v158  —  2026-07-27   |   S/N: SHJ-158-270726
+  ------------------------------------------------------------------
+    1. ADD      Tags/Categories selection (selectable pills + custom tag input) to Product DB Add/Edit form.
+    2. ADD      Tags column to Product DB table view and enable search filter by tags.
+    3. ADD      Filter by Category / Tag container pills in Market Rates tab to toggle list views.
+    4. MODIFY   Market Rates calculator items mapped to Product Database with custom rates/weights details stored under localStorage.
+    5. MODIFY   Market Rates printed/PDF Price List restricted to currently filtered category profiles.
+    6. UNIFY    Version stamps bumped to v158 (SHJ-158-270726).
+
+  ------------------------------------------------------------------
+  v157  —  2026-07-27   |   S/N: SHJ-157-270726
+  ------------------------------------------------------------------
+    1. ADD      Size (mm) input field in Market Rates calculator.
+    2. ADD      Automatic cut-size weight and raw base rate calculations based on PPL formula.
+    3. HIDE     Raw Al Price from header, and Weight (Kg) and Base Rate (₹) columns from print/PDF layouts.
+    4. UNIFY    Version stamps bumped to v157 (SHJ-157-270726).
+
+  ------------------------------------------------------------------
+  v156  —  2026-07-27   |   S/N: SHJ-156-270726
+  ------------------------------------------------------------------
+    1. ADD      Dynamic Weight index calculations for Market Rates.
+    2. ADD      Interactive Global Aluminium Raw Price card linked with real-time profile re-calculations.
+    3. UNIFY    Version stamps bumped to v156 (SHJ-156-270726).
+
+  ------------------------------------------------------------------
+  v155  —  2026-07-27   |   S/N: SHJ-155-270726
+  ------------------------------------------------------------------
+    1. MODIFY   Aligned Market Rate cost calculation formula exactly with the PI (Proforma Invoice) generation formula.
+    2. MODIFY   Excluded Market Rate print buttons from global print click interceptor to resolve loading error.
+    3. UNIFY    Version stamps bumped to v155 (SHJ-155-270726).
+
+  ------------------------------------------------------------------
+  v154  —  2026-07-27   |   S/N: SHJ-154-270726
+  ------------------------------------------------------------------
+    1. ADD      Dynamic Market Rate Calculator tab supporting full CRUD of profile rates.
+    2. ADD      Cost calculation breakdown containing Base, GST %, Labour, Anodizing, and Margin %.
+    3. ADD      Export/Print feature yielding clean A4 price list showing only Item Name and Final Rate.
+    4. ADD      Estimate integration to directly import active estimate rows into market rate calculations.
+    5. UNIFY    Version stamps bumped to v154 (SHJ-154-270726).
+
+  ------------------------------------------------------------------
+  v153  —  2026-07-26   |   S/N: SHJ-153-260726
+  ------------------------------------------------------------------
+    1. MODIFY   Adjusted A4 Item Tags grid to print exactly 48 tags per A4 sheet (6 columns x 8 rows).
+    2. MODIFY   Enlarged and bolded tag fonts/layout sizes to completely fill the 30x30mm boxes.
+    3. UNIFY    Version stamps bumped to v153 (SHJ-153-260726).
+
+  ------------------------------------------------------------------
+  v152  —  2026-07-26   |   S/N: SHJ-152-260726
+  ------------------------------------------------------------------
+    1. MODIFY   Adjusted A4 Item Tags grid to print exactly 42 tags per A4 sheet (6 columns x 7 rows).
+    2. ADD      "Fill page with 1st tag (42 copies)" option to replicate the first tag across all grid slots automatically.
+    3. UNIFY    Version stamps bumped to v152 (SHJ-152-260726).
+
+  ------------------------------------------------------------------
+  v151  —  2026-07-26   |   S/N: SHJ-151-260726
+  ------------------------------------------------------------------
+    1. MODIFY   Omitted Box fields/columns from small tag input tables and print/preview layouts.
+    2. MODIFY   Formatted Customer name to be bold, uppercase, and larger size inside tag boxes.
+    3. MODIFY   Split quantity values and units ('pcs') in double lines inside print/preview circles.
+    4. UNIFY    Version stamps bumped to v151 (SHJ-151-260726).
+
+  ------------------------------------------------------------------
+  v150  —  2026-07-26   |   S/N: SHJ-150-260726
+  ------------------------------------------------------------------
+    1. ADD      A4 30x30mm tag grid system layout sub-tab "🏷️ Item Tag (30x30)" for printing small labels.
+    2. ADD      "Import Est" button to pull consignee name, box index, parsed product code, name, and quantity details into tags automatically.
+    3. ADD      Pill-shaped sub-tab button styling to make Address/Packing/Tag selectors clear.
+    4. UNIFY    Version stamps bumped to v150 (SHJ-150-260726).
+
+  ------------------------------------------------------------------
+  v149  —  2026-07-26   |   S/N: SHJ-149-260726
+  ------------------------------------------------------------------
+    1. FIX      Excluded PWA switcher buttons and Address Print panel buttons from the estimate print click interceptors, preventing incorrect warning alerts when accessing/using the Address Print tab.
+    2. UNIFY    Version stamps bumped to v149 (SHJ-149-260726).
+
+  ------------------------------------------------------------------
+  v148  —  2026-07-26   |   S/N: SHJ-148-260726
+  ------------------------------------------------------------------
+    1. ADD      Sub-tabs in Address Print section: Address Label and Packing Label options.
+    2. ADD      Custom Label Size selector: A5, A4, 4"x6" Thermal, and 3"x5" Thermal paper configurations.
+    3. ADD      Live scaling preview resize logic and dynamic item lists mapping for packing labels.
+    4. FIX      Safeguarded scaleAddrPreview against hidden container width resizing errors.
+    5. UNIFY    Version stamps bumped to v148 (SHJ-148-260726).
+
+  ------------------------------------------------------------------
+  v147  —  2026-07-24   |   S/N: SHJ-147-240726
+  ------------------------------------------------------------------
+    1. ADD      New "Address Print" main tab for editing and printing A5 shipping labels.
+    2. ADD      New "Market Rate" main tab for dynamic calculation of aluminium extrusion rates.
+    3. OPTIMIZE Main navigation tab bar with horizontal scroll support on smaller devices.
+    4. UNIFY    Version stamps bumped to v147 (SHJ-147-240726).
+
+  ------------------------------------------------------------------
+  v146  —  2026-07-11   |   S/N: SHJ-146-110726
+  ------------------------------------------------------------------
+    1. ADD      Prominent "+ Add Product" button added below the estimate line items table.
+    2. FIX      Display only product name (no code or label) in autocomplete suggestions.
+    3. FIX      Real-time input handler for instant autocomplete matching and rate filling.
+    4. OPTIMIZE Focus and text cursor range preservation during real-time table re-renders.
+    5. UNIFY    Version stamps bumped to v146 (SHJ-146-110726).
+
+  ------------------------------------------------------------------
+  v145  —  2026-06-26   |   S/N: SHJ-145-260626
+  ------------------------------------------------------------------
+    1. FIX      Estimate Product/Item Rule: strictly resolve product selection and prices from Product DB. Autocomplete suggestions only display/record for items in the Product DB.
+    2. FIX      Default Quantity Logic: automatically default product quantity to 1 when a product is selected or autocompleted, resolving blank calculation totals while preserving manual input flexibility.
+    3. UNIFY    Version stamps bumped to v145 (SHJ-145-260626).
+
+  ------------------------------------------------------------------
+  v144  —  2026-06-26   |   S/N: SHJ-144-260626
+  ------------------------------------------------------------------
+    1. ADD      Add Customer and Add Product modal dialogs inside the Estimate tab to directly save database records without losing current input.
+    2. ADD      Price History Suggestion Engine for item rate inputs (remembers last 5 unique transaction prices per product code/description).
+    3. UNIFY    Version stamps bumped to v144 (SHJ-144-260626).
+
+  ------------------------------------------------------------------
+  v143  —  2026-06-26   |   S/N: SHJ-143-260626
+  ------------------------------------------------------------------
+    1. CHANGE   Quantity field defaults to blank (empty string) in new estimate rows instead of 1.
+    2. ADD      Customer Database and Product Database sub-tabs inside the Estimate section.
+    3. ADD      Automatic product code generation (SHJ-XX-YY) and reverse-parsing when entering/clicking the Product DB Code field.
+    4. UNIFY    Version stamps bumped to v143 (SHJ-143-260626).
+
+  ------------------------------------------------------------------
+  v142  —  2026-06-25   |   S/N: SHJ-142-250626
+  ------------------------------------------------------------------
+    1. FIX      Agent Copy: completely hide/remove the Rate column and properly align Subtotal and Total in tfoot.
+    2. FIX      Gate Pass Copy: completely hide/remove the Rate and Total columns, showing only S.No, Qty, and Item Description.
+    3. UNIFY    Version stamps bumped to v142 (SHJ-142-250626).
+
+  ------------------------------------------------------------------
+  v141  —  2026-06-25   |   S/N: SHJ-141-250626
+  ------------------------------------------------------------------
+    1. FIX      Trading items selection via autocomplete Enter key now works.
+    2. FIX      Sync background re-render no longer clears active inputs (protects focus).
+    3. OPTIMIZE Autocomplete datalist lookup is now shared, fixing lags on estimate rows.
+    4. UNIFY    Version stamps bumped to v141 (SHJ-141-250626).
+
+  ------------------------------------------------------------------
+  v140  —  2026-06-25   |   S/N: SHJ-140-250626
+  ------------------------------------------------------------------
+    1. HIDE     Party Name and Amount columns completely on Records list in Agent mode.
+    2. FIX      Field extraction in getAllRecords() to support both Admin/Agent modes correctly.
+    3. VERIFIED 20-day purge rule is active and fully functional on sheet pull sync.
+
+  ------------------------------------------------------------------
+  v139  —  2026-06-25   |   S/N: SHJ-139-250626
+  ------------------------------------------------------------------
+    1. REMOVE   Blank rows completely from estimate A5 copies (Customer, Agent, Gate Pass) and re-index S.No.
+    2. FIX      Rate column visibility on Agent Copy: simplified the selectors to avoid override issues.
+    3. ALIGN    Aligned COPIES array configuration for the Agent copy.
+
+  ------------------------------------------------------------------
   v138  —  2026-06-25   |   S/N: SHJ-138-250626
   ------------------------------------------------------------------
     1. RESTORE  Total column on Agent Copy (displays S.No, Qty, Description, Total; hides Rate).
@@ -352,19 +516,103 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="theme-color" content="#1a3a6b">
-<title>Shreeji Industries — Full System v138 PWA</title>
-<meta name="shj-build" content="v138|SHJ-138-250626|2026-06-25">
+<title>Shreeji Industries — Full System v160 PWA</title>
+<meta name="shj-build" content="v160|SHJ-160-290726|2026-07-29">
 <meta name="shj-update-source" content="https://raw.githubusercontent.com/rickey1620022-coder/Shreeji/main/index.html">
 <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Source+Sans+3:wght@300;400;600;700&family=Roboto+Mono:wght@400;500;700&family=Barlow:wght@400;600;700;900&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#eef1f6;--white:#fff;--border:#cdd5e0;--primary:#1a3a6b;--text:#1a1f2e;--muted:#5a6480;--input-bg:#f5f8ff;--radius:10px;--shadow:0 2px 12px rgba(26,58,107,.10);}
 *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent;}
 html,body{background:var(--bg);color:var(--text);font-family:'Source Sans 3',sans-serif;font-size:14px;min-height:100vh;}
-.app-switcher{background:#f0f2f7;display:flex;align-items:center;height:44px;position:sticky;top:0;z-index:300;border-bottom:1px solid #c0cce8;box-shadow:0 1px 6px rgba(0,0,0,.08);}
-.app-sw-btn{flex:1;height:100%;border:none;background:transparent;color:#3a4570;font-family:'Source Sans 3',sans-serif;font-size:.72rem;font-weight:700;letter-spacing:.8px;text-transform:uppercase;cursor:pointer;transition:all .2s;border-bottom:3px solid transparent;display:flex;align-items:center;justify-content:center;gap:5px;}
+.app-switcher{background:#f0f2f7;display:flex;align-items:center;height:44px;position:sticky;top:0;z-index:300;border-bottom:1px solid #c0cce8;box-shadow:0 1px 6px rgba(0,0,0,.08);overflow-x:auto;scrollbar-width:none;}
+.app-switcher::-webkit-scrollbar{display:none;}
+.app-sw-btn{flex:1 0 auto;padding:0 15px;height:100%;border:none;background:transparent;color:#3a4570;font-family:'Source Sans 3',sans-serif;font-size:.72rem;font-weight:700;letter-spacing:.8px;text-transform:uppercase;cursor:pointer;transition:all .2s;border-bottom:3px solid transparent;display:flex;align-items:center;justify-content:center;gap:5px;white-space:nowrap;}
 .app-sw-btn.active{color:#1a1f2e;border-bottom-color:#f0a500;background:rgba(240,165,0,.10);}
 .app-sw-btn:hover:not(.active){color:#1a1f2e;}
-.app-divider{width:1px;background:#c0cce8;height:60%;}
+.app-divider{width:1px;background:#c0cce8;height:60%;flex-shrink:0;}
+/* --- A5 Address Label Printer styles --- */
+.adr-label {
+  width: 148mm;
+  height: 210mm;
+  background: #fff;
+  padding: 10mm;
+  display: flex;
+  flex-direction: column;
+  border: 1.5px solid #333;
+  color: #000;
+  box-sizing: border-box;
+}
+.adr-header {
+  text-align: center;
+  border-bottom: 2px solid #000;
+  padding-bottom: 6mm;
+  margin-bottom: 6mm;
+}
+.adr-header h1 {
+  margin: 0;
+  font-size: 22pt;
+  letter-spacing: 1px;
+  color: #000;
+}
+.adr-header p {
+  margin: 2px 0 0;
+  font-size: 9pt;
+  color: #333;
+}
+.adr-from, .adr-to {
+  margin-bottom: 6mm;
+  display: flex;
+  flex-direction: column;
+}
+.adr-label-tag {
+  font-size: 9pt;
+  font-weight: bold;
+  text-transform: uppercase;
+  background: #000;
+  color: #fff;
+  display: inline-block;
+  padding: 2px 8px;
+  margin-bottom: 3mm;
+  width: fit-content;
+}
+.adr-meta {
+  display: flex;
+  gap: 4mm;
+  margin-bottom: 6mm;
+}
+.adr-meta-item {
+  flex: 1;
+  border: 1.5px solid #333;
+  padding: 3mm;
+}
+.adr-meta-item label {
+  font-size: 8pt;
+  font-weight: bold;
+  display: block;
+  color: #555;
+  margin-bottom: 2px;
+}
+.adr-meta-item span {
+  font-size: 12pt;
+  font-weight: bold;
+  display: block;
+  color: #000;
+}
+.adr-footer {
+  margin-top: auto;
+  text-align: center;
+  font-size: 8pt;
+  color: #666;
+  border-top: 1px solid #ccc;
+  padding-top: 3mm;
+}
+.prev-placeholder-text:empty::before {
+  content: "Preview will appear here...";
+  color: #aaa;
+  font-style: italic;
+  font-size: 11pt;
+  font-weight: normal;
+}
 #section-invoice{display:block;}
 #section-flow{display:none;}
 .app-header{background:var(--primary);padding:0 14px;box-shadow:0 2px 8px rgba(0,0,0,.25);display:flex;align-items:center;gap:10px;height:50px;}
@@ -1212,7 +1460,14 @@ async function v42PullMerge(){
   // Mirror to IndexedDB
   await v42Mirror();
   // Trigger UI refresh if available
-  if(typeof render==='function') try{render();}catch(e){}
+  if(typeof render==='function'){
+    try{
+      var active = document.activeElement;
+      if(!active || (active.tagName !== 'INPUT' && active.tagName !== 'TEXTAREA')){
+        render();
+      }
+    }catch(e){}
+  }
   if(typeof refreshPrev==='function') try{refreshPrev();}catch(e){}
   // v85 FIX (money-flow cross-device): the pull merged money-flow data into
   // localStorage but never re-rendered the Money Flow screen, so entries added
@@ -1352,8 +1607,8 @@ body { padding-bottom: env(safe-area-inset-bottom); }
   </div>
   <div id="pin-err" style="margin-top:20px;font-size:.78rem;color:#ff6b6b;opacity:0;transition:opacity .3s;letter-spacing:.5px;">Incorrect PIN. Try again.</div>
   <div style="margin-top:32px;text-align:center;line-height:1.7;">
-    <div style="font-size:.6rem;color:rgba(255,255,255,.28);letter-spacing:1px;">SHREEJI v138 · PROTECTED</div>
-    <div style="font-size:.58rem;color:rgba(255,255,255,.2);letter-spacing:.5px;">Updated 25 June 2026 &nbsp;·&nbsp; S/N: SHJ-138-250626</div>
+    <div style="font-size:.6rem;color:rgba(255,255,255,.28);letter-spacing:1px;">SHREEJI v160 · PROTECTED</div>
+    <div style="font-size:.58rem;color:rgba(255,255,255,.2);letter-spacing:.5px;">Updated 29 July 2026 &nbsp;·&nbsp; S/N: SHJ-160-290726</div>
   </div>
 </div>
 <style>
@@ -1441,6 +1696,10 @@ body { padding-bottom: env(safe-area-inset-bottom); }
   <button class="app-sw-btn" id="sw-money" onclick="showSection('money')">💰 Money Flow</button>
   <div class="app-divider"></div>
   <button class="app-sw-btn" id="sw-estimate" onclick="showSection('estimate')">📝 Estimate</button>
+  <div class="app-divider"></div>
+  <button class="app-sw-btn" id="sw-address" onclick="showSection('address')">📍 Address Print</button>
+  <div class="app-divider"></div>
+  <button class="app-sw-btn" id="sw-market" onclick="showSection('market')">📈 Market Rate</button>
 </div>
 
 <div id="section-invoice">
@@ -1659,7 +1918,35 @@ body { padding-bottom: env(safe-area-inset-bottom); }
     <div class="field-row"><div class="field-icon">🆔</div><div class="field-info"><div class="field-name">Customer GSTIN</div></div><input type="text" class="wide" id="nmq-custgst" placeholder="GSTIN (optional)" oninput="nmqUpdHeader()"></div>
     <div class="field-row"><div class="field-icon">📅</div><div class="field-info"><div class="field-name">Date</div></div><input type="date" class="num" id="nmq-date" oninput="nmqUpdHeader()"></div>
     <div class="field-row"><div class="field-icon">📝</div><div class="field-info"><div class="field-name">PI / Quote No.</div></div><input type="text" class="num" id="nmq-no" placeholder="NMQ-001" oninput="nmqUpdHeader()"></div>
+    <div class="field-row"><div class="field-icon">📄</div><div class="field-info"><div class="field-name">Document Type</div></div><select id="nmq-doc-type" onchange="nmqUpdHeader()" style="max-width:160px; padding:6px 8px; border:1px solid #cdd2da; border-radius:7px; font-size:.82rem; font-family:'Barlow',sans-serif;"><option value="Quotation">Quotation</option><option value="PI">Proforma Invoice</option></select></div>
   </div>
+
+  <!-- ── Shipping Details ── -->
+  <details id="nmq-ship-details" style="margin-bottom:11px;">
+    <summary class="card-header" style="cursor:pointer;list-style:none;background:#1a3a6b;color:#fff;padding:10px 14px;border-radius:10px;font-weight:700;font-size:.82rem;letter-spacing:.5px;">🚚 Shipping Details (tap to edit)</summary>
+    <div class="card" style="border-radius:0 0 10px 10px;border-top:none;margin-top:0;">
+      <div class="field-row" style="background:#f8f9ff; padding: 8px 10px;">
+        <div class="field-icon">☑️</div>
+        <div class="field-info"><div class="field-name">Same as Customer (Billing)</div></div>
+        <input type="checkbox" id="nmq-ship-same" onchange="nmqToggleShipSame()" style="width:18px;height:18px;">
+      </div>
+      <div class="field-row">
+        <div class="field-icon">🏢</div>
+        <div class="field-info"><div class="field-name">Ship To Company / Name</div></div>
+        <input type="text" class="wide" id="nmq-ship-name" placeholder="Same as customer name" oninput="nmqUpdHeader()">
+      </div>
+      <div class="field-row">
+        <div class="field-icon">🆔</div>
+        <div class="field-info"><div class="field-name">Ship To GSTIN</div></div>
+        <input type="text" class="wide" id="nmq-ship-gst" placeholder="Same as customer GSTIN" oninput="nmqUpdHeader()">
+      </div>
+      <div class="field-row">
+        <div class="field-icon">📍</div>
+        <div class="field-info"><div class="field-name">Ship To Address</div></div>
+        <input type="text" class="wide" id="nmq-ship-addr" placeholder="Same as customer address" oninput="nmqUpdHeader()">
+      </div>
+    </div>
+  </details>
 
   <!-- ── Add Item Row ── -->
   <div class="card" style="margin-bottom:11px;">
@@ -1701,6 +1988,17 @@ body { padding-bottom: env(safe-area-inset-bottom); }
     <div class="field-row"><div class="field-icon">🚚</div><div class="field-info"><div class="field-name">Freight / Transport (₹)</div></div><input type="number" class="num" id="nmq-freight" placeholder="0" min="0" step="any" oninput="nmqRender()" style="max-width:110px;"><div class="field-unit">₹</div></div>
     <div class="field-row"><div class="field-icon">📝</div><div class="field-info"><div class="field-name">Notes / Terms</div></div></div>
     <textarea id="nmq-notes" rows="3" style="width:100%;border:1px solid #cdd2da;border-radius:7px;padding:9px;font-size:.82rem;font-family:'Barlow',sans-serif;resize:vertical;margin-top:4px;" placeholder="e.g. GST extra, delivery 7 days, valid 30 days…" oninput="nmqUpdHeader()"></textarea>
+  </div>
+
+  <!-- ── Terms & Conditions ── -->
+  <div class="card" style="margin-bottom:11px;">
+    <div class="card-header" style="display:flex;justify-content:space-between;align-items:center;">
+      <span>📋 Terms &amp; Conditions</span>
+      <button onclick="nmqAddTerm()" style="background:#1a3a6b;color:#fff;border:none;border-radius:5px;padding:4px 10px;font-size:.72rem;cursor:pointer;font-weight:700;">+ Add Point</button>
+    </div>
+    <div id="nmq-terms-container" style="padding:10px;display:flex;flex-direction:column;gap:8px;">
+      <!-- Dynamic list of terms -->
+    </div>
   </div>
 
   <!-- ── Actions ── -->
@@ -1810,13 +2108,24 @@ body { padding-bottom: env(safe-area-inset-bottom); }
     <div class="card" style="border-radius:0 0 10px 10px;border-top:none;margin-top:0;">
       <input type="hidden" id="pdb-edit-code">
       <div class="field-row"><div class="field-icon">📏</div><div class="field-info"><div class="field-name">Size (mm or inch)</div><div class="field-sub">Box 1 — e.g. 45mm</div></div><input type="text" class="wide" id="pdb-size" placeholder="e.g. 45mm"></div>
-      <div class="field-row"><div class="field-icon">📐</div><div class="field-info"><div class="field-name">Section Name</div><div class="field-sub">Box 2 — e.g. 18line</div></div><input type="text" class="wide" id="pdb-section" placeholder="e.g. 18line"></div>
-      <div class="field-row"><div class="field-icon">🔩</div><div class="field-info"><div class="field-name">No. of MOSFET Holes</div><div class="field-sub">Box 3 — e.g. 3</div></div><input type="text" class="wide" id="pdb-mosfet" placeholder="e.g. 3"></div>
+      <div class="field-row"><div class="field-icon">📐</div><div class="field-info"><div class="field-name">Section Name</div><div class="field-sub">Box 2 — e.g. 18line</div></div><input type="text" class="wide" id="pdb-section" placeholder="e.g. 18line" oninput="pdbHandleCodeField()"></div>
+      <div class="field-row"><div class="field-icon">🔩</div><div class="field-info"><div class="field-name">No. of MOSFET Holes</div><div class="field-sub">Box 3 — e.g. 3</div></div><input type="text" class="wide" id="pdb-mosfet" placeholder="e.g. 3" oninput="pdbHandleCodeField()"></div>
       <div class="field-row"><div class="field-icon">🎨</div><div class="field-info"><div class="field-name">Finish</div><div class="field-sub">Box 4 — Neutral White or Black</div></div><select class="wide" id="pdb-finish"><option value="Neutral White">Neutral White</option><option value="Black">Black</option></select></div>
       <div class="field-row"><div class="field-icon">🛠️</div><div class="field-info"><div class="field-name">Tapping or Drill</div><div class="field-sub">Box 5</div></div><select class="wide" id="pdb-process"><option value="Tapping">Tapping</option><option value="Drill">Drill</option></select></div>
-      <div class="field-row"><div class="field-icon">🏷️</div><div class="field-info"><div class="field-name">Product Code</div><div class="field-sub">Box 6 — manual, e.g. C450</div></div><input type="text" class="wide" id="pdb-code" placeholder="e.g. C450" style="text-transform:uppercase;letter-spacing:1px;font-family:'Roboto Mono',monospace;" oninput="this.value=this.value.toUpperCase()"></div>
+      <div class="field-row"><div class="field-icon">🏷️</div><div class="field-info"><div class="field-name">Product Code</div><div class="field-sub">Box 6 — manual, e.g. C450</div></div><input type="text" class="wide" id="pdb-code" placeholder="e.g. C450" style="text-transform:uppercase;letter-spacing:1px;font-family:'Roboto Mono',monospace;" oninput="this.value=this.value.toUpperCase(); pdbHandleCodeField();" onclick="pdbHandleCodeField()"></div>
       <div class="field-row"><div class="field-icon">💰</div><div class="field-info"><div class="field-name">Price</div><div class="field-sub">Optional — for later use</div></div><input type="text" inputmode="decimal" class="wide" id="pdb-price" placeholder="optional"></div>
       <div class="field-row"><div class="field-icon">🧾</div><div class="field-info"><div class="field-name">HSN Code</div><div class="field-sub">Optional</div></div><input type="text" class="wide" id="pdb-hsn" placeholder="optional e.g. 7604"></div>
+      <div class="field-row">
+        <div class="field-icon">🏷️</div>
+        <div class="field-info"><div class="field-name">Tags / Categories</div><div class="field-sub">Select tags or add new custom tags</div></div>
+        <div class="wide" style="display:flex;flex-direction:column;gap:8px;padding-top:4px;">
+          <div id="pdb-tags-container" style="display:flex;flex-wrap:wrap;gap:6px;"></div>
+          <div style="display:flex;gap:6px;align-items:center;margin-top:2px;">
+            <input type="text" id="pdb-new-tag-input" placeholder="New Tag..." style="flex:1;font-size:.74rem;padding:6px 10px;border:1px solid #cdd;border-radius:6px;" autocomplete="off">
+            <button type="button" onclick="pdbAddNewTagBtn()" style="padding:6px 12px;background:#1a3a6b;color:#fff;border:none;border-radius:6px;font-size:.74rem;font-weight:700;cursor:pointer;">+ Add</button>
+          </div>
+        </div>
+      </div>
       <div class="field-row" style="background:#f0f4ff;border-top:1px solid #c0d0f0;min-height:auto;padding:10px 12px;gap:8px;flex-wrap:wrap;">
         <button onclick="pdbSave()" style="flex:1;background:#1a3a6b;color:white;border:none;border-radius:7px;padding:9px 14px;font-size:.82rem;font-weight:700;cursor:pointer;">💾 Save Product</button>
         <button onclick="pdbClearForm()" style="flex:0 0 auto;background:#aaa;color:white;border:none;border-radius:7px;padding:9px 12px;font-size:.82rem;font-weight:700;cursor:pointer;">✕ Clear</button>
@@ -1839,11 +2148,12 @@ body { padding-bottom: env(safe-area-inset-bottom); }
             <th style="padding:8px 6px;text-align:center;width:64px;">Process</th>
             <th style="padding:8px 6px;text-align:center;width:60px;">Price</th>
             <th style="padding:8px 6px;text-align:center;width:62px;">HSN</th>
+            <th style="padding:8px 6px;text-align:center;width:120px;">Tags</th>
             <th style="padding:8px 5px;text-align:center;width:60px;">Action</th>
           </tr>
         </thead>
         <tbody id="pdb-tbody">
-          <tr><td colspan="10" style="text-align:center;padding:22px;color:#aaa;">No products saved yet. Add one above ↑</td></tr>
+          <tr><td colspan="11" style="text-align:center;padding:22px;color:#aaa;">No products saved yet. Add one above ↑</td></tr>
         </tbody>
       </table>
     </div>
@@ -2118,13 +2428,25 @@ function showSection(w){
   document.getElementById('section-flow').style.display=w==='flow'?'block':'none';
   document.getElementById('section-money').style.display=w==='money'?'block':'none';
   document.getElementById('section-estimate').style.display=w==='estimate'?'block':'none';
+  document.getElementById('section-address').style.display=w==='address'?'block':'none';
+  document.getElementById('section-market').style.display=w==='market'?'block':'none';
   document.getElementById('sw-invoice').classList.toggle('active',w==='invoice');
   document.getElementById('sw-flow').classList.toggle('active',w==='flow');
   document.getElementById('sw-money').classList.toggle('active',w==='money');
   document.getElementById('sw-estimate').classList.toggle('active',w==='estimate');
+  document.getElementById('sw-address').classList.toggle('active',w==='address');
+  document.getElementById('sw-market').classList.toggle('active',w==='market');
   document.getElementById('mainBar').style.display='none';
   document.getElementById('invBar').style.display='none';
   if(w==='invoice'){
+    // Restore page-custdb and page-proddb to section-invoice if they were moved
+    ['custdb', 'proddb'].forEach(name => {
+      const pgEl = document.getElementById('page-' + name);
+      const targetParent = document.getElementById('section-invoice');
+      if (pgEl && targetParent && pgEl.parentNode !== targetParent) {
+        targetParent.appendChild(pgEl);
+      }
+    });
     const cur=document.querySelector('.page.active');
     const isInv=cur&&cur.id==='page-invoice';
     document.getElementById('mainBar').style.display=isInv?'none':'flex';
@@ -2133,6 +2455,8 @@ function showSection(w){
   if(w==='flow'){render();refreshPrev();}
   if(w==='money'){mfInit();}
   if(w==='estimate'){estInit();}
+  if(w==='address'){initAddressSection();}
+  if(w==='market'){recalcMarketRates();}
 }
 
 // ═══════════════════════════════════════════════════════════════
@@ -2615,6 +2939,15 @@ function scaleInvoice(){
 
 // ─── Tab navigation ───
 function go(name){
+  if (name === 'custdb' || name === 'proddb') {
+    const targetParent = document.getElementById('section-invoice');
+    const pgEl = document.getElementById('page-' + name);
+    if (targetParent && pgEl) {
+      if (pgEl.parentNode !== targetParent) {
+        targetParent.appendChild(pgEl);
+      }
+    }
+  }
   const pages=['form','calc','invoice','quote','nmquote','custdb','proddb'];
   pages.forEach((n,i)=>{
     const tab=document.querySelectorAll('#section-invoice .inv-tab')[i];
@@ -3750,14 +4083,14 @@ function hlText(t,q){if(!q)return esc(t);const i=t.toLowerCase().indexOf(q.toLow
 function score(it,q){if(!q)return 0;const ql=q.toLowerCase();
   if(it.code.toLowerCase()===ql||it.name.toLowerCase()===ql)return 100;
   if(it.code.toLowerCase().startsWith(ql))return 80;if(it.name.toLowerCase().startsWith(ql))return 70;
-  if(it.wpl.toFixed(3).startsWith(q))return 65;if(it.code.toLowerCase().includes(ql))return 50;
+  if(Number(it.wpl||0).toFixed(3).startsWith(q))return 65;if(it.code.toLowerCase().includes(ql))return 50;
   if(it.name.toLowerCase().includes(ql))return 40;return-1;}
 function buildDrop(its,q,iid){
   if(!its.length)return'<div class="ac-empty">No matching items</div>';
   const st=acState[iid]||{};
   return its.map((it,i)=>{const sc=it.stock;const cls=sc<=0?'zero':sc<10?'low':'ok';
     return`<div class="ac-item${i===st.cursor?' active-item':''}" onmousedown="acSel('${iid}','${esc(it.code)}')" data-idx="${i}">
-      <div class="ail"><div class="aic">${hlText(it.code,q)}</div><div class="ain">${hlText(it.name,q)} · <span style="color:#2dd4bf;font-size:.66rem;">${hlText(it.wpl.toFixed(3),q)} kg/pcs</span></div></div>
+      <div class="ail"><div class="aic">${hlText(it.code,q)}</div><div class="ain">${hlText(it.name,q)} · <span style="color:#2dd4bf;font-size:.66rem;">${hlText(Number(it.wpl||0).toFixed(3),q)} kg/pcs</span></div></div>
       <div class="air"><div class="aistk ${cls}">${sc} PCS</div></div></div>`;}).join('');}
 function acSearch(iid){
   const isOut=iid==='out';
@@ -3853,7 +4186,22 @@ function acKey(e,iid){
   const st=acState[iid];
   if(e.key==='ArrowDown'){e.preventDefault();st.cursor=Math.min(st.cursor+1,its.length-1);}
   else if(e.key==='ArrowUp'){e.preventDefault();st.cursor=Math.max(st.cursor-1,-1);}
-  else if(e.key==='Enter'){e.preventDefault();if(st.cursor>=0&&its[st.cursor]){const m=its[st.cursor].getAttribute('onmousedown').match(/'([^']+)'/g);if(m&&m[1])acSel(iid,m[1].replace(/'/g,''));}return;}
+  else if(e.key==='Enter'){
+    e.preventDefault();
+    if(st.cursor>=0&&its[st.cursor]){
+      const om = its[st.cursor].getAttribute('onmousedown');
+      const m = om.match(/'([^']+)'/g);
+      if(m && m[1]){
+        const code = m[1].replace(/'/g,'');
+        if(code.startsWith('TR-')){
+          acSelTrade(null, iid, code);
+        } else {
+          acSel(iid, code);
+        }
+      }
+    }
+    return;
+  }
   else if(e.key==='Escape'){acClose(iid);return;}
   its.forEach((el,i)=>el.classList.toggle('active-item',i===st.cursor));
   if(st.cursor>=0&&its[st.cursor])its[st.cursor].scrollIntoView({block:'nearest'});
@@ -6007,6 +6355,102 @@ async function pdbPost(payload){
 // Coerce ANY value to a safe HTML string (numbers from the sheet won't crash)
 function pdbEsc(s){ return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
 
+// --- Product DB Selectable Tags Helpers ---
+function pdbGetSelectableTags() {
+  const defaults = ['Special Purpose HS', 'Common Market', 'DJ', 'TO220 Package', 'Pin Based'];
+  let custom = [];
+  try { custom = JSON.parse(localStorage.getItem('shj_custom_tags') || '[]'); } catch(e) {}
+  
+  // Scan local db for any custom tags
+  try {
+    const db = prodDbLoad();
+    db.forEach(p => {
+      if (p.tags) {
+        p.tags.split(',').forEach(t => {
+          const clean = t.trim();
+          if (clean && !defaults.includes(clean) && !custom.includes(clean)) {
+            custom.push(clean);
+          }
+        });
+      }
+    });
+  } catch(e) {}
+  
+  localStorage.setItem('shj_custom_tags', JSON.stringify(custom));
+  return [...defaults, ...custom];
+}
+
+function pdbInitFormTags(activeTagsStr = '') {
+  const container = document.getElementById('pdb-tags-container');
+  if (!container) return;
+  
+  const inp = document.getElementById('pdb-new-tag-input');
+  if (inp) inp.value = '';
+  
+  const activeArr = (activeTagsStr || '').split(',').map(t => t.trim()).filter(Boolean);
+  const tags = pdbGetSelectableTags();
+  
+  container.innerHTML = tags.map(tag => {
+    const isActive = activeArr.includes(tag);
+    const bg = isActive ? '#1a3a6b' : 'transparent';
+    const fg = isActive ? '#fff' : '#5a6480';
+    const border = isActive ? '#1a3a6b' : '#cdd5e0';
+    const cls = isActive ? 'pdb-tag-pill active' : 'pdb-tag-pill';
+    return `<span class="${cls}" data-tag="${pdbEsc(tag)}" onclick="pdbToggleTag('${pdbEsc(tag).replace(/'/g, "\\'")}')" style="display:inline-block;padding:3px 10px;border-radius:15px;border:1px solid ${border};background:${bg};color:${fg};font-size:.7rem;font-weight:700;cursor:pointer;user-select:none;transition:all .15s;margin-right:4px;margin-bottom:4px;">${pdbEsc(tag)}</span>`;
+  }).join('');
+}
+
+function pdbToggleTag(tagText) {
+  const container = document.getElementById('pdb-tags-container');
+  if (!container) return;
+  const pills = container.querySelectorAll('.pdb-tag-pill');
+  pills.forEach(p => {
+    if (p.dataset.tag === tagText) {
+      const isActive = p.classList.contains('active');
+      if (isActive) {
+        p.classList.remove('active');
+        p.style.background = 'transparent';
+        p.style.color = '#5a6480';
+        p.style.borderColor = '#cdd5e0';
+      } else {
+        p.classList.add('active');
+        p.style.background = '#1a3a6b';
+        p.style.color = 'white';
+        p.style.borderColor = '#1a3a6b';
+      }
+    }
+  });
+}
+
+function pdbAddNewTagBtn() {
+  const inp = document.getElementById('pdb-new-tag-input');
+  if (!inp) return;
+  const val = inp.value.trim();
+  if (!val) return;
+  
+  let custom = [];
+  try { custom = JSON.parse(localStorage.getItem('shj_custom_tags') || '[]'); } catch(e) {}
+  const defaults = ['Special Purpose HS', 'Common Market', 'DJ', 'TO220 Package', 'Pin Based'];
+  if (!defaults.includes(val) && !custom.includes(val)) {
+    custom.push(val);
+    localStorage.setItem('shj_custom_tags', JSON.stringify(custom));
+  }
+  
+  const container = document.getElementById('pdb-tags-container');
+  const activeTags = [];
+  if (container) {
+    container.querySelectorAll('.pdb-tag-pill.active').forEach(p => {
+      activeTags.push(p.dataset.tag);
+    });
+  }
+  if (!activeTags.includes(val)) {
+    activeTags.push(val);
+  }
+  
+  pdbInitFormTags(activeTags.join(', '));
+  inp.value = '';
+}
+
 // Build a readable name from the boxes, e.g. "45mm · 18line · 3MOSFET · Neutral White · Tapping"
 function pdbName(p){
   // e.g. "45mm 18line 4mos white tapping c450"
@@ -6035,6 +6479,7 @@ function pdbRender(){
         String(p.section||'').toLowerCase().includes(q) ||
         String(p.finish||'').toLowerCase().includes(q) ||
         String(p.process||'').toLowerCase().includes(q) ||
+        String(p.tags||'').toLowerCase().includes(q) ||
         pdbName(p).toLowerCase().includes(q))
     : db;
 
@@ -6042,12 +6487,13 @@ function pdbRender(){
   if(!tbody) return;
 
   if(!filtered.length){
-    tbody.innerHTML = `<tr><td colspan="10" style="text-align:center;padding:22px;color:#aaa;">${q?'No products match your search.':'No products saved yet. Add one above ↑'}</td></tr>`;
+    tbody.innerHTML = `<tr><td colspan="11" style="text-align:center;padding:22px;color:#aaa;">${q?'No products match your search.':'No products saved yet. Add one above ↑'}</td></tr>`;
     return;
   }
 
   tbody.innerHTML = filtered.map((p,i) => {
     const safeJson = pdbEsc(JSON.stringify(p));
+    const tagBadges = (p.tags || '').split(',').map(t=>t.trim()).filter(Boolean).map(t=>`<span style="display:inline-block;padding:2px 6px;margin:2px;border-radius:10px;background:#eef1f6;color:#1a3a6b;font-size:.62rem;font-weight:bold;border:1px solid #cdd5e0;">${pdbEsc(t)}</span>`).join('');
     return `<tr style="border-bottom:1px solid #e4e8f0;${i%2===0?'':'background:#f8faff;'}">
       <td style="text-align:center;padding:7px 5px;font-weight:700;color:#1a3a6b;">${i+1}</td>
       <td style="text-align:center;padding:7px 5px;font-family:'Roboto Mono',monospace;font-size:.75rem;font-weight:700;color:#2252a0;letter-spacing:1px;">${pdbEsc(p.code||'—')}</td>
@@ -6058,6 +6504,7 @@ function pdbRender(){
       <td style="text-align:center;padding:7px 5px;">${pdbEsc(p.process||'—')}</td>
       <td style="text-align:center;padding:7px 5px;font-family:'Roboto Mono',monospace;font-size:.72rem;">${p.price!==''&&p.price!=null&&p.price!=='—'?pdbEsc(p.price):'—'}</td>
       <td style="text-align:center;padding:7px 5px;font-family:'Roboto Mono',monospace;font-size:.72rem;color:#555;">${pdbEsc(p.hsn||'—')}</td>
+      <td style="text-align:center;padding:7px 5px;">${tagBadges || '—'}</td>
       <td style="text-align:center;padding:5px 4px;">
         <button onclick='pdbEdit(${safeJson})' style="background:#1a3a6b;color:white;border:none;border-radius:5px;padding:4px 8px;font-size:.68rem;font-weight:700;cursor:pointer;margin-bottom:3px;display:block;width:100%;">✏️ Edit</button>
         <button onclick='pdbDelete("${pdbEsc(p.code)}")' style="background:#dc2626;color:white;border:none;border-radius:5px;padding:4px 8px;font-size:.68rem;font-weight:700;cursor:pointer;display:block;width:100%;">🗑 Del</button>
@@ -6080,6 +6527,15 @@ function pdbSave(){
   if(!code){ alert('Enter a Product Code (Box 6) — it is the unique key.'); return; }
   if(!size && !section){ alert('Enter at least a Size or a Section.'); return; }
 
+  const container = document.getElementById('pdb-tags-container');
+  const activeTags = [];
+  if (container) {
+    container.querySelectorAll('.pdb-tag-pill.active').forEach(p => {
+      activeTags.push(p.dataset.tag);
+    });
+  }
+  const tagsStr = activeTags.join(', ');
+
   const db = prodDbLoad();
   const rec = {
     code: code,
@@ -6090,6 +6546,7 @@ function pdbSave(){
     process: process,
     price: price,
     hsn: hsn,
+    tags: tagsStr,
     name: pdbName({size,section,mosfet,finish,process,code}),
     updatedOn: new Date().toISOString().slice(0,10)
   };
@@ -6107,7 +6564,7 @@ function pdbSave(){
   pdbPost({ action:'SAVE_PRODUCT',
     code:rec.code, size:rec.size, section:rec.section, mosfet:rec.mosfet,
     finish:rec.finish, process:rec.process, price:rec.price, hsn:rec.hsn,
-    name:rec.name, updatedOn:rec.updatedOn }).catch(()=>{});
+    tags:rec.tags, name:rec.name, updatedOn:rec.updatedOn }).catch(()=>{});
   alert('✓ Product saved!');
 }
 
@@ -6123,6 +6580,7 @@ function pdbEdit(rec){
   set('pdb-code',      rec.code);
   set('pdb-price',     rec.price);
   set('pdb-hsn',       rec.hsn);
+  pdbInitFormTags(rec.tags || '');
   const wrap = document.getElementById('pdb-form-wrap');
   if(wrap){ wrap.setAttribute('open',''); wrap.scrollIntoView({behavior:'smooth',block:'start'}); }
 }
@@ -6156,7 +6614,7 @@ async function pdbPullAll(){
       if(key) map[key] = {
         code:S(rc.code), size:S(rc.size), section:S(rc.section),
         mosfet:S(rc.mosfet), finish:S(rc.finish), process:S(rc.process),
-        price:S(rc.price), hsn:S(rc.hsn),
+        price:S(rc.price), hsn:S(rc.hsn), tags:S(rc.tags),
         name:S(rc.name)||pdbName(rc), updatedOn:S(rc.updatedOn)
       };
     });
@@ -6184,7 +6642,7 @@ async function pdbPushAll(){
       await pdbPost({ action:'SAVE_PRODUCT', code:p.code, size:p.size||'',
         section:p.section||'', mosfet:p.mosfet||'', finish:p.finish||'',
         process:p.process||'', price:p.price||'', hsn:p.hsn||'',
-        name:pdbName(p), updatedOn:p.updatedOn||'' });
+        tags:p.tags||'', name:pdbName(p), updatedOn:p.updatedOn||'' });
       ok++;
     }catch(e){}
   }
@@ -6197,6 +6655,32 @@ function pdbClearForm(){
   });
   const f=document.getElementById('pdb-finish'); if(f) f.value='Neutral White';
   const pr=document.getElementById('pdb-process'); if(pr) pr.value='Tapping';
+  pdbInitFormTags('');
+}
+
+function pdbHandleCodeField() {
+  const codeEl = document.getElementById('pdb-code');
+  const secEl = document.getElementById('pdb-section');
+  const mosEl = document.getElementById('pdb-mosfet');
+  if (!codeEl || !secEl || !mosEl) return;
+
+  const codeVal = codeEl.value.trim().toUpperCase();
+  const secVal = secEl.value.trim();
+  const mosVal = mosEl.value.trim();
+
+  if (document.activeElement === codeEl || codeVal) {
+    const match = codeVal.match(/^(?:SHJ-)?([^-]+)-([^-]+)$/);
+    if (match) {
+      secEl.value = match[1];
+      mosEl.value = match[2];
+    }
+  } else if (secVal && mosVal) {
+    let formattedMos = mosVal;
+    if (/^\d+$/.test(mosVal) && mosVal.length === 1) {
+      formattedMos = '0' + mosVal;
+    }
+    codeEl.value = 'SHJ-' + secVal.toUpperCase() + '-' + formattedMos.toUpperCase();
+  }
 }
 
 // ═══════════════════════════════════════════════════════════════
@@ -6217,12 +6701,28 @@ function estDbSave(arr){ localStorage.setItem(EST_DB_KEY, JSON.stringify(arr)); 
 
 // ── Sub-tab switcher ────────────────────────────────────────
 function estGo(page){
-  ['new','view','list','grid'].forEach(p=>{
+  if (page === 'custdb' || page === 'proddb') {
+    const targetParent = document.getElementById('est-page-' + page);
+    const pgEl = document.getElementById('page-' + page);
+    if (targetParent && pgEl) {
+      if (pgEl.parentNode !== targetParent) {
+        targetParent.appendChild(pgEl);
+      }
+    }
+  }
+
+  ['new','view','list','grid','custdb','proddb'].forEach(p=>{
     const tab=document.getElementById('est-tab-'+p);
     const pg=document.getElementById('est-page-'+p);
     if(tab) tab.classList.toggle('active',p===page);
     if(pg)  pg.style.display=p===page?'block':'none';
   });
+
+  const cdb = document.getElementById('page-custdb');
+  if (cdb) cdb.style.display = page === 'custdb' ? 'block' : '';
+  const pdb = document.getElementById('page-proddb');
+  if (pdb) pdb.style.display = page === 'proddb' ? 'block' : '';
+
   const bar=document.getElementById('est-bar');
   if(bar) bar.style.display=page==='new'?'flex':'none';
   // Show order buttons only for PI on preview page
@@ -6230,6 +6730,8 @@ function estGo(page){
   if(ob) ob.style.display=(page==='view'&&estType==='pi')?'block':'none';
   if(page==='list') estRenderList();
   if(page==='grid') grdInit();
+  if(page==='custdb') cdbRender();
+  if(page==='proddb') { pdbRender(); pdbTestConn(); }
 }
 
 // ── Grid Entry Tab ───────────────────────────────────────────
@@ -6418,7 +6920,7 @@ function estInit(){
   if(dateEl&&!dateEl.value) dateEl.value=new Date().toISOString().slice(0,10);
   const noEl=document.getElementById('est-no');
   if(noEl&&!noEl.value) noEl.value=estNextNo(estType);
-  if(!estItems.length) estItems=[{no:'1',desc:'',qty:1,uom:'PCS',rate:0,amount:0}];
+  if(!estItems.length) estItems=[{no:'1',desc:'',qty:'',uom:'PCS',rate:0,amount:0}];
   estSetType(estType);
   estRenderItems();
 }
@@ -6477,26 +6979,116 @@ function estSuggestRate(i, desc){
   }
 }
 
+// ── Price History Suggestions System ────────────────────────
+function getProductCodeByDesc(desc) {
+  if (!desc) return null;
+  try {
+    const prods = JSON.parse(localStorage.getItem('shj_product_db')||'[]');
+    const p = prods.find(x => x.name === desc || x.code === desc.toUpperCase());
+    if (p) return p.code;
+  } catch(e) {}
+  return null;
+}
+
+function recordPriceHistory(key, price) {
+  if (!key || price === null || price === undefined || isNaN(price)) return;
+  price = parseFloat(price);
+  if (price <= 0) return;
+  let history = {};
+  try {
+    history = JSON.parse(localStorage.getItem('shj_price_history') || '{}');
+  } catch(e) {}
+  if (!history[key]) history[key] = [];
+  const idx = history[key].indexOf(price);
+  if (idx >= 0) {
+    history[key].splice(idx, 1);
+  }
+  history[key].unshift(price);
+  if (history[key].length > 5) {
+    history[key] = history[key].slice(0, 5);
+  }
+  localStorage.setItem('shj_price_history', JSON.stringify(history));
+}
+
+function estRecordRowPrice(i, val) {
+  const it = estItems[i];
+  if (!it) return;
+  const desc = it.desc;
+  if (!desc) return;
+  const code = getProductCodeByDesc(desc);
+  if (!code) return;
+  const price = parseFloat(val);
+  recordPriceHistory(code, price);
+  estRenderItems();
+}
+
 // ── Line item renderer ──────────────────────────────────────
 function estRenderItems(){
   const tbody=document.getElementById('est-items-tbody'); if(!tbody) return;
-  tbody.innerHTML=estItems.map((it,i)=>`
-  <tr${i%2?' style="background:#f7f9ff;"':''}>
-    <td style="padding:4px 3px;"><input type="text" value="${it.no||String(i+1)}" style="width:44px;text-align:center;border:1px solid #cdd;border-radius:5px;padding:4px 2px;font-size:.75rem;" oninput="estItems[${i}].no=this.value"></td>
-    <td style="padding:4px 3px;"><input type="text" value="${(it.desc||'').replace(/"/g,'&quot;')}" list="est-prod-list-${i}" style="width:100%;min-width:130px;border:1px solid #cdd;border-radius:5px;padding:4px 5px;font-size:.75rem;" placeholder="Desc or code" oninput="estItems[${i}].desc=this.value" onchange="estFillProduct(${i},this.value);estSuggestRate(${i},this.value)"><datalist id="est-prod-list-${i}">${estProdOptions()}</datalist></td>
-    <td style="padding:4px 3px;"><input type="number" value="${it.qty}" min="0" step="any" style="width:54px;text-align:right;border:1px solid #cdd;border-radius:5px;padding:4px 3px;font-size:.75rem;" oninput="estItems[${i}].qty=parseFloat(this.value)||0;estCalc()"></td>
-    <td style="padding:4px 3px;"><input type="text" value="${it.uom||'PCS'}" style="width:46px;text-align:center;border:1px solid #cdd;border-radius:5px;padding:4px 2px;font-size:.72rem;" oninput="estItems[${i}].uom=this.value"></td>
-    <td style="padding:4px 3px;"><input type="number" value="${it.rate}" min="0" step="any" style="width:72px;text-align:right;border:1px solid #cdd;border-radius:5px;padding:4px 3px;font-size:.75rem;" oninput="estItems[${i}].rate=parseFloat(this.value)||0;estCalc()"></td>
-    <td style="padding:4px 3px;text-align:right;font-weight:700;font-size:.76rem;color:#1a3a6b;">${(it.amount||0).toLocaleString('en-IN',{minimumFractionDigits:2,maximumFractionDigits:2})}</td>
-    <td style="padding:3px;text-align:center;"><button onclick="estRemoveItem(${i})" style="background:transparent;border:none;color:#c0392b;font-size:.9rem;cursor:pointer;padding:2px 4px;">✕</button></td>
-  </tr>`).join('');
+  const dl = document.getElementById('est-prod-list');
+  if(dl){ dl.innerHTML = estProdOptions(); }
+
+  // Save focused element info + cursor before rebuild
+  const ae=document.activeElement;
+  const activeId=ae?ae.id:null;
+  const activeSel=ae&&ae.selectionStart!=null?ae.selectionStart:null;
+
+  tbody.innerHTML=estItems.map((it,i)=>{
+    const key = getProductCodeByDesc(it.desc);
+    let prices = [];
+    if (key) {
+      try {
+        const history = JSON.parse(localStorage.getItem('shj_price_history') || '{}');
+        prices = history[key] || [];
+      } catch(e) {}
+    }
+    const dlHtml = `<datalist id="est-rate-suggestions-${i}">` + prices.map(p => `<option value="${p}">`).join('') + `</datalist>`;
+
+    return `
+    <tr${i%2?' style="background:#f7f9ff;"':''}>
+      <td style="padding:4px 3px;"><input type="text" id="est-no-${i}" value="${it.no||String(i+1)}" style="width:44px;text-align:center;border:1px solid #cdd;border-radius:5px;padding:4px 2px;font-size:.75rem;" oninput="estItems[${i}].no=this.value"></td>
+      <td style="padding:4px 3px;"><input type="text" id="est-desc-${i}" value="${(it.desc||'').replace(/"/g,'&quot;')}" list="est-prod-list" style="width:100%;min-width:130px;border:1px solid #cdd;border-radius:5px;padding:4px 5px;font-size:.75rem;" placeholder="Desc or code" oninput="estItems[${i}].desc=this.value; estHandleDescriptionInput(${i},this.value)" onchange="estFillProduct(${i},this.value);estSuggestRate(${i},this.value)"></td>
+      <td style="padding:4px 3px;"><input type="number" id="est-qty-${i}" value="${it.qty === 0 || it.qty === '' || it.qty === undefined ? '' : it.qty}" min="0" step="any" style="width:54px;text-align:right;border:1px solid #cdd;border-radius:5px;padding:4px 3px;font-size:.75rem;" oninput="estItems[${i}].qty=this.value===''?this.value:(parseFloat(this.value)||0);estCalc()"></td>
+      <td style="padding:4px 3px;"><input type="text" id="est-uom-${i}" value="${it.uom||'PCS'}" style="width:46px;text-align:center;border:1px solid #cdd;border-radius:5px;padding:4px 2px;font-size:.72rem;" oninput="estItems[${i}].uom=this.value"></td>
+      <td style="padding:4px 3px;">
+        <input type="number" id="est-rate-${i}" value="${it.rate}" list="est-rate-suggestions-${i}" min="0" step="any" style="width:72px;text-align:right;border:1px solid #cdd;border-radius:5px;padding:4px 3px;font-size:.75rem;" oninput="estItems[${i}].rate=parseFloat(this.value)||0;estCalc()" onchange="estRecordRowPrice(${i}, this.value)">
+        ${dlHtml}
+      </td>
+      <td style="padding:4px 3px;text-align:right;font-weight:700;font-size:.76rem;color:#1a3a6b;">${(it.amount||0).toLocaleString('en-IN',{minimumFractionDigits:2,maximumFractionDigits:2})}</td>
+      <td style="padding:3px;text-align:center;"><button onclick="estRemoveItem(${i})" style="background:transparent;border:none;color:#c0392b;font-size:.9rem;cursor:pointer;padding:2px 4px;">✕</button></td>
+    </tr>`;
+  }).join('');
+
+  // Restore focus and cursor selection range
+  if(activeId){
+    const restoreEl=document.getElementById(activeId);
+    if(restoreEl){
+      restoreEl.focus();
+      if(activeSel!=null && (restoreEl.type==='text'||restoreEl.type==='search'||restoreEl.tagName==='INPUT')){
+        try{ restoreEl.setSelectionRange(activeSel, activeSel); } catch(e){}
+      }
+    }
+  }
+
   estCalc();
+}
+
+function estHandleDescriptionInput(i, val){
+  if(!val) return;
+  try{
+    const prods=JSON.parse(localStorage.getItem('shj_product_db')||'[]');
+    const p=prods.find(x=>x.name===val || x.code===val.toUpperCase());
+    if(p){
+      estFillProduct(i, val);
+      estSuggestRate(i, val);
+    }
+  }catch(e){}
 }
 
 function estProdOptions(){
   try{
     const prods=JSON.parse(localStorage.getItem('shj_product_db')||'[]');
-    return prods.map(p=>`<option value="${(p.name||'').replace(/"/g,'&quot;')}" label="${p.code}">`).concat(prods.map(p=>`<option value="${p.code}">`)).join('');
+    return prods.map(p=>`<option value="${(p.name||'').replace(/"/g,'&quot;')}">`).join('');
   }catch(e){ return ''; }
 }
 function estFillProduct(i,val){
@@ -6506,6 +7098,9 @@ function estFillProduct(i,val){
     if(!p) return;
     estItems[i].desc=p.name||val;
     if(p.price&&parseFloat(p.price)) estItems[i].rate=parseFloat(p.price);
+    if(!estItems[i].qty || estItems[i].qty === 0) {
+      estItems[i].qty = 1;
+    }
     estRenderItems();
   }catch(e){}
 }
@@ -6561,10 +7156,193 @@ function estPickProduct(idx){
 }
 
 function estAddItem(){
-  estItems.push({no:String(estItems.length+1),desc:'',qty:1,uom:'PCS',rate:0,amount:0});
+  estItems.push({no:String(estItems.length+1),desc:'',qty:'',uom:'PCS',rate:0,amount:0});
   estRenderItems();
 }
 function estRemoveItem(i){ estItems.splice(i,1); estRenderItems(); }
+
+function estAddCustomerModal() {
+  document.getElementById('est-ac-nickname').value = '';
+  document.getElementById('est-ac-contact').value = '';
+  document.getElementById('est-ac-company').value = '';
+  document.getElementById('est-ac-mobile').value = '';
+  document.getElementById('est-ac-gst').value = '';
+  document.getElementById('est-add-cust-modal').style.display = 'block';
+}
+
+function estCloseAddCustomer() {
+  document.getElementById('est-add-cust-modal').style.display = 'none';
+}
+
+function estSaveAddCustomer() {
+  const nickname = (document.getElementById('est-ac-nickname')?.value||'').trim().toUpperCase();
+  const contact  = (document.getElementById('est-ac-contact')?.value||'').trim();
+  const company  = (document.getElementById('est-ac-company')?.value||'').trim();
+  const mobile   = (document.getElementById('est-ac-mobile')?.value||'').trim();
+  const gst      = (document.getElementById('est-ac-gst')?.value||'').trim().toUpperCase();
+
+  const name = company || contact;
+  if (!name) { alert('Enter Contact Person Name or Company Name.'); return; }
+
+  const db = custDbLoad();
+  const finalCode = nickname || custGenCode(name);
+
+  const rec = {
+    code: finalCode,
+    name: name,
+    contact: contact,
+    mobile: mobile,
+    phone: mobile,
+    email: '',
+    gst: gst,
+    updatedOn: new Date().toISOString().slice(0,10)
+  };
+
+  const idx = db.findIndex(c => c.code === finalCode);
+  if (idx >= 0) { db[idx] = { ...db[idx], ...rec }; }
+  else { db.unshift(rec); }
+
+  custDbSave(db);
+  if (typeof cdbRender === 'function') cdbRender();
+
+  const list = document.getElementById('est-cust-list');
+  if (list) {
+    const opt = document.createElement('option');
+    opt.value = name;
+    list.appendChild(opt);
+  }
+
+  const cnameEl = document.getElementById('est-cname');
+  if (cnameEl) cnameEl.value = name;
+  const contactEl = document.getElementById('est-contact');
+  if (contactEl) contactEl.value = contact || mobile;
+  const gstEl = document.getElementById('est-cgst');
+  if (gstEl) gstEl.value = gst;
+
+  sheetsPost({
+    action: 'SAVE_CUSTOMER',
+    code: rec.code, name: rec.name, contact: rec.contact,
+    mobile: rec.mobile||'', email: rec.email||'', gst: rec.gst||'',
+    updatedOn: rec.updatedOn
+  });
+
+  estCloseAddCustomer();
+  alert('✓ Customer saved and selected!');
+}
+
+function estAddProductModal() {
+  document.getElementById('est-ap-size').value = '';
+  document.getElementById('est-ap-section').value = '';
+  document.getElementById('est-ap-mosfet').value = '';
+  document.getElementById('est-ap-finish').value = 'Neutral White';
+  document.getElementById('est-ap-process').value = 'Tapping';
+  document.getElementById('est-ap-code').value = '';
+  document.getElementById('est-ap-price').value = '';
+  document.getElementById('est-ap-hsn').value = '';
+  document.getElementById('est-add-prod-modal').style.display = 'block';
+}
+
+function estCloseAddProduct() {
+  document.getElementById('est-add-prod-modal').style.display = 'none';
+}
+
+function estApHandleCodeField() {
+  const codeEl = document.getElementById('est-ap-code');
+  const secEl = document.getElementById('est-ap-section');
+  const mosEl = document.getElementById('est-ap-mosfet');
+  if (!codeEl || !secEl || !mosEl) return;
+
+  const codeVal = codeEl.value.trim().toUpperCase();
+  const secVal = secEl.value.trim();
+  const mosVal = mosEl.value.trim();
+
+  if (document.activeElement === codeEl || codeVal) {
+    const match = codeVal.match(/^(?:SHJ-)?([^-]+)-([^-]+)$/);
+    if (match) {
+      secEl.value = match[1];
+      mosEl.value = match[2];
+    }
+  } else if (secVal && mosVal) {
+    let formattedMos = mosVal;
+    if (/^\d+$/.test(mosVal) && mosVal.length === 1) {
+      formattedMos = '0' + mosVal;
+    }
+    codeEl.value = 'SHJ-' + secVal.toUpperCase() + '-' + formattedMos.toUpperCase();
+  }
+}
+
+function estSaveAddProduct() {
+  const size    = (document.getElementById('est-ap-size')?.value||'').trim();
+  const section = (document.getElementById('est-ap-section')?.value||'').trim();
+  const mosfet  = (document.getElementById('est-ap-mosfet')?.value||'').trim();
+  const finish  = (document.getElementById('est-ap-finish')?.value||'').trim();
+  const process = (document.getElementById('est-ap-process')?.value||'').trim();
+  const code    = (document.getElementById('est-ap-code')?.value||'').trim().toUpperCase();
+  const price   = (document.getElementById('est-ap-price')?.value||'').trim();
+  const hsn     = (document.getElementById('est-ap-hsn')?.value||'').trim();
+
+  if (!code) { alert('Enter a Product Code — it is the unique key.'); return; }
+  if (!size && !section) { alert('Enter at least a Size or a Section.'); return; }
+
+  const db = prodDbLoad();
+  const rec = {
+    code: code,
+    size: size,
+    section: section,
+    mosfet: mosfet,
+    finish: finish,
+    process: process,
+    price: price,
+    hsn: hsn,
+    name: pdbName({size,section,mosfet,finish,process,code}),
+    updatedOn: new Date().toISOString().slice(0,10)
+  };
+
+  const idx = db.findIndex(p => String(p.code||'').toUpperCase() === code);
+  if (idx >= 0) { db[idx] = { ...db[idx], ...rec }; }
+  else { db.unshift(rec); }
+  prodDbSave(db);
+  if (typeof pdbRender === 'function') pdbRender();
+
+  const dl = document.getElementById('est-prod-list');
+  if (dl) dl.innerHTML = estProdOptions();
+
+  pdbPost({
+    action: 'SAVE_PRODUCT',
+    code: rec.code, size: rec.size, section: rec.section, mosfet: rec.mosfet,
+    finish: rec.finish, process: rec.process, price: rec.price, hsn: rec.hsn,
+    name: rec.name, updatedOn: rec.updatedOn
+  }).catch(()=>{});
+
+  estAddProductToItems(rec);
+
+  estCloseAddProduct();
+  alert('✓ Product saved and added to Estimate!');
+}
+
+function estAddProductToItems(rec) {
+  let emptyIdx = -1;
+  for (let i = 0; i < estItems.length; i++) {
+    if (!estItems[i].desc.trim()) {
+      emptyIdx = i;
+      break;
+    }
+  }
+
+  if (emptyIdx === -1) {
+    estItems.push({no:String(estItems.length+1), desc:'', qty:'', uom:'PCS', rate:0, amount:0});
+    emptyIdx = estItems.length - 1;
+  }
+
+  estItems[emptyIdx].desc = rec.name;
+  estItems[emptyIdx].rate = parseFloat(rec.price) || 0;
+  if (!estItems[emptyIdx].qty || estItems[emptyIdx].qty === 0) {
+    estItems[emptyIdx].qty = 1;
+  }
+  estItems[emptyIdx].amount = Math.round((estItems[emptyIdx].qty || 0) * estItems[emptyIdx].rate * 100) / 100;
+
+  estRenderItems();
+}
 
 // ── Calculate totals (handles both types) ──────────────────
 function estCalc(){
@@ -6897,7 +7675,7 @@ function estNew(){
   estType='est';
   estSetType('est');
   document.getElementById('est-no').value=estNextNo('est');
-  estItems=[{no:'1',desc:'',qty:1,uom:'PCS',rate:0,amount:0}];
+  estItems=[{no:'1',desc:'',qty:'',uom:'PCS',rate:0,amount:0}];
   estRenderItems();
   estGo('new');
 }
@@ -6946,7 +7724,7 @@ function estLoad(id){
   if(e.piTerms){ const el=document.getElementById('est-pi-terms'); if(el) el.value=e.piTerms; }
   estType=e.type||'est';
   estSetType(estType);
-  estItems=(e.items||[{no:'1',desc:'',qty:1,uom:'PCS',rate:0,amount:0}]).map(it=>({...it}));
+  estItems=(e.items||[{no:'1',desc:'',qty:'',uom:'PCS',rate:0,amount:0}]).map(it=>({...it}));
   estRenderItems();
   estGenerate();
 }
@@ -7256,7 +8034,30 @@ function nmqRestoreCo(){
 }
 
 // ── Quote data ───────────────────────────────────────────────
-function nmqLoad(){ return JSON.parse(localStorage.getItem(NMQ_LS)||'{"cust":"","custaddr":"","custphone":"","custgst":"","no":"","date":"","notes":"","gst":18,"freight":0,"items":[]}'); }
+function nmqLoad(){
+  const def = {
+    cust: "", custaddr: "", custphone: "", custgst: "",
+    no: "", date: "", notes: "", gst: 18, freight: 0,
+    docType: "Quotation", shipSame: true,
+    shipName: "", shipGST: "", shipAddr: "",
+    items: [],
+    terms: [
+      "Transportation extra unless specified above",
+      "All taxes applicable as per Govt. norms",
+      "Payment: 100% advance or as mutually agreed",
+      "Subject to final Tax Invoice on dispatch",
+      "Prices valid for 30 days from date of this PI"
+    ]
+  };
+  try {
+    const raw = localStorage.getItem(NMQ_LS);
+    if (!raw) return def;
+    const data = JSON.parse(raw) || {};
+    return Object.assign({}, def, data);
+  } catch(e) {
+    return def;
+  }
+}
 function nmqSaveD(d){ localStorage.setItem(NMQ_LS, JSON.stringify(d)); }
 
 function nmqAutoDate(){
@@ -7293,7 +8094,29 @@ function nmqUpdHeader(){
   if(!isNaN(gstVal)&&gstVal>=0) data.gst=gstVal;
   const frVal=parseFloat(g('nmq-freight'));
   if(!isNaN(frVal)&&frVal>=0)   data.freight=frVal;
+
+  const docTypeEl = document.getElementById('nmq-doc-type');
+  if(docTypeEl) data.docType = docTypeEl.value;
+
+  const shipSameEl = document.getElementById('nmq-ship-same');
+  if(shipSameEl) data.shipSame = shipSameEl.checked;
+
+  if(data.shipSame) {
+    data.shipName = data.cust;
+    data.shipGST = data.custgst;
+    data.shipAddr = data.custaddr;
+  } else {
+    if(g('nmq-ship-name')) data.shipName = g('nmq-ship-name').trim();
+    if(g('nmq-ship-gst'))  data.shipGST  = g('nmq-ship-gst').trim();
+    if(g('nmq-ship-addr')) data.shipAddr = g('nmq-ship-addr').trim();
+  }
+
   nmqSaveD(data);
+}
+
+function nmqToggleShipSame() {
+  nmqUpdHeader();
+  nmqRender();
 }
 
 function nmqCalcRow(){
@@ -7328,6 +8151,44 @@ function nmqDeleteRow(id){
 
 function nmqFmt(n){ return Number(n).toLocaleString('en-IN',{minimumFractionDigits:2,maximumFractionDigits:2}); }
 
+function nmqRenderTerms() {
+  const data = nmqLoad();
+  const container = document.getElementById('nmq-terms-container');
+  if (!container) return;
+  if (!data.terms || !data.terms.length) {
+    container.innerHTML = '<div style="color:#aaa;font-style:italic;font-size:.8rem;text-align:center;padding:10px;">No terms defined. Click + Add Point to add one.</div>';
+    return;
+  }
+  container.innerHTML = data.terms.map((term, index) => `
+    <div style="display:flex;align-items:center;gap:8px;">
+      <span style="font-size:.8rem;color:#777;font-weight:700;min-width:18px;text-align:center;">${index+1}.</span>
+      <input type="text" class="wide" value="${esc(term)}" oninput="nmqUpdateTerm(${index}, this.value)" style="flex:1;border:1px solid #cdd2da;border-radius:6px;padding:6px;font-size:.8rem;">
+      <button onclick="nmqDeleteTerm(${index})" style="background:#dc2626;color:#fff;border:none;border-radius:5px;padding:5px 8px;cursor:pointer;font-size:.7rem;">✕</button>
+    </div>
+  `).join('');
+}
+
+function nmqUpdateTerm(index, val) {
+  const data = nmqLoad();
+  data.terms[index] = val;
+  nmqSaveD(data);
+}
+
+function nmqAddTerm() {
+  const data = nmqLoad();
+  if (!data.terms) data.terms = [];
+  data.terms.push("");
+  nmqSaveD(data);
+  nmqRenderTerms();
+}
+
+function nmqDeleteTerm(index) {
+  const data = nmqLoad();
+  data.terms.splice(index, 1);
+  nmqSaveD(data);
+  nmqRenderTerms();
+}
+
 function nmqRender(){
   // Save any currently-filled DOM values first, then reload from storage
   nmqUpdHeader();
@@ -7345,9 +8206,33 @@ function nmqRender(){
   set('nmq-gst',       data.gst!=null?data.gst:18);
   if(data.freight)set('nmq-freight', data.freight);
 
+  set('nmq-doc-type',  data.docType || 'Quotation');
+
+  const shipSameEl = document.getElementById('nmq-ship-same');
+  if(shipSameEl) {
+    shipSameEl.checked = (data.shipSame !== false);
+  }
+
+  const shipSame = (data.shipSame !== false);
+  const nameEl = document.getElementById('nmq-ship-name');
+  const gstEl = document.getElementById('nmq-ship-gst');
+  const addrEl = document.getElementById('nmq-ship-addr');
+
+  if (shipSame) {
+    if(nameEl) { nameEl.value = data.cust || ''; nameEl.disabled = true; }
+    if(gstEl) { gstEl.value = data.custgst || ''; gstEl.disabled = true; }
+    if(addrEl) { addrEl.value = data.custaddr || ''; addrEl.disabled = true; }
+  } else {
+    if(nameEl) { nameEl.value = data.shipName || ''; nameEl.disabled = false; }
+    if(gstEl) { gstEl.value = data.shipGST || ''; gstEl.disabled = false; }
+    if(addrEl) { addrEl.value = data.shipAddr || ''; addrEl.disabled = false; }
+  }
+
   const tb=document.getElementById('nmq-tbody');
   const tf=document.getElementById('nmq-tfoot');
   if(!tb) return;
+
+  nmqRenderTerms();
 
   if(!data.items.length){
     tb.innerHTML='<tr><td colspan="8" style="text-align:center;padding:18px;color:#aaa;font-style:italic;">No items yet — add above</td></tr>';
@@ -7385,13 +8270,14 @@ function nmqRender(){
       <td colspan="6" style="text-align:right;padding:9px 10px;font-weight:800;letter-spacing:1px;font-size:.85rem;">GRAND TOTAL</td>
       <td style="text-align:right;padding:9px 8px;font-weight:900;font-size:1rem;font-family:'Roboto Mono',monospace;">₹${nmqFmt(grand)}</td><td></td>
     </tr>`;
+  nmqRenderTerms();
 }
 
 function nmqReset(){
   // Silent reset after save — no confirm needed
   localStorage.removeItem(NMQ_LS);
   ['nmq-cust','nmq-custaddr','nmq-custphone','nmq-custgst','nmq-date','nmq-no',
-   'nmq-notes','nmq-iname','nmq-hsn','nmq-qty','nmq-price'].forEach(id=>{
+   'nmq-notes','nmq-iname','nmq-hsn','nmq-qty','nmq-price','nmq-ship-name','nmq-ship-gst','nmq-ship-addr'].forEach(id=>{
     const el=document.getElementById(id);if(el)el.value='';
   });
   const gu=document.getElementById('nmq-unit');    if(gu)gu.value='PCS';
@@ -7399,6 +8285,10 @@ function nmqReset(){
   const fv=document.getElementById('nmq-freight'); if(fv)fv.value='';
   const rt=document.getElementById('nmq-rowtotal');if(rt)rt.textContent='₹ 0.00';
   const pp=document.getElementById('nmq-pi-preview');if(pp)pp.style.display='none';
+  
+  const dt=document.getElementById('nmq-doc-type');if(dt)dt.value='Quotation';
+  const ss=document.getElementById('nmq-ship-same');if(ss)ss.checked=true;
+
   nmqAutoDate();
   nmqRender();
 }
@@ -7430,9 +8320,13 @@ function nmqSaveQuote(){
 
 // ── Generate full Performa Invoice (opens in new tab / printable) ──
 // ── PI Modal helpers ──────────────────────────────────────────
-function piModalOpen(html){
+function piModalOpen(html, docType){
   const modal=document.getElementById('pi-modal');
   const body =document.getElementById('pi-modal-body');
+  const titleSpan = document.querySelector('#pi-modal-bar span');
+  if(titleSpan) {
+    titleSpan.textContent = docType === 'PI' ? '📄 Proforma Invoice' : '📄 Quotation';
+  }
   body.innerHTML          = html;
   modal.style.display     = 'block';
   modal.scrollTop         = 0;
@@ -7484,6 +8378,7 @@ function nmqGenPI(){
     </tr>`).join('');
 
   const initials = co.name.split(' ').map(w=>w[0]||'').join('').slice(0,3).toUpperCase();
+  const termsHTML = (data.terms || []).filter(t => t.trim() !== '').map(t => `<li>${esc(t)}</li>`).join('');
 
   const piHTML = `
   <div style="max-width:800px;margin:0 auto;padding:24px 20px;font-family:Arial,sans-serif;font-size:13px;color:#111;position:relative;z-index:0;overflow:hidden;">
@@ -7501,9 +8396,9 @@ function nmqGenPI(){
         </div>
       </div>
       <div style="text-align:right;">
-        <div style="font-size:1.2rem;font-weight:900;color:#b07a00;letter-spacing:1px;text-transform:uppercase;">Quotation</div>
+        <div style="font-size:1.2rem;font-weight:900;color:#b07a00;letter-spacing:1px;text-transform:uppercase;">${data.docType === 'PI' ? 'PERFORMA INVOICE' : 'QUOTATION'}</div>
         <div style="font-size:.82rem;color:#555;margin-top:8px;line-height:1.8;">
-          Quotation No: <strong>${data.no||'—'}</strong><br>
+          ${data.docType === 'PI' ? 'PI No' : 'Quotation No'}: <strong>${data.no||'—'}</strong><br>
           Date: <strong>${data.date||''}</strong>
         </div>
       </div>
@@ -7511,18 +8406,21 @@ function nmqGenPI(){
 
     <!-- Parties -->
     <div style="display:flex;gap:14px;margin-bottom:16px;flex-wrap:wrap;">
-      <div style="flex:1;min-width:200px;background:#f0f4ff;border-radius:8px;padding:12px 14px;border-left:4px solid #1a3a6b;">
-        <div style="font-size:.65rem;font-weight:800;text-transform:uppercase;letter-spacing:1.5px;color:#1a3a6b;margin-bottom:5px;">Bill From</div>
-        <div style="font-size:.95rem;font-weight:800;">${co.name}</div>
-        <div style="font-size:.75rem;color:#555;line-height:1.7;margin-top:3px;">${co.addr||''}<br>GSTIN: ${co.gstin||'—'}</div>
-      </div>
       <div style="flex:1;min-width:200px;background:#fff8f0;border-radius:8px;padding:12px 14px;border-left:4px solid #f0a500;">
-        <div style="font-size:.65rem;font-weight:800;text-transform:uppercase;letter-spacing:1.5px;color:#b07a00;margin-bottom:5px;">Bill To</div>
+        <div style="font-size:.65rem;font-weight:800;text-transform:uppercase;letter-spacing:1.5px;color:#b07a00;margin-bottom:5px;">BILL TO</div>
         <div style="font-size:.95rem;font-weight:800;">${data.cust}</div>
         <div style="font-size:.75rem;color:#555;line-height:1.7;margin-top:3px;">
           ${data.custaddr||''}${data.custaddr?'<br>':''}
           ${data.custphone?'📞 '+data.custphone+'<br>':''}
           ${data.custgst?'GSTIN: '+data.custgst:''}
+        </div>
+      </div>
+      <div style="flex:1;min-width:200px;background:#f5f8ff;border-radius:8px;padding:12px 14px;border-left:4px solid #1a3a6b;">
+        <div style="font-size:.65rem;font-weight:800;text-transform:uppercase;letter-spacing:1.5px;color:#1a3a6b;margin-bottom:5px;">SHIP TO</div>
+        <div style="font-size:.95rem;font-weight:800;">${(data.shipSame ? data.cust : data.shipName) || data.cust || '—'}</div>
+        <div style="font-size:.75rem;color:#555;line-height:1.7;margin-top:3px;">
+          ${(data.shipSame ? data.custaddr : data.shipAddr) || data.custaddr || ''}${(data.shipSame ? data.custaddr : data.shipAddr) || data.custaddr ? '<br>' : ''}
+          ${(data.shipSame ? data.custgst : data.shipGST) || data.custgst ? 'GSTIN: ' + ((data.shipSame ? data.custgst : data.shipGST) || data.custgst) : ''}
         </div>
       </div>
     </div>
@@ -7564,16 +8462,13 @@ function nmqGenPI(){
     ${data.notes?`<div style="background:#fffbf0;border:1px solid #e8d08a;border-radius:7px;padding:10px 14px;margin-bottom:14px;font-size:.8rem;color:#555;"><strong>Notes / Terms:</strong> ${(data.notes||'').replace(/\n/g,'<br>')}</div>`:''}
 
     <!-- Terms -->
+    ${termsHTML ? `
     <div style="background:#f8f9ff;border-radius:8px;padding:12px 16px;margin-bottom:16px;font-size:.78rem;color:#555;">
       <div style="font-weight:800;color:#1a3a6b;margin-bottom:6px;">Terms &amp; Conditions</div>
       <ul style="padding-left:16px;line-height:1.9;">
-        <li>Transportation extra unless specified above</li>
-        <li>All taxes applicable as per Govt. norms</li>
-        <li>Payment: 100% advance or as mutually agreed</li>
-        <li>Subject to final Tax Invoice on dispatch</li>
-        <li>Prices valid for 30 days from date of this PI</li>
+        ${termsHTML}
       </ul>
-    </div>
+    </div>` : ''}
 
     <!-- Signature -->
     <div style="display:flex;justify-content:space-between;align-items:flex-end;margin-top:24px;padding-top:14px;border-top:2px solid #1a3a6b;">
@@ -7581,14 +8476,17 @@ function nmqGenPI(){
         <div style="font-weight:800;font-size:.9rem;color:#1a3a6b;">For ${co.name}</div>
         <div style="font-size:.75rem;color:#aaa;margin-top:48px;">Authorised Signatory</div>
       </div>
-      <div style="width:80px;height:80px;border:3px solid #1a3a6b;border-radius:50%;display:flex;align-items:center;justify-content:center;text-align:center;font-size:.6rem;font-weight:900;color:#1a3a6b;line-height:1.4;">
-        ${initials}<br>DELHI
+      <div style="display:flex;gap:12px;align-items:center;">
+        <!-- Square Stamp Red -->
+        <div style="width:75px;height:75px;border:3px double #d32f2f;display:flex;align-items:center;justify-content:center;text-align:center;font-size:.62rem;font-weight:900;color:#d32f2f;line-height:1.3;padding:2px;transform:rotate(-3deg);text-transform:uppercase;box-sizing:border-box;">
+          SHREEJI<br>INDUSTRIES<br>DELHI
+        </div>
       </div>
     </div>
 
   </div>`;
 
-  piModalOpen(piHTML);
+  piModalOpen(piHTML, data.docType);
 }
 
 // ── WhatsApp share ──
@@ -7600,8 +8498,8 @@ function nmqShareWA(){
   const gst=sub*(data.gst||18)/100;
   const grand=sub+gst+(data.freight||0);
   const co=nmqLoadCo();
-  let msg=`*${co.name}*\n*QUOTATION*\n`;
-  msg+=`Quotation No: *${data.no||'—'}* | Date: ${data.date||today()}\n`;
+  let msg=`*${co.name}*\n*${data.docType === 'PI' ? 'PERFORMA INVOICE' : 'QUOTATION'}*\n`;
+  msg+=`${data.docType === 'PI' ? 'PI No' : 'Quotation No'}: *${data.no||'—'}* | Date: ${data.date||today()}\n`;
   msg+=`Customer: *${data.cust||'—'}*\n\n*Items:*\n`;
   data.items.forEach((r,i)=>{
     msg+=`${i+1}. ${r.name}${r.hsn?' (HSN:'+r.hsn+')':''} — ${r.qty} ${r.unit||'PCS'} × ₹${nmqFmt(r.price)} = *₹${nmqFmt(r.total)}*\n`;
@@ -7813,6 +8711,8 @@ function nmqShareWA(){
     <div class="inv-tab"        id="est-tab-view" onclick="estGo('view')">🖨 Preview</div>
     <div class="inv-tab"        id="est-tab-list" onclick="estGo('list')">📋 Saved</div>
     <div class="inv-tab"        id="est-tab-grid" onclick="estGo('grid')">⚡ Grid Entry</div>
+    <div class="inv-tab"        id="est-tab-custdb" onclick="estGo('custdb')">🗃 Cust DB</div>
+    <div class="inv-tab"        id="est-tab-proddb" onclick="estGo('proddb')">📦 Product DB</div>
   </div>
 
   <!-- PAGE: New Estimate Form -->
@@ -7831,7 +8731,10 @@ function nmqShareWA(){
     </div>
 
     <div class="card" style="margin-bottom:11px;">
-      <div class="card-header">🏢 Customer Details</div>
+      <div class="card-header" style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">
+        <span>🏢 Customer Details</span>
+        <button onclick="estAddCustomerModal()" style="margin-left:auto;padding:4px 8px;background:#f0a500;color:#000;border:none;border-radius:5px;font-size:.68rem;font-weight:700;cursor:pointer;">+ Add Customer</button>
+      </div>
       <div class="field-row"><div class="field-icon">🔍</div><div class="field-info"><div class="field-name">Customer Name</div><div class="field-sub">Type to search saved customers</div></div><input type="text" class="wide" id="est-cname" list="est-cust-list" placeholder="Customer name" oninput="estFillCustomer(this.value)" autocomplete="off"><datalist id="est-cust-list"></datalist></div>
       <div class="field-row"><div class="field-icon">📞</div><div class="field-info"><div class="field-name">Contact</div></div><input type="text" class="wide" id="est-contact" placeholder="Phone / name"></div>
       <div class="field-row"><div class="field-icon">✉️</div><div class="field-info"><div class="field-name">Email</div></div><input type="text" class="wide" id="est-email" placeholder="optional"></div>
@@ -7839,7 +8742,10 @@ function nmqShareWA(){
     </div>
 
     <div class="card" style="margin-bottom:11px;">
-      <div class="card-header" id="est-items-header">📋 Line Items &nbsp;<span style="font-size:.7rem;font-weight:400;opacity:.7;">(No Tax)</span></div>
+      <div class="card-header" id="est-items-header" style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">
+        <span>📋 Line Items &nbsp;<span style="font-size:.7rem;font-weight:400;opacity:.7;">(No Tax)</span></span>
+        <button onclick="estAddProductModal()" style="margin-left:auto;padding:4px 8px;background:#f0a500;color:#000;border:none;border-radius:5px;font-size:.68rem;font-weight:700;cursor:pointer;">+ Add Product</button>
+      </div>
       <div style="overflow-x:auto;">
         <table style="width:100%;border-collapse:collapse;font-size:.75rem;min-width:540px;" id="est-items-table">
           <thead><tr style="background:#1a3a6b;color:#fff;">
@@ -7853,10 +8759,12 @@ function nmqShareWA(){
           </tr></thead>
           <tbody id="est-items-tbody"></tbody>
         </table>
+        <datalist id="est-prod-list"></datalist>
       </div>
       <div style="display:flex;gap:8px;margin-top:8px;">
         <button onclick="estAddItem()" style="flex:1;padding:9px;background:#f0f4ff;border:1.5px dashed #8899cc;border-radius:7px;color:#1a3a6b;font-weight:700;font-size:.8rem;cursor:pointer;">+ Blank Row</button>
         <button onclick="estOpenProductPicker()" style="flex:1;padding:9px;background:#1a3a6b;border:none;border-radius:7px;color:#fff;font-weight:700;font-size:.8rem;cursor:pointer;">📦 From Product DB</button>
+        <button onclick="estAddProductModal()" style="flex:1;padding:9px;background:#f0a500;border:none;border-radius:7px;color:#000;font-weight:700;font-size:.8rem;cursor:pointer;">➕ Add Product</button>
       </div>
 
       <!-- Subtotal always visible -->
@@ -8082,7 +8990,404 @@ function nmqShareWA(){
     </div>
   </div>
 
+  <!-- ── Add Customer Modal ── -->
+  <div id="est-add-cust-modal" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:9999;overflow-y:auto;">
+    <div style="background:#fff;margin:40px 12px 20px;border-radius:14px;overflow:hidden;box-shadow:0 8px 40px rgba(0,0,0,.3);max-width:600px;margin-left:auto;margin-right:auto;">
+      <div style="background:#1a3a6b;color:#fff;padding:14px 16px;display:flex;align-items:center;gap:10px;">
+        <span style="font-size:1.1rem;">👤</span>
+        <div style="flex:1;"><div style="font-weight:700;font-size:.9rem;letter-spacing:.5px;">Add New Customer</div><div style="font-size:.68rem;opacity:.7;margin-top:1px;">Save details to the Customer Database</div></div>
+        <button onclick="estCloseAddCustomer()" style="background:rgba(255,255,255,.15);border:none;color:#fff;border-radius:7px;padding:6px 12px;font-size:.8rem;font-weight:700;cursor:pointer;">✕ Close</button>
+      </div>
+      <div style="padding:15px;display:flex;flex-direction:column;gap:10px;">
+        <div class="field-row"><div class="field-icon">🏷️</div><div class="field-info"><div class="field-name">Nick Name (Customer Code)</div><div class="field-sub">Short code e.g. RADHE1 (auto if blank)</div></div><input type="text" class="wide" id="est-ac-nickname" placeholder="e.g. RADHE1" maxlength="6" style="text-transform:uppercase;letter-spacing:2px;font-family:'Roboto Mono',monospace;" oninput="this.value=this.value.toUpperCase()"></div>
+        <div class="field-row"><div class="field-icon">👤</div><div class="field-info"><div class="field-name">Contact Person Name</div></div><input type="text" class="wide" id="est-ac-contact" placeholder="e.g. Ramesh Kumar"></div>
+        <div class="field-row"><div class="field-icon">🏢</div><div class="field-info"><div class="field-name">Company Name</div></div><input type="text" class="wide" id="est-ac-company" placeholder="e.g. Radhe Enterprises"></div>
+        <div class="field-row"><div class="field-icon">📱</div><div class="field-info"><div class="field-name">Mobile No.</div></div><input type="tel" class="wide" id="est-ac-mobile" placeholder="e.g. 9313784111"></div>
+        <div class="field-row"><div class="field-icon">🆔</div><div class="field-info"><div class="field-name">GST No.</div></div><input type="text" class="wide" id="est-ac-gst" placeholder="e.g. 07AGHPJ4543J1ZA" style="text-transform:uppercase;" oninput="this.value=this.value.toUpperCase()"></div>
+        <div style="display:flex;gap:8px;margin-top:14px;border-top:1px solid #c0d0f0;padding-top:12px;">
+          <button onclick="estSaveAddCustomer()" style="flex:1;background:#1a3a6b;color:white;border:none;border-radius:7px;padding:9px 14px;font-size:.82rem;font-weight:700;cursor:pointer;">💾 Save Customer</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── Add Product Modal ── -->
+  <div id="est-add-prod-modal" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:9999;overflow-y:auto;">
+    <div style="background:#fff;margin:40px 12px 20px;border-radius:14px;overflow:hidden;box-shadow:0 8px 40px rgba(0,0,0,.3);max-width:600px;margin-left:auto;margin-right:auto;">
+      <div style="background:#1a3a6b;color:#fff;padding:14px 16px;display:flex;align-items:center;gap:10px;">
+        <span style="font-size:1.1rem;">🛠️</span>
+        <div style="flex:1;"><div style="font-weight:700;font-size:.9rem;letter-spacing:.5px;">Add New Product</div><div style="font-size:.68rem;opacity:.7;margin-top:1px;">Save details to the Product Database</div></div>
+        <button onclick="estCloseAddProduct()" style="background:rgba(255,255,255,.15);border:none;color:#fff;border-radius:7px;padding:6px 12px;font-size:.8rem;font-weight:700;cursor:pointer;">✕ Close</button>
+      </div>
+      <div style="padding:15px;display:flex;flex-direction:column;gap:10px;">
+        <div class="field-row"><div class="field-icon">📏</div><div class="field-info"><div class="field-name">Size (mm or inch)</div><div class="field-sub">e.g. 45mm</div></div><input type="text" class="wide" id="est-ap-size" placeholder="e.g. 45mm"></div>
+        <div class="field-row"><div class="field-icon">📐</div><div class="field-info"><div class="field-name">Section Name</div><div class="field-sub">e.g. 18line</div></div><input type="text" class="wide" id="est-ap-section" placeholder="e.g. 18line" oninput="estApHandleCodeField()"></div>
+        <div class="field-row"><div class="field-icon">🔩</div><div class="field-info"><div class="field-name">No. of MOSFET Holes</div><div class="field-sub">e.g. 3</div></div><input type="text" class="wide" id="est-ap-mosfet" placeholder="e.g. 3" oninput="estApHandleCodeField()"></div>
+        <div class="field-row"><div class="field-icon">🎨</div><div class="field-info"><div class="field-name">Finish</div><div class="field-sub">Neutral White or Black</div></div><select class="wide" id="est-ap-finish"><option value="Neutral White">Neutral White</option><option value="Black">Black</option></select></div>
+        <div class="field-row"><div class="field-icon">🛠️</div><div class="field-info"><div class="field-name">Tapping or Drill</div></div><select class="wide" id="est-ap-process"><option value="Tapping">Tapping</option><option value="Drill">Drill</option></select></div>
+        <div class="field-row"><div class="field-icon">🏷️</div><div class="field-info"><div class="field-name">Product Code</div><div class="field-sub">e.g. C450</div></div><input type="text" class="wide" id="est-ap-code" placeholder="e.g. C450" style="text-transform:uppercase;letter-spacing:1px;font-family:'Roboto Mono',monospace;" oninput="this.value=this.value.toUpperCase(); estApHandleCodeField();" onclick="estApHandleCodeField()"></div>
+        <div class="field-row"><div class="field-icon">💰</div><div class="field-info"><div class="field-name">Price</div></div><input type="text" inputmode="decimal" class="wide" id="est-ap-price" placeholder="optional"></div>
+        <div class="field-row"><div class="field-icon">🧾</div><div class="field-info"><div class="field-name">HSN Code</div></div><input type="text" class="wide" id="est-ap-hsn" placeholder="optional e.g. 7604"></div>
+        <div style="display:flex;gap:8px;margin-top:14px;border-top:1px solid #c0d0f0;padding-top:12px;">
+          <button onclick="estSaveAddProduct()" style="flex:1;background:#1a3a6b;color:white;border:none;border-radius:7px;padding:9px 14px;font-size:.82rem;font-weight:700;cursor:pointer;">💾 Save Product</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="page" id="est-page-custdb" style="display:none;padding:8px 12px 90px;"></div>
+  <div class="page" id="est-page-proddb" style="display:none;padding:8px 12px 90px;"></div>
+
 </div><!-- /section-estimate -->
+
+<!-- ═══════════════════════════════════════════════════════
+     ADDRESS PRINT SECTION (5th main tab)
+     Allows editing & printing A5 shipping labels
+     ═══════════════════════════════════════════════════════ -->
+<div id="section-address" style="display:none; padding-bottom: 80px;">
+  <div class="app-header">
+    <div><h1>Shreeji Industries</h1><p>Address Label Printer</p></div>
+  </div>
+  
+  <!-- Address sub-tab bar -->
+  <div id="addr-subtabs" style="display: flex; gap: 10px; padding: 10px; background: #eef1f6; border-bottom: 1px solid #cdd5e0; position: sticky; top: 44px; z-index: 199; justify-content: center;">
+    <button class="addr-subbtn active" id="addr-tab-address" onclick="switchAddrSubtab('address')" style="padding: 8px 16px; border: 1.5px solid #1a3a6b; border-radius: 20px; background: #1a3a6b; color: #fff; font-weight: bold; font-size: .8rem; cursor: pointer; transition: all 0.2s; outline: none; box-shadow: 0 2px 4px rgba(0,0,0,0.08);">📍 Address Label</button>
+    <button class="addr-subbtn" id="addr-tab-tag30" onclick="switchAddrSubtab('tag30')" style="padding: 8px 16px; border: 1.5px solid #1a3a6b; border-radius: 20px; background: #fff; color: #1a3a6b; font-weight: bold; font-size: .8rem; cursor: pointer; transition: all 0.2s; outline: none; box-shadow: 0 2px 4px rgba(0,0,0,0.08);">🏷️ Item Tags (30x30)</button>
+  </div>
+  
+  <div style="max-width: 1100px; margin: 15px auto; padding: 0 10px;">
+    <div class="addr-layout" style="display: flex; gap: 20px; flex-wrap: wrap;">
+      
+      <!-- Inputs Column -->
+      <div style="flex: 1; min-width: 320px; display: flex; flex-direction: column; gap: 15px;">
+        <div id="addr-main-edit-card" class="card" style="padding: 15px; background: #fff; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.05);">
+          <div class="card-header" style="font-size: 1rem; font-weight: 700; color: #1a3a6b; margin-bottom: 12px; border-bottom: 1px solid #eee; padding-bottom: 8px;">✏️ Edit Label Details</div>
+          
+          <!-- Label Size Selector -->
+          <div class="field-row" style="margin-bottom: 12px;">
+            <div class="field-icon">📐</div>
+            <div class="field-info">
+              <div class="field-name">Label Size</div>
+              <div class="field-sub">Choose print dimensions</div>
+            </div>
+            <select id="addr-size" onchange="updateLabelSize()" style="width: 150px; border: 1.5px solid #333; border-radius: 6px; padding: 6px; font-size: .8rem; font-weight: bold; color: #1a3a6b;">
+              <option value="A5">A5 (148 x 210 mm)</option>
+              <option value="A4">A4 (210 x 297 mm)</option>
+              <option value="4x6">4" x 6" (Thermal)</option>
+              <option value="3x5">3" x 5" (Thermal)</option>
+            </select>
+          </div>
+          
+          <div class="field-row">
+            <div class="field-icon">📤</div>
+            <div class="field-info"><div class="field-name">From (Sender)</div></div>
+            <textarea id="addr-from-val" class="wide" style="height: 80px; border: 1px solid #cdd; border-radius: 6px; padding: 6px 10px; font-size: .8rem; resize: none; font-family: sans-serif;" oninput="updateAddrPreview()">Shreeji Industries&#10;Gamri Ganv, Delhi - 110053&#10;Ph: 9313784111 / 9313377714</textarea>
+          </div>
+          
+          <div class="field-row" style="margin-top: 10px;">
+            <div class="field-icon">📥</div>
+            <div class="field-info"><div class="field-name">To (Consignee)</div></div>
+            <textarea id="addr-to-val" class="wide" style="height: 120px; border: 1px solid #cdd; border-radius: 6px; padding: 6px 10px; font-size: .85rem; resize: none; font-weight: bold; font-family: sans-serif;" placeholder="Enter receiver name, address, city, state, PIN, phone..." oninput="updateAddrPreview()"></textarea>
+          </div>
+          
+          <div style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px; margin-top: 10px;">
+            <div class="field-row" style="margin: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 4px;">
+              <span style="font-size: .68rem; font-weight: 700; color: #555;">PARCEL WT (KG)</span>
+              <input type="text" id="addr-wt" placeholder="e.g. 25 kg" style="width: 100%; border: 1px solid #cdd; border-radius: 6px; padding: 6px; font-size: .78rem;" oninput="updateAddrPreview()">
+            </div>
+            <div class="field-row" style="margin: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 4px;">
+              <span style="font-size: .68rem; font-weight: 700; color: #555;">NO. OF PKGS</span>
+              <input type="text" id="addr-pkgs" placeholder="e.g. 1" style="width: 100%; border: 1px solid #cdd; border-radius: 6px; padding: 6px; font-size: .78rem;" oninput="updateAddrPreview()">
+            </div>
+            <div class="field-row" style="margin: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 4px;">
+              <span style="font-size: .68rem; font-weight: 700; color: #555;">DATE</span>
+              <input type="text" id="addr-date" placeholder="DD/MM/YYYY" style="width: 100%; border: 1px solid #cdd; border-radius: 6px; padding: 6px; font-size: .78rem;" oninput="updateAddrPreview()">
+            </div>
+          </div>
+          
+          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 10px;">
+            <div class="field-row" style="margin: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 4px;">
+              <span style="font-size: .68rem; font-weight: 700; color: #555;">DOCKET / LR NO.</span>
+              <input type="text" id="addr-docket" placeholder="Docket No." style="width: 100%; border: 1px solid #cdd; border-radius: 6px; padding: 6px; font-size: .78rem;" oninput="updateAddrPreview()">
+            </div>
+            <div class="field-row" style="margin: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 4px;">
+              <span style="font-size: .68rem; font-weight: 700; color: #555;">TRANSPORT / COURIER</span>
+              <input type="text" id="addr-transport" placeholder="Transport Name" style="width: 100%; border: 1px solid #cdd; border-radius: 6px; padding: 6px; font-size: .78rem;" oninput="updateAddrPreview()">
+            </div>
+          </div>
+          
+          <div style="display: flex; gap: 10px; margin-top: 20px;">
+            <button onclick="printAddressLabel()" style="flex: 2; padding: 12px; background: #1a3a6b; color: #fff; border: none; border-radius: 8px; font-weight: 700; font-size: .85rem; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 6px; box-shadow: 0 2px 6px rgba(26,58,107,0.2);">🖨️ Print Label (A5)</button>
+            <button onclick="clearAddressFields()" style="flex: 1; padding: 12px; background: #f0f4ff; color: #1a3a6b; border: 1.5px solid #cdd; border-radius: 8px; font-weight: 700; font-size: .85rem; cursor: pointer;">🧹 Clear</button>
+          </div>
+        </div>
+        
+        <!-- Box Contents Card for Packing Labels -->
+        <div id="addr-items-card" class="card" style="display: none; padding: 15px; background: #fff; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.05);">
+          <div class="card-header" style="font-size: 1rem; font-weight: 700; color: #1a3a6b; margin-bottom: 12px; border-bottom: 1px solid #eee; padding-bottom: 8px; display: flex; justify-content: space-between; align-items: center;">
+            <span>📦 Box Contents (Items List)</span>
+            <button onclick="addPackingItemRow()" style="background: #1a3a6b; color: #fff; border: none; border-radius: 6px; padding: 4px 10px; font-size: .78rem; font-weight: 700; cursor: pointer;">➕ Add Item</button>
+          </div>
+          <div style="overflow-x: auto;">
+            <table style="width: 100%; border-collapse: collapse; font-size: .8rem; min-width: 280px;">
+              <thead>
+                <tr style="background: #f4f6fa; color: #333;">
+                  <th style="padding: 6px; width: 10%; text-align: center; border: 1px solid #eee;">#</th>
+                  <th style="padding: 6px; text-align: left; border: 1px solid #eee;">Description</th>
+                  <th style="padding: 6px; width: 30%; text-align: right; border: 1px solid #eee;">Qty</th>
+                  <th style="padding: 6px; width: 15%; text-align: center; border: 1px solid #eee;">Action</th>
+                </tr>
+              </thead>
+              <tbody id="addr-items-tbody">
+                <!-- Populated dynamically via JS -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+        
+        <!-- Small Tags Grid Card -->
+        <div id="addr-tags-card" class="card" style="display: none; padding: 15px; background: #fff; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.05);">
+          <div class="card-header" style="font-size: 1rem; font-weight: 700; color: #1a3a6b; margin-bottom: 12px; border-bottom: 1px solid #eee; padding-bottom: 8px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px;">
+            <span>🏷️ Item Tags (30x30 mm)</span>
+            <div style="display: flex; gap: 6px;">
+              <button onclick="importEstimateToTags()" style="background: #1a5a30; color: #fff; border: none; border-radius: 6px; padding: 4px 8px; font-size: .75rem; font-weight: 700; cursor: pointer;">📥 Import Est</button>
+              <button onclick="addTag30Row()" style="background: #1a3a6b; color: #fff; border: none; border-radius: 6px; padding: 4px 8px; font-size: .75rem; font-weight: 700; cursor: pointer;">➕ Add Tag</button>
+            </div>
+          </div>
+          <div style="overflow-x: auto; margin-bottom: 15px;">
+            <table style="width: 100%; border-collapse: collapse; font-size: .8rem; min-width: 420px;">
+              <thead>
+                <tr style="background: #f4f6fa; color: #333;">
+                  <th style="padding: 6px; width: 5%; text-align: center; border: 1px solid #eee;">#</th>
+                  <th style="padding: 6px; text-align: left; border: 1px solid #eee;">Cust No.</th>
+                  <th style="padding: 6px; width: 25%; text-align: left; border: 1px solid #eee;">Code No.</th>
+                  <th style="padding: 6px; text-align: left; border: 1px solid #eee;">Item Name</th>
+                  <th style="padding: 6px; width: 18%; text-align: center; border: 1px solid #eee;">Qty</th>
+                  <th style="padding: 6px; width: 8%; text-align: center; border: 1px solid #eee;"></th>
+                </tr>
+              </thead>
+              <tbody id="addr-tags-tbody">
+                <!-- Populated dynamically via JS -->
+              </tbody>
+            </table>
+          </div>
+          <div style="margin-bottom: 12px; display: flex; align-items: center; gap: 6px; padding: 4px 2px;">
+            <input type="checkbox" id="addr-tags-fill-page" checked onchange="updateAddrPreview()" style="cursor: pointer; width: 16px; height: 16px; margin: 0;">
+            <label for="addr-tags-fill-page" style="font-size: .78rem; font-weight: 600; color: #333; cursor: pointer; user-select: none;">Fill page with 1st tag (48 copies)</label>
+          </div>
+          <div style="display: flex; gap: 8px;">
+            <button onclick="printTag30Labels()" style="flex: 2; padding: 10px; background: #1a3a6b; color: #fff; border: none; border-radius: 8px; font-weight: 700; font-size: .8rem; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 6px; box-shadow: 0 2px 6px rgba(26,58,107,0.2);">🖨️ Print Tags (A4)</button>
+            <button onclick="clearTag30Fields()" style="flex: 1; padding: 10px; background: #f0f4ff; color: #1a3a6b; border: 1.5px solid #cdd; border-radius: 8px; font-weight: 700; font-size: .8rem; cursor: pointer;">🧹 Clear All</button>
+          </div>
+        </div>
+
+      </div>
+      
+      <!-- Preview Column -->
+      <div style="flex: 1; min-width: 320px; display: flex; justify-content: center; align-items: flex-start;">
+        <div style="background: #e9e9e9; padding: 20px; border-radius: 8px; border: 1px dashed #bbb; display: flex; justify-content: center; width: 100%; overflow: hidden;">
+          <!-- Scalable container for live A5 preview -->
+          <div id="addr-preview-scaler" style="transform-origin: top center; transition: transform 0.2s;">
+            <div class="adr-label" id="adr-preview-box">
+              <div class="adr-header">
+                <h1>SHREEJI INDUSTRIES</h1>
+                <p>Gamri Ganv, Delhi 110053 &nbsp;|&nbsp; Ph: 9313784111 / 9313377714</p>
+                <p>GSTIN: 07AGHPJ4543J1ZA &nbsp;|&nbsp; shreejiheatsink@gmail.com</p>
+              </div>
+
+              <div class="adr-from">
+                <span class="adr-label-tag">From</span>
+                <div id="prev-from" style="white-space: pre-wrap; font-size: 13pt; border: 1.5px solid #333; padding: 4mm; font-family: Arial, sans-serif; height: 30mm; overflow: hidden; background: #fff;"></div>
+              </div>
+
+              <div class="adr-to">
+                <span class="adr-label-tag">To (Consignee)</span>
+                <div id="prev-to" style="white-space: pre-wrap; font-size: 15pt; font-weight: bold; border: 1.5px solid #333; padding: 4mm; font-family: Arial, sans-serif; height: 55mm; overflow: hidden; background: #fff;" class="prev-placeholder-text"></div>
+              </div>
+              
+              <!-- Items table inside preview for Packing Label sub-tab -->
+              <div id="prev-items-wrap" style="display: none; margin-bottom: 6mm;">
+                <table style="width: 100%; border-collapse: collapse; font-size: 1.1em; border: 1.5px solid #333;">
+                  <thead>
+                    <tr style="background: #f0f0f0;">
+                      <th style="border: 1.5px solid #333; padding: 1.5mm 1mm; text-align: center; width: 15%;">S.No</th>
+                      <th style="border: 1.5px solid #333; padding: 1.5mm 1mm; text-align: left;">Item Description</th>
+                      <th style="border: 1.5px solid #333; padding: 1.5mm 1mm; text-align: right; width: 30%;">Qty</th>
+                    </tr>
+                  </thead>
+                  <tbody id="prev-items-tbody">
+                    <!-- Dynamic packing item rows -->
+                  </tbody>
+                </table>
+              </div>
+
+              <div class="adr-meta">
+                <div class="adr-meta-item">
+                  <label>PARCEL WT (KG)</label>
+                  <span id="prev-wt"></span>
+                </div>
+                <div class="adr-meta-item">
+                  <label>NO. OF PKGS</label>
+                  <span id="prev-pkgs"></span>
+                </div>
+                <div class="adr-meta-item">
+                  <label>DATE</label>
+                  <span id="prev-date"></span>
+                </div>
+              </div>
+
+              <div class="adr-meta">
+                <div class="adr-meta-item">
+                  <label>DOCKET / LR NO.</label>
+                  <span id="prev-docket"></span>
+                </div>
+                <div class="adr-meta-item">
+                  <label>TRANSPORT / COURIER</label>
+                  <span id="prev-transport"></span>
+                </div>
+              </div>
+
+              <div class="adr-footer">Handle with care | Shreeji Industries - Aluminium Heatsink Manufacturer</div>
+            </div>
+            
+            <!-- Scalable container for 30x30mm tags A4 Grid preview -->
+            <div id="addr-tags-preview-box" style="display: none; width: 210mm; height: 297mm; background: #fff; border: 1.5px solid #333; box-shadow: 0 4px 15px rgba(0,0,0,0.15); box-sizing: border-box; padding: 10mm; position: relative;">
+              <div id="addr-tags-preview-grid" style="display: grid; grid-template-columns: repeat(6, 30mm); grid-auto-rows: 30mm; gap: 2mm; justify-content: center; align-content: start; width: 100%; height: 100%; overflow: hidden;">
+                <!-- Dynamic 30x30mm tag cells loaded via JS -->
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+      
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════════════════
+     MARKET RATE CHART SECTION (6th main tab)
+     Displays dynamically calculated aluminium rates
+     ═══════════════════════════════════════════════════════ -->
+<div id="section-market" style="display:none; padding-bottom: 80px;">
+  <div class="app-header">
+    <div><h1>Shreeji Industries</h1><p>Market Rate Calculator</p></div>
+  </div>
+  
+  <div style="max-width: 900px; margin: 15px auto; padding: 0 10px;">
+    
+    <!-- Global Aluminium Raw Price Input -->
+    <div class="card" style="padding: 15px; background: #fffdf0; border: 1.5px solid #ebd89b; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.04); margin-bottom: 15px; display: flex; align-items: center; justify-content: space-between; gap: 15px; flex-wrap: wrap;">
+      <div>
+        <span style="font-size: 1rem; font-weight: 700; color: #1a3a6b; display: flex; align-items: center; gap: 6px;">🏭 Global Aluminium Raw Price</span>
+        <p style="font-size: .75rem; color: #666; margin: 3px 0 0; font-weight: 500;">Modifying this rate recalculates the Base Rate and Final Price of all profiles instantly.</p>
+      </div>
+      <div style="display: flex; align-items: center; gap: 8px;">
+        <span style="font-weight: 900; font-size: 1.2rem; color: #1a3a6b;">₹</span>
+        <input type="number" id="market-raw-price" value="235" step="any" placeholder="235.00" oninput="saveMarketRawPrice(); recalcMarketRates(); calculateMarketFormRate();" style="width: 130px; border: 2px solid #1a3a6b; border-radius: 6px; padding: 8px 10px; font-size: 1.05rem; font-weight: 800; text-align: right; color: #1a3a6b; background: #fff; outline: none; box-shadow: inset 0 1px 3px rgba(0,0,0,0.1);">
+        <span style="font-weight: 700; color: #555; font-size: .9rem;">/ Kg</span>
+      </div>
+    </div>
+    
+    <!-- Input Card -->
+    <div class="card" style="padding: 15px; background: #fff; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.05); margin-bottom: 15px;">
+      <div class="card-header" style="font-size: 1rem; font-weight: 700; color: #1a3a6b; margin-bottom: 12px; border-bottom: 1px solid #eee; padding-bottom: 8px; display: flex; justify-content: space-between; align-items: center;">
+        <span id="market-form-title">➕ Add Market Rate Item</span>
+        <span style="font-size: .75rem; font-weight: normal; color: #666; font-style: italic;">Formula: Base = Weight × Aluminium Price | Final = (Base + GST% on Base + Labour + Anodizing) + Margin%</span>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 10px;">
+        <div>
+          <label style="font-size: .75rem; font-weight: 600; color: #444; display: block; margin-bottom: 4px;">Item Name / Profile Section</label>
+          <input type="text" id="market-item-name" list="market-products-datalist" oninput="marketHandleItemNameInput()" placeholder="Enter profile name or select from Product DB..." style="width: 100%; border: 1px solid #cdd; border-radius: 6px; padding: 8px 10px; font-size: .9rem;">
+          <datalist id="market-products-datalist"></datalist>
+          <input type="hidden" id="market-item-code" value="">
+        </div>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(110px, 1fr)); gap: 8px;">
+          <div>
+            <label style="font-size: .75rem; font-weight: 600; color: #444; display: block; margin-bottom: 4px;">Size (mm)</label>
+            <input type="number" id="market-size" value="" step="any" placeholder="12ft (0)" oninput="calculateMarketFormRate()" style="width: 100%; border: 1px solid #cdd; border-radius: 6px; padding: 8px 10px; font-size: .9rem; text-align: right;">
+          </div>
+          <div>
+            <label style="font-size: .75rem; font-weight: 600; color: #444; display: block; margin-bottom: 4px;">Weight (Kg)</label>
+            <input type="number" id="market-weight" value="" step="any" placeholder="0.000" oninput="calculateMarketFormRate()" style="width: 100%; border: 1px solid #cdd; border-radius: 6px; padding: 8px 10px; font-size: .9rem; text-align: right;">
+          </div>
+          <div>
+            <label style="font-size: .75rem; font-weight: 600; color: #666; display: block; margin-bottom: 4px;">Base Rate (₹)</label>
+            <input type="text" id="market-base-rate" value="₹0.00" readonly style="width: 100%; border: 1px solid #cdd; border-radius: 6px; padding: 8px 10px; font-size: .9rem; text-align: right; background: #f8fafc; color: #555; font-weight: 600;">
+          </div>
+          <div>
+            <label style="font-size: .75rem; font-weight: 600; color: #444; display: block; margin-bottom: 4px;">GST (%)</label>
+            <input type="number" id="market-gst" value="18" step="any" placeholder="18" oninput="calculateMarketFormRate()" style="width: 100%; border: 1px solid #cdd; border-radius: 6px; padding: 8px 10px; font-size: .9rem; text-align: right;">
+          </div>
+          <div>
+            <label style="font-size: .75rem; font-weight: 600; color: #444; display: block; margin-bottom: 4px;">Labour (₹)</label>
+            <input type="number" id="market-labour" value="" step="any" placeholder="0.00" oninput="calculateMarketFormRate()" style="width: 100%; border: 1px solid #cdd; border-radius: 6px; padding: 8px 10px; font-size: .9rem; text-align: right;">
+          </div>
+          <div>
+            <label style="font-size: .75rem; font-weight: 600; color: #444; display: block; margin-bottom: 4px;">Anodizing (₹)</label>
+            <input type="number" id="market-anodizing" value="" step="any" placeholder="0.00" oninput="calculateMarketFormRate()" style="width: 100%; border: 1px solid #cdd; border-radius: 6px; padding: 8px 10px; font-size: .9rem; text-align: right;">
+          </div>
+          <div>
+            <label style="font-size: .75rem; font-weight: 600; color: #444; display: block; margin-bottom: 4px;">Margin (%)</label>
+            <input type="number" id="market-margin" value="" step="any" placeholder="0.00" oninput="calculateMarketFormRate()" style="width: 100%; border: 1px solid #cdd; border-radius: 6px; padding: 8px 10px; font-size: .9rem; text-align: right;">
+          </div>
+          <div>
+            <label style="font-size: .75rem; font-weight: 600; color: #1a3a6b; display: block; margin-bottom: 4px;">Final Rate (₹)</label>
+            <input type="text" id="market-final-rate" value="₹0.00" readonly style="width: 100%; border: 1px solid #bce; border-radius: 6px; padding: 8px 10px; font-size: .9rem; text-align: right; background: #f0f4ff; color: #1a3a6b; font-weight: bold;">
+          </div>
+        </div>
+        <div style="display: flex; gap: 8px; margin-top: 5px;">
+          <input type="hidden" id="market-edit-index" value="-1">
+          <button onclick="saveMarketItem()" style="flex: 2; padding: 9px 15px; background: #1a3a6b; color: #fff; border: none; border-radius: 6px; font-weight: 700; font-size: .82rem; cursor: pointer;">💾 Save / Add Item</button>
+          <button onclick="clearMarketFields()" style="flex: 1; padding: 9px 15px; background: #f0f4ff; color: #1a3a6b; border: 1px solid #cdd; border-radius: 6px; font-weight: 700; font-size: .82rem; cursor: pointer;">🧹 Clear Fields</button>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Category Filters -->
+    <div class="card" style="padding: 12px 15px; background: #f5f8ff; border: 1.5px solid #bcd; border-radius: 8px; margin-bottom: 15px;">
+      <div style="font-size: .82rem; font-weight: 700; color: #1a3a6b; margin-bottom: 8px; display: flex; align-items: center; gap: 6px;">📂 Filter by Category / Tag:</div>
+      <div id="market-category-container" style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center;">
+        <!-- Filled dynamically -->
+      </div>
+    </div>
+    
+    <!-- Rates Table Card -->
+    <div class="card" style="padding: 15px; background: #fff; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.05);">
+      <div class="card-header" style="font-size: 1rem; font-weight: 700; color: #1a3a6b; margin-bottom: 12px; border-bottom: 1px solid #eee; padding-bottom: 8px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px;">
+        <span>📋 Dynamic Price List & Rates Chart</span>
+        <div style="display: flex; gap: 6px;">
+          <button onclick="importEstimateToMarket()" style="padding: 6px 10px; background: #eef4ff; color: #1a3a6b; border: 1px solid #bcd; border-radius: 6px; font-size: .7rem; font-weight: 700; cursor: pointer;">📥 Import Est</button>
+          <button onclick="printMarketRateList()" style="padding: 6px 12px; background: #1a3a6b; color: #fff; border: none; border-radius: 6px; font-size: .7rem; font-weight: 700; cursor: pointer; display: flex; align-items: center; gap: 4px;">🖨️ Print Price List (PDF)</button>
+        </div>
+      </div>
+      
+      <div style="overflow-x: auto;">
+        <table style="width: 100%; border-collapse: collapse; font-size: .8rem; min-width: 700px;">
+          <thead>
+            <tr style="background: #1a3a6b; color: #fff;">
+              <th style="padding: 8px 6px; text-align: center; border: 1px solid #cdd; width: 5%;">S.No</th>
+              <th style="padding: 8px 6px; text-align: left; border: 1px solid #cdd; width: 22%;">Item Name</th>
+              <th style="padding: 8px 6px; text-align: right; border: 1px solid #cdd; width: 8%;">Size (mm)</th>
+              <th style="padding: 8px 6px; text-align: right; border: 1px solid #cdd; width: 10%;">Weight (Kg)</th>
+              <th style="padding: 8px 6px; text-align: right; border: 1px solid #cdd; width: 10%;">Base (₹)</th>
+              <th style="padding: 8px 6px; text-align: right; border: 1px solid #cdd; width: 8%;">GST (%)</th>
+              <th style="padding: 8px 6px; text-align: right; border: 1px solid #cdd; width: 8%;">Labour (₹)</th>
+              <th style="padding: 8px 6px; text-align: right; border: 1px solid #cdd; width: 8%;">Anodizing (₹)</th>
+              <th style="padding: 8px 6px; text-align: right; border: 1px solid #cdd; width: 8%;">Margin (%)</th>
+              <th style="padding: 8px 6px; text-align: right; border: 1px solid #cdd; background: #f0a500; color: #000; font-weight: bold; width: 11%;">Final Rate (₹)</th>
+              <th style="padding: 8px 6px; text-align: center; border: 1px solid #cdd; width: 12%;">Actions</th>
+            </tr>
+          </thead>
+          <tbody id="market-tbody">
+            <!-- Dynamically populated via JS -->
+          </tbody>
+        </table>
+      </div>
+    </div>
+    
+  </div>
+</div>
 <script>
 // ═══════════════════════════════════════════════════════════
 //  MONEY FLOW — DATA LAYER
@@ -8583,7 +9888,7 @@ function mfInit(){
 if('serviceWorker' in navigator){
   window.addEventListener('load', function(){
     // Inline service worker as blob
-    var swCode = "// ================================================================\n//  SHREEJI INDUSTRIES \u2014 Service Worker (sw.js)\n//  Enables offline mode and app caching\n// ================================================================\n\nconst CACHE_NAME = 'shreeji-v138';\nconst ASSETS = [\n  './',\n  './index.html'\n];\n\n// Install \u2014 cache the app shell\nself.addEventListener('install', function(e){\n  e.waitUntil(\n    caches.open(CACHE_NAME).then(function(cache){\n      return cache.addAll(ASSETS);\n    })\n  );\n  self.skipWaiting();\n});\n\n// Activate \u2014 clean old caches\nself.addEventListener('activate', function(e){\n  e.waitUntil(\n    caches.keys().then(function(keys){\n      return Promise.all(\n        keys.filter(function(k){ return k !== CACHE_NAME; })\n            .map(function(k){ return caches.delete(k); })\n      );\n    })\n  );\n  self.clients.claim();\n});\n\n// Fetch \u2014 serve from cache, fall back to network\nself.addEventListener('fetch', function(e){\n  // Don't cache Google Apps Script calls \u2014 always go online\n  if(e.request.url.includes('script.google.com') || e.request.url.includes('script.googleusercontent.com') || e.request.url.includes('googleusercontent.com') || e.request.url.includes('action=')){\n    return; // pass through to network\n  }\n  // Don't cache POST requests\n  if(e.request.method !== 'GET') return;\n\n  e.respondWith(\n    caches.match(e.request).then(function(cached){\n      if(cached) return cached;\n      return fetch(e.request).then(function(response){\n        // Cache successful responses for app files\n        if(response && response.status === 200 && response.type === 'basic'){\n          const clone = response.clone();\n          caches.open(CACHE_NAME).then(function(cache){\n            cache.put(e.request, clone);\n          });\n        }\n        return response;\n      }).catch(function(){\n        // Offline fallback \u2014 return cached index\n        return caches.match('./index.html');\n      });\n    })\n  );\n});\n";
+    var swCode = "// ================================================================\n//  SHREEJI INDUSTRIES \u2014 Service Worker (sw.js)\n//  Enables offline mode and app caching\n// ================================================================\n\nconst CACHE_NAME = 'shreeji-v160';\nconst ASSETS = [\n  './',\n  './index.html'\n];\n\n// Install \u2014 cache the app shell\nself.addEventListener('install', function(e){\n  e.waitUntil(\n    caches.open(CACHE_NAME).then(function(cache){\n      return cache.addAll(ASSETS);\n    })\n  );\n  self.skipWaiting();\n});\n\n// Activate \u2014 clean old caches\nself.addEventListener('activate', function(e){\n  e.waitUntil(\n    caches.keys().then(function(keys){\n      return Promise.all(\n        keys.filter(function(k){ return k !== CACHE_NAME; })\n            .map(function(k){ return caches.delete(k); })\n      );\n    })\n  );\n  self.clients.claim();\n});\n\n// Fetch \u2014 serve from cache, fall back to network\nself.addEventListener('fetch', function(e){\n  // Don't cache Google Apps Script calls \u2014 always go online\n  if(e.request.url.includes('script.google.com') || e.request.url.includes('script.googleusercontent.com') || e.request.url.includes('googleusercontent.com') || e.request.url.includes('action=')){\n    return; // pass through to network\n  }\n  // Don't cache POST requests\n  if(e.request.method !== 'GET') return;\n\n  e.respondWith(\n    caches.match(e.request).then(function(cached){\n      if(cached) return cached;\n      return fetch(e.request).then(function(response){\n        // Cache successful responses for app files\n        if(response && response.status === 200 && response.type === 'basic'){\n          const clone = response.clone();\n          caches.open(CACHE_NAME).then(function(cache){\n            cache.put(e.request, clone);\n          });\n        }\n        return response;\n      }).catch(function(){\n        // Offline fallback \u2014 return cached index\n        return caches.match('./index.html');\n      });\n    })\n  );\n});\n";
     var blob = new Blob([swCode], {type:'application/javascript'});
     var swUrl = URL.createObjectURL(blob);
     navigator.serviceWorker.register(swUrl)
@@ -10526,6 +11831,9 @@ function pwaDismiss(){
         '.inv-doc [class*="rate"],.est-doc [class*="rate"]{display:none!important}',
         /* Hide price/rate labels */
         '[class*="rate-label"],[id*="rate-label"]{display:none!important}',
+        /* Hide Party Name and Amount columns in Records tab table for Agent */
+        '.shj-all-tbl th:nth-child(4), .shj-all-tbl td:nth-child(4){display:none!important}',
+        '.shj-all-tbl th:nth-child(5), .shj-all-tbl td:nth-child(5){display:none!important}',
       ].join('\n');
     } else {
       styleEl.textContent=''; /* restore all */
@@ -10816,8 +12124,8 @@ function pwaDismiss(){
           type:     'EST',
           date:     e.date || e.savedAt || '',
           number:   e.estNo || e.id || '',
-          party:    e.customer || e.customerName || '',
-          amount:   parseFloat(e.grandTotal || e.total || 0),
+          party:    e.customer || e.customerName || e.custName || '',
+          amount:   parseFloat(e.grandTotal || e.total || e.grand || 0),
           raw:      e,
           key:      'shj_estimates',
         });
@@ -10832,8 +12140,8 @@ function pwaDismiss(){
           type:   'PI',
           date:   p.date || p.savedAt || '',
           number: p.piNo || p.id || '',
-          party:  p.customer || p.customerName || '',
-          amount: parseFloat(p.grandTotal || p.total || 0),
+          party:  p.customer || p.customerName || p.custName || '',
+          amount: parseFloat(p.grandTotal || p.total || p.grand || 0),
           raw:    p,
           key:    'shj_pi',
         });
@@ -11278,6 +12586,9 @@ function pwaDismiss(){
   function patchPrintButtons() {
     /* Look for any button that calls window.print() via onclick */
     document.querySelectorAll('button').forEach(function (btn) {
+      if (btn.classList.contains('app-sw-btn') || btn.closest('#section-address') || btn.closest('#section-market')) {
+        return; /* leave switcher, address, and market print buttons alone */
+      }
       var oc = btn.getAttribute('onclick') || '';
       if (oc.indexOf('window.print') !== -1 || oc.indexOf('printAllCopies') !== -1) {
         return; /* leave multi-copy sequencer alone */
@@ -11490,7 +12801,7 @@ function pwaDismiss(){
      ══════════════════════════════════════════════════════════════ */
   var COPIES = [
     { id:'customer', label:'👤 Customer Copy', sub:'Rate + Qty + Total', showRate:true,  showTotal:true  },
-    { id:'agent',    label:'🤝 Agent Copy',    sub:'Qty only (No Price)', showRate:false, showTotal:false },
+    { id:'agent',    label:'🤝 Agent Copy',    sub:'Qty + Total (No Rate)', showRate:false, showTotal:true  },
     { id:'gatepass', label:'🏷 Gate Pass',     sub:'Qty only (No Price)', showRate:false, showTotal:false },
   ];
 
@@ -11565,7 +12876,7 @@ function pwaDismiss(){
       var cfg = COPIES.find(function (c) { return c.id === copyType; }) || COPIES[0];
       
       var hideCol = function(n) {
-        clone.querySelectorAll('.ea5-tbl thead tr, .ea5-tbl tbody tr').forEach(function (tr) {
+        clone.querySelectorAll('tr').forEach(function (tr) {
           var c = tr.children[n - 1];
           if (c && !c.hasAttribute('colspan')) c.style.display = 'none';
         });
@@ -11573,12 +12884,20 @@ function pwaDismiss(){
 
       if (!cfg.showRate) {
         hideCol(4);
+        clone.querySelectorAll('.ea5-tbl tfoot td[colspan="4"]').forEach(function (td) {
+          td.setAttribute('colspan', '3');
+        });
+        clone.querySelectorAll('.ea5-tbl tbody td[colspan="5"]').forEach(function (td) {
+          td.setAttribute('colspan', '4');
+        });
       }
       if (!cfg.showTotal) {
-        hideCol(4);
         hideCol(5);
         clone.querySelectorAll('.ea5-tbl tfoot, .ea5-words').forEach(function (el) {
           el.style.display = 'none';
+        });
+        clone.querySelectorAll('.ea5-tbl tbody td[colspan="5"]').forEach(function (td) {
+          td.setAttribute('colspan', '3');
         });
       }
       
@@ -11677,7 +12996,7 @@ function pwaDismiss(){
         clone.style.cssText = 'transform:none;width:794px;max-width:100%;margin:0 auto;background:#fff;';
         
         var hideCol = function(n) {
-          clone.querySelectorAll('.ea5-tbl thead tr, .ea5-tbl tbody tr').forEach(function (tr) {
+          clone.querySelectorAll('tr').forEach(function (tr) {
             var c = tr.children[n - 1];
             if (c && !c.hasAttribute('colspan')) c.style.display = 'none';
           });
@@ -11685,11 +13004,19 @@ function pwaDismiss(){
 
         if (!cfg.showRate) {
           hideCol(4);
+          clone.querySelectorAll('.ea5-tbl tfoot td[colspan="4"]').forEach(function (td) {
+            td.setAttribute('colspan', '3');
+          });
+          clone.querySelectorAll('.ea5-tbl tbody td[colspan="5"]').forEach(function (td) {
+            td.setAttribute('colspan', '4');
+          });
         }
         if (!cfg.showTotal) {
-          hideCol(4);
           hideCol(5);
           clone.querySelectorAll('.ea5-tbl tfoot, .ea5-words').forEach(function (el) { el.style.display = 'none'; });
+          clone.querySelectorAll('.ea5-tbl tbody td[colspan="5"]').forEach(function (td) {
+            td.setAttribute('colspan', '3');
+          });
         }
         if (sigHtml) { var d = document.createElement('div'); d.innerHTML = sigHtml; clone.appendChild(d.firstChild); }
         container.innerHTML = ''; container.appendChild(clone);
@@ -12197,7 +13524,7 @@ function pwaDismiss(){
   var MIN_ROWS = 10;
 
   function blankItem(no) {
-    return { no: String(no), desc: '', qty: 1, uom: 'PCS', rate: 0, amount: 0 };
+    return { no: String(no), desc: '', qty: '', uom: 'PCS', rate: 0, amount: 0 };
   }
 
   /* Pad estItems to MIN_ROWS and re-render if any were added */
@@ -12339,6 +13666,9 @@ function pwaDismiss(){
       /* Same as original but excludes est-gen-btn */
       document.querySelectorAll('button').forEach(function (btn) {
         if (btn.dataset.shjPwaPatch) return;
+        if (btn.classList.contains('app-sw-btn') || btn.closest('#section-address') || btn.closest('#section-market')) {
+          return; /* leave switcher, address, and market print buttons alone */
+        }
         if (btn.id === 'est-gen-btn') return;          /* ← KEY FIX */
         var oc  = btn.getAttribute('onclick') || '';
         if (oc.indexOf('estGenerate') !== -1) return; /* ← KEY FIX */
@@ -12411,7 +13741,7 @@ function pwaDismiss(){
   var MIN_ROWS = 10;
 
   function blankItem(no) {
-    return { no: String(no), desc: '', qty: 1, uom: 'PCS', rate: 0, amount: 0 };
+    return { no: String(no), desc: '', qty: '', uom: 'PCS', rate: 0, amount: 0 };
   }
 
   function ensureTenRows() {
@@ -12858,18 +14188,17 @@ function pwaDismiss(){
     var tbody = doc.querySelector('.ea5-tbl tbody');
     if (!tbody) return;
     var rows = tbody.querySelectorAll('tr');
+    var idx = 1;
     rows.forEach(function (row) {
       var cells = row.querySelectorAll('td');
       /* 5 cols: S.No | Qty | Description | Rate | Total */
       if (cells.length < 5) return;
       var desc = cells[2].textContent.trim();
-      if (desc) return;                          /* has description → leave alone */
-      cells[0].textContent = '';                 /* S.No   */
-      cells[1].textContent = '';                 /* Qty    */
-      cells[3].textContent = '';                 /* Rate   */
-      cells[4].textContent = '';                 /* Total  */
-      /* Keep row borders but visually quiet */
-      row.style.background = 'transparent';
+      if (!desc) {
+        row.parentNode.removeChild(row);
+      } else {
+        cells[0].textContent = String(idx++);
+      }
     });
   }
 
@@ -13262,27 +14591,31 @@ function pwaDismiss(){
 
     /* copy-type column rules
        columns: 1 S.No | 2 Qty | 3 Item Description | 4 Rate | 5 Total */
-    function hideCol(n){
-      root.querySelectorAll('.ea5-tbl thead tr, .ea5-tbl tbody tr').forEach(function (tr) {
-        var c = tr.children[n - 1];
-        if (c && !c.hasAttribute('colspan')) c.style.display = 'none';
+    function hideCols(indices){
+      root.querySelectorAll('tr').forEach(function (tr) {
+        var cells = Array.from(tr.children).filter(function (c) { return !c.hasAttribute('colspan'); });
+        indices.slice().sort(function (a, b) { return b - a; }).forEach(function (n) {
+          var c = cells[n - 1];
+          if (c) c.parentNode.removeChild(c);
+        });
+      });
+    }
+    function adjustColspans(from, to) {
+      root.querySelectorAll('.ea5-tbl td, .ea5-tbl th').forEach(function (cell) {
+        if (cell.getAttribute('colspan') === String(from)) {
+          cell.setAttribute('colspan', String(to));
+        }
       });
     }
     if (type === 'agent') {
-      hideCol(4);
-      root.querySelectorAll('.ea5-tbl tfoot td[colspan="4"]').forEach(function (td) {
-        td.setAttribute('colspan', '3');
-      });
-      root.querySelectorAll('.ea5-tbl tbody td[colspan="5"]').forEach(function (td) {
-        td.setAttribute('colspan', '4');
-      });
+      hideCols([4]);
+      adjustColspans(4, 3);
+      adjustColspans(5, 4);
     } else if (type === 'gatepass') {
-      hideCol(4); hideCol(5);
+      hideCols([4, 5]);
       root.querySelectorAll('.ea5-tbl tfoot').forEach(function (el) { el.style.display = 'none'; });
       root.querySelectorAll('.ea5-words').forEach(function (el) { el.style.display = 'none'; });
-      root.querySelectorAll('.ea5-tbl tbody td[colspan="5"]').forEach(function (td) {
-        td.setAttribute('colspan', '3');
-      });
+      adjustColspans(5, 3);
     }
     return root;
   }
@@ -13675,6 +15008,1335 @@ function pwaDismiss(){
   else init();
 
 })();
+</script>
+
+<script>
+// ═══════════════════════════════════════════════════════════
+//  ADDRESS LABEL PRINTER LOGIC
+// ═══════════════════════════════════════════════════════════
+function escapeHtml(str) {
+  return (str || '')
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;")
+    .replace(/'/g, "&#039;");
+}
+
+function formatQtyCircle(qtyStr) {
+  qtyStr = (qtyStr || '').trim();
+  if (!qtyStr) return { num: '', unit: '' };
+  
+  // Match starting digits/decimals
+  const match = qtyStr.match(/^([\d.,\s]+)\s*(.*)$/);
+  if (match) {
+    let num = match[1].trim();
+    let unit = match[2].trim() || 'pcs';
+    return { num, unit };
+  }
+  return { num: qtyStr, unit: 'pcs' };
+}
+
+let packingItems = [];
+let tag30Items = [];
+
+function switchAddrSubtab(tab) {
+  const tabs = document.querySelectorAll('#addr-subtabs .addr-subbtn');
+  tabs.forEach(t => {
+    if (t.id === `addr-tab-${tab}`) {
+      t.style.background = '#1a3a6b';
+      t.style.color = '#fff';
+      t.classList.add('active');
+    } else {
+      t.style.background = '#fff';
+      t.style.color = '#1a3a6b';
+      t.classList.remove('active');
+    }
+  });
+  
+  const mainEditCard = document.getElementById('addr-main-edit-card');
+  const itemsCard = document.getElementById('addr-items-card');
+  const tagsCard = document.getElementById('addr-tags-card');
+  
+  if (mainEditCard) mainEditCard.style.display = tab === 'tag30' ? 'none' : 'block';
+  if (itemsCard) itemsCard.style.display = tab === 'packing' ? 'block' : 'none';
+  if (tagsCard) tagsCard.style.display = tab === 'tag30' ? 'block' : 'none';
+  
+  const sizeSelect = document.getElementById('addr-size');
+  if (sizeSelect) {
+    if (tab === 'tag30') {
+      sizeSelect.value = 'A4';
+      sizeSelect.disabled = true;
+    } else {
+      sizeSelect.disabled = false;
+      if (sizeSelect.value === 'A4') {
+        sizeSelect.value = 'A5';
+      }
+    }
+    updateLabelSize();
+  }
+  
+  if (tab === 'packing') {
+    renderPackingItems();
+  } else if (tab === 'tag30') {
+    renderTag30Items();
+  }
+  
+  updateAddrPreview();
+}
+
+function addPackingItemRow() {
+  packingItems.push({ desc: '', qty: '' });
+  renderPackingItems();
+  updateAddrPreview();
+}
+
+function removePackingItemRow(idx) {
+  packingItems.splice(idx, 1);
+  renderPackingItems();
+  updateAddrPreview();
+}
+
+function updatePackingItem(idx, field, val) {
+  packingItems[idx][field] = val;
+  updateAddrPreview();
+}
+
+function renderPackingItems() {
+  const tbody = document.getElementById('addr-items-tbody');
+  if (!tbody) return;
+  
+  if (packingItems.length === 0) {
+    tbody.innerHTML = `<tr><td colspan="4" style="text-align:center; padding:15px; color:#aaa;">No items added yet. Click "➕ Add Item" above ↑</td></tr>`;
+    return;
+  }
+  
+  tbody.innerHTML = packingItems.map((item, idx) => `
+    <tr style="border-bottom: 1px solid #eee;">
+      <td style="padding:6px; text-align:center; font-weight:bold; color: #555;">${idx + 1}</td>
+      <td style="padding:6px;">
+        <input type="text" value="${escapeHtml(item.desc)}" placeholder="e.g. Heatsink 120mm" oninput="updatePackingItem(${idx}, 'desc', this.value)" style="width:100%; border:1px solid #cdd; border-radius:4px; padding:4px; font-size:.78rem;">
+      </td>
+      <td style="padding:6px;">
+        <input type="text" value="${escapeHtml(item.qty)}" placeholder="e.g. 50 pcs" oninput="updatePackingItem(${idx}, 'qty', this.value)" style="width:100%; border:1px solid #cdd; border-radius:4px; padding:4px; font-size:.78rem; text-align:right;">
+      </td>
+      <td style="padding:6px; text-align:center;">
+        <button onclick="removePackingItemRow(${idx})" style="background:none; border:none; color:#d42050; font-weight:bold; cursor:pointer; font-size:1.1rem; padding:2px;">✕</button>
+      </td>
+    </tr>
+  `).join('');
+}
+
+/* --- Tag30 Items logic --- */
+function addTag30Row() {
+  const defaultCust = (document.getElementById('est-cname')?.value || '').trim();
+  tag30Items.push({
+    cust: defaultCust,
+    code: '',
+    desc: '',
+    qty: ''
+  });
+  renderTag30Items();
+  updateAddrPreview();
+}
+
+function removeTag30Row(idx) {
+  tag30Items.splice(idx, 1);
+  renderTag30Items();
+  updateAddrPreview();
+}
+
+function updateTag30Item(idx, field, val) {
+  tag30Items[idx][field] = val;
+  updateAddrPreview();
+}
+
+function renderTag30Items() {
+  const tbody = document.getElementById('addr-tags-tbody');
+  if (!tbody) return;
+  
+  if (tag30Items.length === 0) {
+    tbody.innerHTML = `<tr><td colspan="6" style="text-align:center; padding:15px; color:#aaa;">No tags added yet. Click "📥 Import Est" or "➕ Add Tag" above ↑</td></tr>`;
+    return;
+  }
+  
+  tbody.innerHTML = tag30Items.map((item, idx) => `
+    <tr style="border-bottom: 1px solid #eee;">
+      <td style="padding:6px; text-align:center; font-weight:bold; color: #555;">${idx + 1}</td>
+      <td style="padding:4px;">
+        <input type="text" value="${escapeHtml(item.cust)}" placeholder="Cust. No" oninput="updateTag30Item(${idx}, 'cust', this.value)" style="width:100%; border:1px solid #cdd; border-radius:4px; padding:4px; font-size:.78rem;">
+      </td>
+      <td style="padding:4px;">
+        <input type="text" value="${escapeHtml(item.code)}" placeholder="Code No" oninput="updateTag30Item(${idx}, 'code', this.value)" style="width:100%; border:1px solid #cdd; border-radius:4px; padding:4px; font-size:.78rem;">
+      </td>
+      <td style="padding:4px;">
+        <input type="text" value="${escapeHtml(item.desc)}" placeholder="Item Name" oninput="updateTag30Item(${idx}, 'desc', this.value)" style="width:100%; border:1px solid #cdd; border-radius:4px; padding:4px; font-size:.78rem;">
+      </td>
+      <td style="padding:4px; width: 80px;">
+        <input type="text" value="${escapeHtml(item.qty)}" placeholder="Qty" oninput="updateTag30Item(${idx}, 'qty', this.value)" style="width:100%; border:1px solid #cdd; border-radius:4px; padding:4px; font-size:.78rem; text-align:center; font-weight:bold;">
+      </td>
+      <td style="padding:4px; text-align:center;">
+        <button onclick="removeTag30Row(${idx})" style="background:none; border:none; color:#d42050; font-weight:bold; cursor:pointer; font-size:1.1rem; padding:2px;">✕</button>
+      </td>
+    </tr>
+  `).join('');
+}
+
+function clearTag30Fields() {
+  tag30Items = [];
+  renderTag30Items();
+  updateAddrPreview();
+}
+
+function importEstimateToTags() {
+  const cname = (document.getElementById('est-cname')?.value || '').trim();
+  const tbody = document.getElementById('est-items-tbody');
+  if (!tbody) return;
+  const trs = tbody.querySelectorAll('tr');
+  let added = 0;
+  for (let i = 0; i < trs.length; i++) {
+    const descVal = (document.getElementById('est-desc-' + i)?.value || '').trim();
+    const qtyVal = (document.getElementById('est-qty-' + i)?.value || '').trim();
+    if (!descVal) continue;
+    
+    let code = '';
+    let cleanDesc = descVal;
+    const codeMatch = descVal.match(/^(SHJ-[A-Z0-9-]+)\s*-\s*(.*)$/i) || descVal.match(/^(SHJ-[A-Z0-9-]+)\s+(.*)$/i);
+    if (codeMatch) {
+      code = codeMatch[1].toUpperCase();
+      cleanDesc = codeMatch[2];
+    } else if (descVal.match(/^(SHJ-[A-Z0-9-]+)$/i)) {
+      code = descVal.toUpperCase();
+      cleanDesc = '';
+    }
+    
+    tag30Items.push({
+      cust: cname,
+      code: code,
+      desc: cleanDesc || descVal,
+      qty: qtyVal
+    });
+    added++;
+  }
+  
+  if (added === 0) {
+    alert('No valid items found in the Estimate tab to import.');
+  } else {
+    renderTag30Items();
+    updateAddrPreview();
+  }
+}
+
+function printTag30Labels() {
+  if (tag30Items.length === 0) {
+    alert('Please add at least one tag to print.');
+    return;
+  }
+  
+  const w = window.open('', '_blank', 'width=900,height=700,menubar=no,toolbar=yes');
+  if (!w) {
+    alert('Please allow popups to enable printing.');
+    return;
+  }
+  
+  const fillPage = document.getElementById('addr-tags-fill-page')?.checked;
+  let printItems = [...tag30Items];
+  if (fillPage && tag30Items.length > 0) {
+    printItems = [];
+    for (let i = 0; i < 48; i++) {
+      printItems.push(tag30Items[0]);
+    }
+  }
+  
+  var html = '<!DOCTYPE html><html><head><meta charset="utf-8">'
+    + '<title>Shreeji Industries — Item Tags (30x30)</title>'
+    + '<style>'
+    + '  @page { size: A4 portrait; margin: 0; }'
+    + '  html, body { margin: 0; padding: 0; background: #fff; font-family: Arial, sans-serif; }'
+    + '  .print-page { width: 210mm; height: 297mm; padding: 10mm; box-sizing: border-box; page-break-after: always; break-after: page; }'
+    + '  .grid-container { display: grid; grid-template-columns: repeat(6, 30mm); grid-auto-rows: 30mm; gap: 2mm; justify-content: center; align-content: start; width: 100%; height: 100%; }'
+    + '  .tag-box { width: 30mm; height: 30mm; border: 1.2px solid #000; box-sizing: border-box; padding: 2mm; position: relative; font-size: 10px; line-height: 1.2; background: #fff; color: #000; overflow: hidden; display: flex; flex-direction: column; justify-content: flex-start; text-align: left; }'
+    + '  .tag-cust { font-size: 12px; font-weight: 900; line-height: 1.15; margin-bottom: 2px; text-transform: uppercase; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; color: #000; }'
+    + '  .tag-code { font-size: 9.5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-weight: 500; margin-bottom: 2px; }'
+    + '  .tag-code span { font-weight: bold; }'
+    + '  .tag-desc { font-size: 10.5px; font-weight: bold; margin-top: 1px; line-height: 1.2; max-height: 26px; overflow: hidden; text-overflow: ellipsis; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; width: 68%; }'
+    + '  .tag-qty-circle { position: absolute; bottom: 1.5mm; right: 1.5mm; width: 12mm; height: 12mm; border: 1.6px solid #000; border-radius: 50%; display: flex; flex-direction: column; align-items: center; justify-content: center; line-height: 1.05; text-align: center; background: #fff; }'
+    + '  .tag-qty-num { font-size: 9.5px; font-weight: 900; }'
+    + '  .tag-qty-unit { font-size: 6px; font-weight: bold; text-transform: lowercase; margin-top: 0.5px; }'
+    + '</style>'
+    + '</head><body>';
+    
+  const tagsPerPage = 48;
+  for (let i = 0; i < printItems.length; i += tagsPerPage) {
+    const chunk = printItems.slice(i, i + tagsPerPage);
+    html += '<div class="print-page"><div class="grid-container">';
+    chunk.forEach(item => {
+      const q = formatQtyCircle(item.qty);
+      html += `
+        <div class="tag-box">
+          <div class="tag-cust">${escapeHtml(item.cust)}</div>
+          <div class="tag-code"><span>CODE:</span> ${escapeHtml(item.code)}</div>
+          <div class="tag-desc">${escapeHtml(item.desc)}</div>
+          <div class="tag-qty-circle">
+            <span class="tag-qty-num">${escapeHtml(q.num)}</span>
+            <span class="tag-qty-unit">${escapeHtml(q.unit)}</span>
+          </div>
+        </div>
+      `;
+    });
+    html += '</div></div>';
+  }
+  
+  html += '<scr' + 'ipt>window.onload=function(){setTimeout(function(){window.print();},350);'
+    + 'window.onafterprint=function(){window.close();};};<' + '/scr' + 'ipt>'
+    + '</body></html>';
+    
+  w.document.open();
+  w.document.write(html);
+  w.document.close();
+}
+
+function initAddressSection() {
+  // Set default date if empty
+  const dateInput = document.getElementById('addr-date');
+  if (dateInput && !dateInput.value) {
+    const today = new Date();
+    const dd = String(today.getDate()).padStart(2, '0');
+    const mm = String(today.getMonth() + 1).padStart(2, '0');
+    const yyyy = today.getFullYear();
+    dateInput.value = `${dd}/${mm}/${yyyy}`;
+  }
+  updateLabelSize();
+}
+
+function updateAddrPreview() {
+  // Update packing/tags based on active subtab
+  const activeTab = document.querySelector('#addr-subtabs .addr-subbtn.active');
+  const isPacking = activeTab && activeTab.id === 'addr-tab-packing';
+  const isTag30 = activeTab && activeTab.id === 'addr-tab-tag30';
+  
+  const tagsGrid = document.getElementById('addr-tags-preview-grid');
+  const tagsPreviewBox = document.getElementById('addr-tags-preview-box');
+  const normalPreviewBox = document.getElementById('adr-preview-box');
+  const itemsWrap = document.getElementById('prev-items-wrap');
+  
+  if (isTag30) {
+    if (tagsPreviewBox) tagsPreviewBox.style.display = 'block';
+    if (normalPreviewBox) normalPreviewBox.style.display = 'none';
+    if (itemsWrap) itemsWrap.style.display = 'none';
+    
+    if (tagsGrid) {
+      if (tag30Items.length === 0) {
+        tagsGrid.innerHTML = `<div style="grid-column: span 6; text-align: center; padding-top: 80mm; font-size: 14px; font-weight: bold; color: #888; width: 100%;">No tags added yet.<br><br>Click "Import Est" or "Add Tag" on the left to start.</div>`;
+      } else {
+        const fillPage = document.getElementById('addr-tags-fill-page')?.checked;
+        let displayItems = [...tag30Items];
+        if (fillPage && tag30Items.length > 0) {
+          displayItems = [];
+          for (let i = 0; i < 48; i++) {
+            displayItems.push(tag30Items[0]);
+          }
+        }
+        tagsGrid.innerHTML = displayItems.map(item => {
+          const q = formatQtyCircle(item.qty);
+          return `
+            <div style="width: 30mm; height: 30mm; border: 1.2px solid #000; box-sizing: border-box; padding: 2mm; position: relative; font-size: 10px; line-height: 1.2; background: #fff; color: #000; overflow: hidden; display: flex; flex-direction: column; justify-content: flex-start; text-align: left; font-family: sans-serif;">
+              <div style="font-size: 12px; font-weight: 900; line-height: 1.15; margin-bottom: 2px; text-transform: uppercase; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; color: #000;">${escapeHtml(item.cust)}</div>
+              <div style="font-size: 9.5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-weight: 500; margin-bottom: 2px;"><span style="font-weight: bold;">CODE:</span> ${escapeHtml(item.code)}</div>
+              <div style="font-size: 10.5px; font-weight: bold; margin-top: 1px; line-height: 1.2; max-height: 26px; overflow: hidden; text-overflow: ellipsis; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; width: 68%;">${escapeHtml(item.desc)}</div>
+              <div style="position: absolute; bottom: 1.5mm; right: 1.5mm; width: 12mm; height: 12mm; border: 1.6px solid #000; border-radius: 50%; display: flex; flex-direction: column; align-items: center; justify-content: center; line-height: 1.05; text-align: center; background: #fff;">
+                <span style="font-size: 9.5px; font-weight: 900;">${escapeHtml(q.num)}</span>
+                <span style="font-size: 6px; font-weight: bold; text-transform: lowercase; margin-top: 0.5px;">${escapeHtml(q.unit)}</span>
+              </div>
+            </div>
+          `;
+        }).join('');
+      }
+    }
+    
+    // Call scale automatically
+    scaleAddrPreview();
+    return;
+  }
+  
+  // Normal Address or Packing flow
+  if (tagsPreviewBox) tagsPreviewBox.style.display = 'none';
+  if (normalPreviewBox) normalPreviewBox.style.display = 'block';
+
+  const fromVal = document.getElementById('addr-from-val').value;
+  const toVal = document.getElementById('addr-to-val').value;
+  const wt = document.getElementById('addr-wt').value;
+  const pkgs = document.getElementById('addr-pkgs').value;
+  const date = document.getElementById('addr-date').value;
+  const docket = document.getElementById('addr-docket').value;
+  const transport = document.getElementById('addr-transport').value;
+
+  document.getElementById('prev-from').textContent = fromVal;
+  document.getElementById('prev-to').textContent = toVal;
+  
+  if (toVal.trim() === '') {
+    document.getElementById('prev-to').classList.add('prev-placeholder-text');
+  } else {
+    document.getElementById('prev-to').classList.remove('prev-placeholder-text');
+  }
+
+  document.getElementById('prev-wt').textContent = wt || ' ';
+  document.getElementById('prev-pkgs').textContent = pkgs || ' ';
+  document.getElementById('prev-date').textContent = date || ' ';
+  document.getElementById('prev-docket').textContent = docket || ' ';
+  document.getElementById('prev-transport').textContent = transport || ' ';
+  
+  const itemsTbody = document.getElementById('prev-items-tbody');
+  if (isPacking && itemsWrap && itemsTbody) {
+    itemsWrap.style.display = 'block';
+    
+    // Adjust height of To box to make room for items table in smaller labels
+    const sizeSelect = document.getElementById('addr-size');
+    const size = sizeSelect ? sizeSelect.value : 'A5';
+    const prevTo = document.getElementById('prev-to');
+    
+    if (size === '3x5') {
+      prevTo.style.height = '18mm';
+    } else if (size === '4x6') {
+      prevTo.style.height = '25mm';
+    } else {
+      prevTo.style.height = '35mm';
+    }
+    
+    if (packingItems.length === 0) {
+      itemsTbody.innerHTML = `<tr><td colspan="3" style="text-align:center; padding:4px; font-style:italic; color:#aaa; border:1.5px solid #333;">No items added</td></tr>`;
+    } else {
+      itemsTbody.innerHTML = packingItems.map((item, idx) => `
+        <tr>
+          <td style="border:1.5px solid #333; padding:1.5mm 1mm; text-align:center; font-weight:bold;">${idx + 1}</td>
+          <td style="border:1.5px solid #333; padding:1.5mm 1mm; text-align:left;">${escapeHtml(item.desc)}</td>
+          <td style="border:1.5px solid #333; padding:1.5mm 1mm; text-align:right;">${escapeHtml(item.qty)}</td>
+        </tr>
+      `).join('');
+    }
+  } else if (itemsWrap) {
+    itemsWrap.style.display = 'none';
+    
+    // Restore default To box height
+    const sizeSelect = document.getElementById('addr-size');
+    const size = sizeSelect ? sizeSelect.value : 'A5';
+    const prevTo = document.getElementById('prev-to');
+    
+    if (size === '3x5') {
+      prevTo.style.height = '30mm';
+    } else if (size === '4x6') {
+      prevTo.style.height = '40mm';
+    } else {
+      prevTo.style.height = '55mm';
+    }
+  }
+  
+  scaleAddrPreview();
+}
+
+function clearAddressFields() {
+  document.getElementById('addr-to-val').value = '';
+  document.getElementById('addr-wt').value = '';
+  document.getElementById('addr-pkgs').value = '';
+  document.getElementById('addr-docket').value = '';
+  document.getElementById('addr-transport').value = '';
+  
+  // Reset date to today
+  const today = new Date();
+  const dd = String(today.getDate()).padStart(2, '0');
+  const mm = String(today.getMonth() + 1).padStart(2, '0');
+  const yyyy = today.getFullYear();
+  document.getElementById('addr-date').value = `${dd}/${mm}/${yyyy}`;
+  
+  // Clear packing items
+  packingItems = [];
+  renderPackingItems();
+  
+  updateAddrPreview();
+}
+
+function updateLabelSize() {
+  const sizeSelect = document.getElementById('addr-size');
+  if (!sizeSelect) return;
+  const size = sizeSelect.value;
+  const box = document.getElementById('adr-preview-box');
+  if (!box) return;
+  
+  if (size === 'A4') {
+    box.style.width = '210mm';
+    box.style.height = '297mm';
+    box.style.padding = '15mm';
+  } else if (size === '4x6') {
+    box.style.width = '101.6mm';
+    box.style.height = '152.4mm';
+    box.style.padding = '8mm';
+  } else if (size === '3x5') {
+    box.style.width = '76.2mm';
+    box.style.height = '127mm';
+    box.style.padding = '6mm';
+  } else {
+    // Default A5
+    box.style.width = '148mm';
+    box.style.height = '210mm';
+    box.style.padding = '10mm';
+  }
+  
+  // Adjust font sizes to fit nicely inside smaller labels
+  if (size === '4x6' || size === '3x5') {
+    box.style.fontSize = size === '3x5' ? '7pt' : '8pt';
+    const h1 = box.querySelector('.adr-header h1');
+    if (h1) h1.style.fontSize = size === '3x5' ? '12pt' : '15pt';
+    const p = box.querySelectorAll('.adr-header p');
+    p.forEach(el => el.style.fontSize = size === '3x5' ? '6pt' : '7pt');
+    
+    const prevFrom = document.getElementById('prev-from');
+    if (prevFrom) {
+      prevFrom.style.fontSize = size === '3x5' ? '9pt' : '10pt';
+      prevFrom.style.padding = '2mm';
+      prevFrom.style.height = size === '3x5' ? '18mm' : '22mm';
+    }
+    const prevTo = document.getElementById('prev-to');
+    if (prevTo) {
+      prevTo.style.fontSize = size === '3x5' ? '10pt' : '12pt';
+      prevTo.style.padding = '2mm';
+      prevTo.style.height = size === '3x5' ? '30mm' : '40mm';
+    }
+    
+    const metaItems = box.querySelectorAll('.adr-meta-item');
+    metaItems.forEach(el => {
+      el.style.padding = '1.5mm';
+      const label = el.querySelector('label');
+      if (label) label.style.fontSize = '6pt';
+      const span = el.querySelector('span');
+      if (span) span.style.fontSize = size === '3x5' ? '8pt' : '9pt';
+    });
+  } else {
+    box.style.fontSize = '8.5pt';
+    const h1 = box.querySelector('.adr-header h1');
+    if (h1) h1.style.fontSize = '22pt';
+    const p = box.querySelectorAll('.adr-header p');
+    p.forEach(el => el.style.fontSize = '9pt');
+    
+    const prevFrom = document.getElementById('prev-from');
+    if (prevFrom) {
+      prevFrom.style.fontSize = '13pt';
+      prevFrom.style.padding = '4mm';
+      prevFrom.style.height = '30mm';
+    }
+    const prevTo = document.getElementById('prev-to');
+    if (prevTo) {
+      prevTo.style.fontSize = '15pt';
+      prevTo.style.padding = '4mm';
+      prevTo.style.height = '55mm';
+    }
+    
+    const metaItems = box.querySelectorAll('.adr-meta-item');
+    metaItems.forEach(el => {
+      el.style.padding = '3mm';
+      const label = el.querySelector('label');
+      if (label) label.style.fontSize = '8pt';
+      const span = el.querySelector('span');
+      if (span) span.style.fontSize = '12pt';
+    });
+  }
+  
+  updateAddrPreview();
+  scaleAddrPreview();
+}
+
+function scaleAddrPreview() {
+  const activeTab = document.querySelector('#addr-subtabs .addr-subbtn.active');
+  const isTag30 = activeTab && activeTab.id === 'addr-tab-tag30';
+  const doc = document.getElementById(isTag30 ? 'addr-tags-preview-box' : 'adr-preview-box');
+  const scaler = document.getElementById('addr-preview-scaler');
+  if (!doc || !scaler) return;
+  if (scaler.parentNode.offsetWidth <= 0) return;
+  
+  const parentWidth = scaler.parentNode.offsetWidth - 40;
+  if (parentWidth <= 0) return;
+  
+  let baseWidthMm = 148;
+  let baseHeightMm = 210;
+  const sizeSelect = document.getElementById('addr-size');
+  if (sizeSelect) {
+    const size = sizeSelect.value;
+    if (size === 'A4') {
+      baseWidthMm = 210;
+      baseHeightMm = 297;
+    } else if (size === '4x6') {
+      baseWidthMm = 101.6;
+      baseHeightMm = 152.4;
+    } else if (size === '3x5') {
+      baseWidthMm = 76.2;
+      baseHeightMm = 127;
+    }
+  }
+  
+  const baseWidthPx = baseWidthMm * 3.7795; // 1mm = 3.7795px approx at 96dpi
+  const sc = Math.min(1, parentWidth / baseWidthPx);
+  scaler.style.transform = `scale(${sc})`;
+  scaler.parentNode.style.height = ((baseHeightMm / baseWidthMm) * baseWidthPx * sc + 40) + 'px';
+}
+
+function printAddressLabel() {
+  const fromVal = document.getElementById('addr-from-val').value;
+  const toVal = document.getElementById('addr-to-val').value;
+  const wt = document.getElementById('addr-wt').value;
+  const pkgs = document.getElementById('addr-pkgs').value;
+  const date = document.getElementById('addr-date').value;
+  const docket = document.getElementById('addr-docket').value;
+  const transport = document.getElementById('addr-transport').value;
+  
+  const sizeSelect = document.getElementById('addr-size');
+  const size = sizeSelect ? sizeSelect.value : 'A5';
+  
+  const activeTab = document.querySelector('#addr-subtabs .inv-tab.active');
+  const isPacking = activeTab && activeTab.id === 'addr-tab-packing';
+
+  let pageSizeRule = 'A5 portrait';
+  let labelWidth = '148mm';
+  let labelHeight = '210mm';
+  let labelPadding = '10mm';
+  let rootFontSize = '8.5pt';
+  let headerH1FontSize = '22pt';
+  let headerPFontSize = '9pt';
+  let fromHeight = '30mm';
+  let toHeight = isPacking ? '35mm' : '55mm';
+  let fromFontSize = '13pt';
+  let toFontSize = '15pt';
+  let metaPadding = '3mm';
+  let metaLabelFontSize = '8pt';
+  let metaValFontSize = '12pt';
+  
+  if (size === 'A4') {
+    pageSizeRule = 'A4 portrait';
+    labelWidth = '210mm';
+    labelHeight = '297mm';
+    labelPadding = '15mm';
+    rootFontSize = '11pt';
+    headerH1FontSize = '26pt';
+    headerPFontSize = '10pt';
+    fromHeight = '40mm';
+    toHeight = isPacking ? '50mm' : '80mm';
+    fromFontSize = '15pt';
+    toFontSize = '18pt';
+    metaPadding = '4mm';
+    metaLabelFontSize = '9pt';
+    metaValFontSize = '14pt';
+  } else if (size === '4x6') {
+    pageSizeRule = '101.6mm 152.4mm portrait';
+    labelWidth = '101.6mm';
+    labelHeight = '152.4mm';
+    labelPadding = '8mm';
+    rootFontSize = '8pt';
+    headerH1FontSize = '15pt';
+    headerPFontSize = '7pt';
+    fromHeight = '22mm';
+    toHeight = isPacking ? '25mm' : '40mm';
+    fromFontSize = '10pt';
+    toFontSize = '12pt';
+    metaPadding = '1.5mm';
+    metaLabelFontSize = '6pt';
+    metaValFontSize = '9pt';
+  } else if (size === '3x5') {
+    pageSizeRule = '76.2mm 127mm portrait';
+    labelWidth = '76.2mm';
+    labelHeight = '127mm';
+    labelPadding = '6mm';
+    rootFontSize = '7pt';
+    headerH1FontSize = '12pt';
+    headerPFontSize = '6pt';
+    fromHeight = '18mm';
+    toHeight = isPacking ? '18mm' : '30mm';
+    fromFontSize = '9pt';
+    toFontSize = '10pt';
+    metaPadding = '1.5mm';
+    metaLabelFontSize = '6pt';
+    metaValFontSize = '8pt';
+  }
+
+  let itemsHtml = '';
+  if (isPacking) {
+    let rows = packingItems.map((item, idx) => `
+      <tr>
+        <td style="border:1.5px solid #333; padding:1.5mm 1mm; text-align:center; font-weight:bold;">${idx + 1}</td>
+        <td style="border:1.5px solid #333; padding:1.5mm 1mm; text-align:left;">${escapeHtml(item.desc)}</td>
+        <td style="border:1.5px solid #333; padding:1.5mm 1mm; text-align:right;">${escapeHtml(item.qty)}</td>
+      </tr>
+    `).join('');
+    
+    if (packingItems.length === 0) {
+      rows = `<tr><td colspan="3" style="text-align:center; padding:4px; font-style:italic; color:#aaa; border:1.5px solid #333;">No items added</td></tr>`;
+    }
+    
+    itemsHtml = `
+      <div style="margin-bottom: 6mm;">
+        <table style="width:100%; border-collapse:collapse; font-size: 1.1em; border: 1.5px solid #333;">
+          <thead>
+            <tr style="background:#f0f0f0;">
+              <th style="border:1.5px solid #333; padding:2mm 1.5mm; text-align:center; width:12%;">S.No</th>
+              <th style="border:1.5px solid #333; padding:2mm 1.5mm; text-align:left;">Item Description</th>
+              <th style="border:1.5px solid #333; padding:2mm 1.5mm; text-align:right; width:25%;">Qty</th>
+            </tr>
+          </thead>
+          <tbody>
+            ${rows}
+          </tbody>
+        </table>
+      </div>
+    `;
+  }
+
+  const w = window.open('', '_blank', 'width=800,height=700');
+  w.document.write(`
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Shipping Label - Shreeji Industries</title>
+<style>
+  @page { size: ${pageSizeRule}; margin: 0; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #fff;
+    display: flex;
+    justify-content: center;
+    padding: 0;
+    font-size: ${rootFontSize};
+  }
+  .label {
+    width: ${labelWidth};
+    height: ${labelHeight};
+    background: #fff;
+    padding: ${labelPadding};
+    display: flex;
+    flex-direction: column;
+    border: none;
+  }
+  .header {
+    text-align: center;
+    border-bottom: 2px solid #000;
+    padding-bottom: 4mm;
+    margin-bottom: 5mm;
+  }
+  .header h1 {
+    margin: 0;
+    font-size: ${headerH1FontSize};
+    letter-spacing: 1px;
+    color: #000;
+  }
+  .header p {
+    margin: 2px 0 0;
+    font-size: ${headerPFontSize};
+    color: #333;
+  }
+  .from, .to {
+    margin-bottom: 5mm;
+  }
+  .label-tag {
+    font-size: 0.85em;
+    font-weight: bold;
+    text-transform: uppercase;
+    background: #000;
+    color: #fff;
+    display: inline-block;
+    padding: 2px 8px;
+    margin-bottom: 2.5mm;
+  }
+  
+  .meta {
+    display: flex;
+    gap: 4mm;
+    margin-bottom: 5mm;
+  }
+  .meta div {
+    flex: 1;
+    border: 1.5px solid #333;
+    padding: ${metaPadding};
+  }
+  .meta label {
+    font-size: ${metaLabelFontSize};
+    font-weight: bold;
+    display: block;
+    color: #555;
+  }
+  .meta span {
+    display: block;
+    font-size: ${metaValFontSize};
+    font-family: Arial, sans-serif;
+    margin-top: 2px;
+    font-weight: bold;
+    color: #000;
+  }
+  .footer {
+    margin-top: auto;
+    text-align: center;
+    font-size: 0.8em;
+    color: #666;
+    border-top: 1px solid #ccc;
+    padding-top: 3mm;
+  }
+</style>
+</head>
+<body>
+  <div class="label">
+    <div class="header">
+      <h1>SHREEJI INDUSTRIES</h1>
+      <p>Gamri Ganv, Delhi 110053 &nbsp;|&nbsp; Ph: 9313784111 / 9313377714</p>
+      <p>GSTIN: 07AGHPJ4543J1ZA &nbsp;|&nbsp; shreejiheatsink@gmail.com</p>
+    </div>
+
+    <div class="from">
+      <span class="label-tag">From</span>
+      <div style="width: 100%; border: 1.5px solid #333; font-size: ${fromFontSize}; padding: 3mm 4mm; font-family: Arial, sans-serif; white-space: pre-wrap; height: ${fromHeight}; overflow: hidden; background: #fff;">${escapeHtml(fromVal)}</div>
+    </div>
+
+    <div class="to">
+      <span class="label-tag">To (Consignee)</span>
+      <div style="width: 100%; border: 1.5px solid #333; font-size: ${toFontSize}; font-weight: bold; padding: 3mm 4mm; font-family: Arial, sans-serif; white-space: pre-wrap; height: ${toHeight}; overflow: hidden; background: #fff;">${escapeHtml(toVal)}</div>
+    </div>
+
+    ${itemsHtml}
+
+    <div class="meta">
+      <div>
+        <label>PARCEL WT (KG)</label>
+        <span>${escapeHtml(wt || ' ')}</span>
+      </div>
+      <div>
+        <label>NO. OF PKGS</label>
+        <span>${escapeHtml(pkgs || ' ')}</span>
+      </div>
+      <div>
+        <label>DATE</label>
+        <span>${escapeHtml(date || ' ')}</span>
+      </div>
+    </div>
+
+    <div class="meta">
+      <div>
+        <label>DOCKET / LR NO.</label>
+        <span>${escapeHtml(docket || ' ')}</span>
+      </div>
+      <div>
+        <label>TRANSPORT / COURIER</label>
+        <span>${escapeHtml(transport || ' ')}</span>
+      </div>
+    </div>
+
+    <div class="footer">Handle with care | Shreeji Industries - Aluminium Heatsink Manufacturer</div>
+  </div>
+  
+  <script>
+    window.onload = function() {
+      window.focus();
+      window.print();
+      window.onafterprint = function() {
+        window.close();
+      };
+    };
+  <\/script>
+</body>
+</html>
+  `);
+  w.document.close();
+}
+
+window.addEventListener('resize', scaleAddrPreview);
+
+// ═══════════════════════════════════════════════════════
+//  MARKET RATE CHART LOGIC
+// ═══════════════════════════════════════════════════════
+let marketItems = [];
+
+function saveMarketRawPrice() {
+  const rawPriceInput = document.getElementById('market-raw-price');
+  if (rawPriceInput) {
+    localStorage.setItem('shj_market_raw_price', rawPriceInput.value);
+  }
+}
+
+function marketHandleItemNameInput() {
+  const nameInput = document.getElementById('market-item-name');
+  const codeInput = document.getElementById('market-item-code');
+  if (!nameInput || !codeInput) return;
+  const val = nameInput.value.trim();
+  const db = prodDbLoad();
+  
+  // Try to find a matching product by name/code
+  const match = db.find(p => pdbName(p) === val.toLowerCase() || String(p.code).toUpperCase() === val.toUpperCase());
+  if (match) {
+    codeInput.value = match.code;
+    
+    // Autofill size if specified in Product DB
+    const sizeInput = document.getElementById('market-size');
+    if (sizeInput && match.size) {
+      const numMatch = match.size.match(/\d+/);
+      if (numMatch) sizeInput.value = numMatch[0];
+    }
+    
+    // Load custom details if any
+    let details = {};
+    try { details = JSON.parse(localStorage.getItem('shj_market_prod_details') || '{}'); } catch(e) {}
+    const pDet = details[match.code.toUpperCase()] || {};
+    document.getElementById('market-weight').value = pDet.weight !== undefined ? pDet.weight : '';
+    document.getElementById('market-gst').value = pDet.gst !== undefined ? pDet.gst : 18;
+    document.getElementById('market-labour').value = pDet.labour || '';
+    document.getElementById('market-anodizing').value = pDet.anodizing || '';
+    document.getElementById('market-margin').value = pDet.margin || '';
+    calculateMarketFormRate();
+  } else {
+    codeInput.value = '';
+  }
+}
+
+function marketUpdateDatalist() {
+  const dl = document.getElementById('market-products-datalist');
+  if (!dl) return;
+  const db = prodDbLoad();
+  dl.innerHTML = db.map(p => {
+    const text = pdbName(p);
+    return `<option value="${pdbEsc(text)}">${pdbEsc(p.code)}</option>`;
+  }).join('');
+}
+
+let marketActiveCategory = 'All';
+
+function marketRenderCategoryFilters() {
+  const container = document.getElementById('market-category-container');
+  if (!container) return;
+  
+  // Collect all unique tags/categories
+  const allTags = new Set();
+  const db = prodDbLoad();
+  db.forEach(p => {
+    if (p.tags) {
+      p.tags.split(',').forEach(t => {
+        const clean = t.trim();
+        if (clean) allTags.add(clean);
+      });
+    }
+  });
+  
+  const tagsList = ['All', 'Uncategorized', ...Array.from(allTags)];
+  
+  container.innerHTML = tagsList.map(tag => {
+    const isActive = marketActiveCategory === tag;
+    const bg = isActive ? '#1a3a6b' : '#fff';
+    const fg = isActive ? '#fff' : '#1a3a6b';
+    const border = '#1a3a6b';
+    const fontStyle = tag === 'Uncategorized' ? 'font-style: italic;' : '';
+    return `<button onclick="marketSetCategory('${pdbEsc(tag).replace(/'/g, "\\'")}')" style="padding: 6px 12px; background: ${bg}; color: ${fg}; border: 1px solid ${border}; border-radius: 20px; font-size: .72rem; font-weight: 700; cursor: pointer; transition: all .15s; ${fontStyle}">${pdbEsc(tag)}</button>`;
+  }).join('');
+}
+
+function marketSetCategory(tag) {
+  marketActiveCategory = tag;
+  recalcMarketRates();
+}
+
+function loadMarketItems() {
+  // Always load latest products from Product DB
+  const db = prodDbLoad();
+  
+  // Also load details map from localStorage
+  let details = {};
+  try { details = JSON.parse(localStorage.getItem('shj_market_prod_details') || '{}'); } catch(e) {}
+  
+  // Re-build marketItems array based on Product DB profiles
+  marketItems = db.map(p => {
+    const pDet = details[p.code.toUpperCase()] || {};
+    return {
+      code: p.code,
+      name: pdbName(p),
+      weight: pDet.weight !== undefined ? pDet.weight : 0,
+      size: pDet.size !== undefined ? pDet.size : 0,
+      gst: pDet.gst !== undefined ? pDet.gst : 18,
+      labour: pDet.labour !== undefined ? pDet.labour : 0,
+      anodizing: pDet.anodizing !== undefined ? pDet.anodizing : 0,
+      margin: pDet.margin !== undefined ? pDet.margin : 10,
+      tags: p.tags || ''
+    };
+  });
+  
+  // Also load global raw price
+  const rawPriceInput = document.getElementById('market-raw-price');
+  let rawPrice = 235;
+  if (rawPriceInput) {
+    const storedRaw = localStorage.getItem('shj_market_raw_price');
+    if (storedRaw) {
+      rawPriceInput.value = storedRaw;
+      rawPrice = parseFloat(storedRaw) || 235;
+    } else {
+      rawPriceInput.value = '235';
+    }
+  }
+
+  // Draw category filters
+  marketRenderCategoryFilters();
+  // Update datalist
+  marketUpdateDatalist();
+}
+
+function calculateMarketFormRate() {
+  const rawPriceInput = document.getElementById('market-raw-price');
+  const rawPrice = parseFloat(rawPriceInput ? rawPriceInput.value : '235') || 235;
+  const weight = parseFloat(document.getElementById('market-weight').value) || 0;
+  const size = parseFloat(document.getElementById('market-size').value) || 0;
+  
+  let ppl = 1;
+  if (size > 0) {
+    ppl = pcsCalc(size);
+    if (ppl < 1) ppl = 1;
+  }
+  
+  // Calculate base rate dynamically
+  const base = size > 0 ? ((weight * rawPrice) / ppl) : (weight * rawPrice);
+  
+  const baseRateInput = document.getElementById('market-base-rate');
+  if (baseRateInput) {
+    baseRateInput.value = '₹' + base.toFixed(2);
+  }
+
+  const gst = parseFloat(document.getElementById('market-gst').value) || 0;
+  const labour = parseFloat(document.getElementById('market-labour').value) || 0;
+  const anodizing = parseFloat(document.getElementById('market-anodizing').value) || 0;
+  const margin = parseFloat(document.getElementById('market-margin').value) || 0;
+  
+  const gstA = base * gst / 100;
+  const sub = base + gstA + labour + anodizing;
+  const marA = sub * margin / 100;
+  const finalRate = sub + marA;
+  
+  const finalRateInput = document.getElementById('market-final-rate');
+  if (finalRateInput) {
+    finalRateInput.value = '₹' + finalRate.toFixed(2);
+  }
+}
+
+function clearMarketFields() {
+  document.getElementById('market-item-name').value = '';
+  document.getElementById('market-item-code').value = '';
+  document.getElementById('market-size').value = '';
+  document.getElementById('market-weight').value = '';
+  document.getElementById('market-base-rate').value = '₹0.00';
+  document.getElementById('market-gst').value = '18';
+  document.getElementById('market-labour').value = '';
+  document.getElementById('market-anodizing').value = '';
+  document.getElementById('market-margin').value = '';
+  document.getElementById('market-final-rate').value = '₹0.00';
+  document.getElementById('market-edit-index').value = '-1';
+  
+  const formTitle = document.getElementById('market-form-title');
+  if (formTitle) formTitle.innerText = '➕ Add Market Rate Item';
+}
+
+function marketEditProduct(code) {
+  const db = prodDbLoad();
+  const match = db.find(p => String(p.code).toUpperCase() === String(code).toUpperCase());
+  if (!match) return;
+  
+  document.getElementById('market-item-name').value = pdbName(match);
+  document.getElementById('market-item-code').value = match.code;
+  
+  let details = {};
+  try { details = JSON.parse(localStorage.getItem('shj_market_prod_details') || '{}'); } catch(e) {}
+  const pDet = details[match.code.toUpperCase()] || {};
+  
+  document.getElementById('market-size').value = pDet.size !== undefined ? pDet.size : '';
+  document.getElementById('market-weight').value = pDet.weight !== undefined ? pDet.weight : '';
+  document.getElementById('market-gst').value = pDet.gst !== undefined ? pDet.gst : 18;
+  document.getElementById('market-labour').value = pDet.labour || '';
+  document.getElementById('market-anodizing').value = pDet.anodizing || '';
+  document.getElementById('market-margin').value = pDet.margin || '';
+  document.getElementById('market-edit-index').value = '1'; // just set to > -1 to indicate edit
+  
+  const formTitle = document.getElementById('market-form-title');
+  if (formTitle) formTitle.innerText = '✏️ Edit Market Rate Item';
+  
+  calculateMarketFormRate();
+  document.getElementById('market-form-title')?.scrollIntoView({ behavior: 'smooth' });
+}
+
+function saveMarketItem() {
+  const name = document.getElementById('market-item-name').value.trim();
+  const code = document.getElementById('market-item-code').value.trim().toUpperCase();
+  const size = parseFloat(document.getElementById('market-size').value) || 0;
+  const weight = parseFloat(document.getElementById('market-weight').value) || 0;
+  const gst = parseFloat(document.getElementById('market-gst').value) || 0;
+  const labour = parseFloat(document.getElementById('market-labour').value) || 0;
+  const anodizing = parseFloat(document.getElementById('market-anodizing').value) || 0;
+  const margin = parseFloat(document.getElementById('market-margin').value) || 0;
+  
+  if (!name) {
+    alert('Please enter an item name.');
+    return;
+  }
+  
+  if (!code) {
+    alert('Please select a valid item from the Product DB autocomplete list. If it does not exist, add it to the Product Database first.');
+    return;
+  }
+  
+  let details = {};
+  try { details = JSON.parse(localStorage.getItem('shj_market_prod_details') || '{}'); } catch(e) {}
+  
+  details[code] = {
+    weight: weight,
+    size: size,
+    gst: gst,
+    labour: labour,
+    anodizing: anodizing,
+    margin: margin
+  };
+  
+  localStorage.setItem('shj_market_prod_details', JSON.stringify(details));
+  recalcMarketRates();
+  clearMarketFields();
+}
+
+function marketDeleteProduct(code) {
+  if (!confirm('Clear custom rates details for product: ' + code + '?')) return;
+  let details = {};
+  try { details = JSON.parse(localStorage.getItem('shj_market_prod_details') || '{}'); } catch(e) {}
+  delete details[code.toUpperCase()];
+  localStorage.setItem('shj_market_prod_details', JSON.stringify(details));
+  recalcMarketRates();
+}
+
+function recalcMarketRates() {
+  loadMarketItems();
+  const tbody = document.getElementById('market-tbody');
+  if (!tbody) return;
+  
+  // Filter marketItems based on active category
+  let filtered = marketItems;
+  if (marketActiveCategory === 'Uncategorized') {
+    filtered = marketItems.filter(item => !item.tags || item.tags.trim() === '');
+  } else if (marketActiveCategory !== 'All') {
+    filtered = marketItems.filter(item => {
+      return (item.tags || '').split(',').map(t=>t.trim().toLowerCase()).includes(marketActiveCategory.toLowerCase());
+    });
+  }
+  
+  if (filtered.length === 0) {
+    tbody.innerHTML = `<tr><td colspan="11" style="text-align:center; padding:20px; color:#aaa;">No profiles found under this category.</td></tr>`;
+    return;
+  }
+  
+  const rawPriceInput = document.getElementById('market-raw-price');
+  const rawPrice = parseFloat(rawPriceInput ? rawPriceInput.value : '235') || 235;
+  
+  tbody.innerHTML = filtered.map((item, index) => {
+    const weight = parseFloat(item.weight) || 0;
+    const size = parseFloat(item.size) || 0;
+    
+    let ppl = 1;
+    if (size > 0) {
+      ppl = pcsCalc(size);
+      if (ppl < 1) ppl = 1;
+    }
+    
+    const itemWeight = size > 0 ? (weight / ppl) : weight;
+    const base = size > 0 ? ((weight * rawPrice) / ppl) : (weight * rawPrice);
+    
+    const gst = parseFloat(item.gst) || 0;
+    const labour = parseFloat(item.labour) || 0;
+    const anodizing = parseFloat(item.anodizing) || 0;
+    const margin = parseFloat(item.margin) || 0;
+    
+    const gstA = base * gst / 100;
+    const sub = base + gstA + labour + anodizing;
+    const marA = sub * margin / 100;
+    const finalRate = sub + marA;
+    
+    return `
+      <tr style="border-bottom:1px solid #e4e8f0; ${index%2===0?'':'background:#f8faff;'}">
+        <td style="padding: 10px 8px; text-align: center; border: 1px solid #cdd;">${index + 1}</td>
+        <td style="padding: 10px 8px; text-align: left; border: 1px solid #cdd; font-weight: 600; color: #1a1f2e;">${escapeHtml(item.name)}</td>
+        <td style="padding: 10px 8px; text-align: right; border: 1px solid #cdd; color: #555;">${size > 0 ? size.toFixed(1) + ' mm' : '12 ft'}</td>
+        <td style="padding: 10px 8px; text-align: right; border: 1px solid #cdd; color: #555;">${itemWeight.toFixed(3)} Kg</td>
+        <td style="padding: 10px 8px; text-align: right; border: 1px solid #cdd; color: #555;">₹${base.toFixed(2)}</td>
+        <td style="padding: 10px 8px; text-align: right; border: 1px solid #cdd; color: #555;">${gst.toFixed(1)}%</td>
+        <td style="padding: 10px 8px; text-align: right; border: 1px solid #cdd; color: #555;">₹${labour.toFixed(2)}</td>
+        <td style="padding: 10px 8px; text-align: right; border: 1px solid #cdd; color: #555;">₹${anodizing.toFixed(2)}</td>
+        <td style="padding: 10px 8px; text-align: right; border: 1px solid #cdd; color: #555;">${margin.toFixed(1)}%</td>
+        <td style="padding: 10px 8px; text-align: right; border: 1px solid #cdd; font-weight: 800; color: #1a3a6b; background: #fffcf0;">₹${finalRate.toFixed(2)}</td>
+        <td style="padding: 8px 6px; text-align: center; border: 1px solid #cdd;">
+          <div style="display: flex; gap: 4px; justify-content: center;">
+            <button onclick="marketEditProduct('${item.code}')" style="padding: 4px 8px; background: #eef4ff; color: #1a3a6b; border: 1px solid #bce; border-radius: 4px; font-size: .7rem; font-weight: 700; cursor: pointer;">✏️ Edit</button>
+            <button onclick="marketDeleteProduct('${item.code}')" style="padding: 4px 8px; background: #fff0f2; color: #ea5455; border: 1px solid #fcd; border-radius: 4px; font-size: .7rem; font-weight: 700; cursor: pointer;">🗑️ Clear</button>
+          </div>
+        </td>
+      </tr>
+    `;
+  }).join('');
+}
+
+function importEstimateToMarket() {
+  const tbody = document.getElementById('est-items-tbody');
+  if (!tbody) return;
+  const trs = tbody.querySelectorAll('tr');
+  let added = 0;
+  
+  const rawPriceInput = document.getElementById('market-raw-price');
+  const rawPrice = parseFloat(rawPriceInput ? rawPriceInput.value : '235') || 235;
+
+  const db = prodDbLoad();
+  let details = {};
+  try { details = JSON.parse(localStorage.getItem('shj_market_prod_details') || '{}'); } catch(e) {}
+
+  for (let i = 0; i < trs.length; i++) {
+    const descVal = (document.getElementById('est-desc-' + i)?.value || '').trim();
+    const rateVal = parseFloat(document.getElementById('est-rate-' + i)?.value) || 0;
+    if (!descVal) continue;
+    
+    // Find matching product in DB by name or code
+    const match = db.find(p => pdbName(p) === descVal.toLowerCase() || String(p.code).toUpperCase() === descVal.toUpperCase());
+    if (!match) continue;
+    
+    // Implied weight is rateVal / rawPrice
+    const weight = parseFloat((rateVal / rawPrice).toFixed(3)) || 0;
+
+    details[match.code.toUpperCase()] = {
+      weight: weight,
+      size: 0,
+      gst: 18,
+      labour: 0,
+      anodizing: 0,
+      margin: 10
+    };
+    added++;
+  }
+  
+  if (added === 0) {
+    alert('No matching products from Product DB were found in the Estimate tab to import.');
+  } else {
+    localStorage.setItem('shj_market_prod_details', JSON.stringify(details));
+    recalcMarketRates();
+    alert('Imported rates details for ' + added + ' product(s) from Estimate.');
+  }
+}
+
+function printMarketRateList() {
+  loadMarketItems();
+  
+  // Filter marketItems based on active category
+  let filtered = marketItems;
+  if (marketActiveCategory === 'Uncategorized') {
+    filtered = marketItems.filter(item => !item.tags || item.tags.trim() === '');
+  } else if (marketActiveCategory !== 'All') {
+    filtered = marketItems.filter(item => {
+      return (item.tags || '').split(',').map(t=>t.trim().toLowerCase()).includes(marketActiveCategory.toLowerCase());
+    });
+  }
+  
+  if (filtered.length === 0) {
+    alert('No items in the filtered category to print.');
+    return;
+  }
+  
+  const w = window.open('', '_blank', 'width=800,height=600,menubar=no,toolbar=yes');
+  if (!w) {
+    alert('Please allow popups to enable printing.');
+    return;
+  }
+  
+  const dateStr = new Date().toLocaleDateString('en-IN', {
+    day: 'numeric', month: 'long', year: 'numeric'
+  });
+  
+  const rawPriceInput = document.getElementById('market-raw-price');
+  const rawPrice = parseFloat(rawPriceInput ? rawPriceInput.value : '235') || 235;
+
+  var html = '<!DOCTYPE html><html><head><meta charset="utf-8">'
+    + '<title>Shreeji Industries — Price List</title>'
+    + '<style>'
+    + '  @page { size: A4 portrait; margin: 15mm; }'
+    + '  html, body { margin: 0; padding: 0; background: #fff; font-family: "Segoe UI", Arial, sans-serif; color: #333; }'
+    + '  .header { text-align: center; border-bottom: 2px solid #1a3a6b; padding-bottom: 12px; margin-bottom: 20px; }'
+    + '  .header h1 { margin: 0 0 4px; font-size: 24px; color: #1a3a6b; text-transform: uppercase; font-family: "Arial Black", sans-serif; }'
+    + '  .header p { margin: 0; font-size: 11px; color: #555; letter-spacing: 0.5px; }'
+    + '  .title-bar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px; }'
+    + '  .title-bar h2 { margin: 0; font-size: 16px; color: #222; border-left: 3.5px solid #f0a500; padding-left: 8px; }'
+    + '  .title-bar span { font-size: 11px; color: #777; }'
+    + '  table { width: 100%; border-collapse: collapse; margin-top: 10px; }'
+    + '  th, td { border: 1px solid #bbb; padding: 10px 12px; font-size: 13px; }'
+    + '  th { background-color: #1a3a6b; color: #fff; font-weight: bold; text-align: left; }'
+    + '  tr:nth-child(even) { background-color: #f8fafc; }'
+    + '  .text-right { text-align: right; }'
+    + '  .footer { margin-top: 35px; border-top: 1px solid #ddd; padding-top: 10px; font-size: 10px; color: #777; display: flex; justify-content: space-between; }'
+    + '</style>'
+    + '</head><body>';
+    
+  html += '<div class="header">';
+  html += '  <h1>Shreeji Industries</h1>';
+  html += '  <p>Delhi, India &nbsp;·&nbsp; Premium Aluminium Fabrication Solutions</p>';
+  html += '</div>';
+  
+  html += '<div class="title-bar">';
+  html += '  <h2>Official Market Price List (' + escapeHtml(marketActiveCategory) + ')</h2>';
+  html += '  <span>Date: ' + dateStr + '</span>';
+  html += '</div>';
+  
+  html += '<table>';
+  html += '  <thead>';
+  html += '    <tr>';
+  html += '      <th style="width: 10%; text-align: center;">S.No</th>';
+  html += '      <th>Item Name / Profile Section</th>';
+  html += '      <th style="width: 25%; text-align: right;">Final Rate (₹)</th>';
+  html += '    </tr>';
+  html += '  </thead>';
+  html += '  <tbody>';
+  
+  filtered.forEach((item, index) => {
+    const weight = parseFloat(item.weight) || 0;
+    const size = parseFloat(item.size) || 0;
+    
+    let ppl = 1;
+    if (size > 0) {
+      ppl = pcsCalc(size);
+      if (ppl < 1) ppl = 1;
+    }
+    const base = size > 0 ? ((weight * rawPrice) / ppl) : (weight * rawPrice);
+    
+    const gst = parseFloat(item.gst) || 0;
+    const labour = parseFloat(item.labour) || 0;
+    const anodizing = parseFloat(item.anodizing) || 0;
+    const margin = parseFloat(item.margin) || 0;
+    
+    const gstA = base * gst / 100;
+    const sub = base + gstA + labour + anodizing;
+    const marA = sub * margin / 100;
+    const finalRate = sub + marA;
+    
+    const sizeSuffix = size > 0 ? ' - ' + size.toFixed(0) + ' mm' : ' - 12 ft';
+    
+    html += '    <tr>';
+    html += '      <td style="text-align: center;">' + (index + 1) + '</td>';
+    html += '      <td style="font-weight: 600;">' + escapeHtml(item.name) + sizeSuffix + '</td>';
+    html += '      <td class="text-right" style="font-weight: bold; color: #1a3a6b;">₹' + finalRate.toFixed(2) + '</td>';
+    html += '    </tr>';
+  });
+  
+  html += '  </tbody>';
+  html += '</table>';
+  
+  html += '<div class="footer">';
+  html += '  <span>* Rates are calculated dynamically based on current market raw material indices.</span>';
+  html += '  <span>Page 1 of 1</span>';
+  html += '</div>';
+  
+  html += '<scr' + 'ipt>window.onload=function(){setTimeout(function(){window.print();},350);'
+    + 'window.onafterprint=function(){window.close();};};<' + '/scr' + 'ipt>';
+  html += '</body></html>';
+  
+  w.document.open();
+  w.document.write(html);
+  w.document.close();
+}
 </script>
 </body>
 </html>
